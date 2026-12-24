@@ -1,0 +1,40 @@
+# Conversation History Archive (`conversations/`)
+
+This directory stores structured, sanitized chronological logs of every AI-assisted planning, research, and collection session for **Campus365 Collection** so any new agent or contributor can trace *why* decisions were made, *what* was verified, and *where* work left off.
+
+> **Privacy Policy:** Because this is a public repository, conversation logs must NEVER include private Google Drive folder links, personal email addresses, API keys, passwords, or private local credentials.
+
+---
+
+## Session Index
+
+| Session ID | Date | Topic | Key Deliverables / Outcomes | Log File |
+| :---: | :---: | :--- | :--- | :--- |
+| **Session 00** | 2026-12-24 | Sibling Campus365 Admission Context | Guccho (GST) & Rajshahi University (RU) admission test analysis & production template pipeline (sibling track) | [2026-12-24_session-00_campus365-sibling-context.md](./2026-12-24_session-00_campus365-sibling-context.md) |
+| **Session 01** | 2026-12-25 | Phase 1 Discovery, Deep Dive & Repo Setup | Discovered & live-verified 120 sources / 85 websites, crawled 278 official `nu.ac.bd` files, added Talimit.Net & Avijatra, built 8-sheet `Collection_Master_Tracker.xlsx`, `PROGRESS_TRACKER.md`, `PROJECT_CONTEXT.md`, and portable scripts | [2026-12-25_session-01_discovery-and-deep-dive.md](./2026-12-25_session-01_discovery-and-deep-dive.md) |
+
+---
+
+## Template for Future Sessions
+
+Create `conversations/YYYY-MM-DD_session-XX_<short-slug>.md`:
+
+```markdown
+# Session XX — <Title>
+
+- **Date:** YYYY-MM-DD
+- **Phase / Wave:** e.g., Phase 2 — Wave 1
+- **Status:** Completed / In Progress
+
+## User Requests
+- Bullet summary of user prompts in this session.
+
+## Actions Taken & Findings
+- What was downloaded, verified, parsed, or updated.
+
+## Files Created / Modified
+- List of workspace files added or updated.
+
+## Open Items & Next Steps
+- Exact handoff point for the next session.
+```

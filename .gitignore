@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Microsoft Office Temporary Lock Files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & Temporary Downloads
+*.log
+tmp/
+temp/
+.cache/
+
+# Large Downloaded Binary Collections (keep structured indices/manifests in Git; store raw bulk archives locally or in cloud storage)
+01_BCS/**/*.pdf
+01_BCS/**/*.zip
+02_Govt_Banks/**/*.pdf
+02_Govt_Banks/**/*.zip
+03_Private_Banks/**/*.pdf
+04_NTRCA/**/*.pdf
+05_Primary_Teacher/**/*.pdf
+06_Tax_VAT_Customs_CNF/**/*.pdf
+07_Other_Govt_Jobs/**/*.pdf
+08_National_University/**/*.pdf
+08_National_University/**/*.zip
+08_National_University/**/*.rar
+08_National_University/**/*.docx
+09_Core_Books_And_Libraries/**/*.pdf
+09_Core_Books_And_Libraries/**/*.epub
