@@ -9,7 +9,12 @@
     "verify:urls": "node scripts/verify_urls.js",
     "download:nu": "node scripts/download_wave1_nu.js",
     "download:repos": "node scripts/download_wave1_repos.js",
-    "download:official": "node scripts/download_wave1_official_pdfs.js"
+    "download:official": "node scripts/download_wave1_official_pdfs.js",
+    "download:wave2": "node scripts/download_wave2_books_and_laws.js",
+    "download:openstax": "node scripts/download_openstax_books.js",
+    "download:wave3a": "node scripts/download_wave3_wp_blogger.js",
+    "download:wave3b": "node scripts/download_wave3_sitemaps_mcqs.js",
+    "compile:indices": "node scripts/compile_master_indices.js"
   },
   "keywords": [
     "bangladesh",
