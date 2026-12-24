@@ -12,6 +12,7 @@ This directory stores structured, sanitized chronological logs of every AI-assis
 | :---: | :---: | :--- | :--- | :--- |
 | **Session 00** | 2026-12-24 | Sibling Campus365 Admission Context | Guccho (GST) & Rajshahi University (RU) admission test analysis & production template pipeline (sibling track) | [2026-12-24_session-00_campus365-sibling-context.md](./2026-12-24_session-00_campus365-sibling-context.md) |
 | **Session 01** | 2026-12-25 | Phase 1 Discovery, Deep Dive & Repo Setup | Discovered & live-verified 120 sources / 85 websites, crawled 278 official `nu.ac.bd` files, added Talimit.Net & Avijatra, built 8-sheet `Collection_Master_Tracker.xlsx`, `PROGRESS_TRACKER.md`, `PROJECT_CONTEXT.md`, and portable scripts | [2026-12-25_session-01_discovery-and-deep-dive.md](./2026-12-25_session-01_discovery-and-deep-dive.md) |
+| **Session 02** | 2026-12-25 | Phase 2 Wave 1 Bulk Downloads & Live Tracking | Added `downloads/` to `.gitignore`, downloaded 278/278 NU official files (388.9 MB), 222/230 NBR/BB/BIBM/CEVTA/MoF/BOU PDFs (495.3 MB), and 5 GitHub MCQ/CS repos (133.9 MB), synced live `download_manifest.json` into 9-sheet Excel tracker & `PROGRESS_TRACKER.md` | [2026-12-25_session-02_wave1-bulk-download.md](./2026-12-25_session-02_wave1-bulk-download.md) |
 
 ---
 

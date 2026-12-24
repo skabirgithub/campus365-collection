@@ -1,23 +1,33 @@
-# Campus365 Collection — Deep-Dive Master Research & Progress Tracker (v2.0)
+# Campus365 Collection — Deep-Dive Master Research & Progress Tracker (v2.2 — Wave 1 Downloaded!)
 
 > **Workspace:** `d:\Campus365\Collection`  
-> **Companion Excel Workbook (8 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
-> **Last Updated:** 2026-12-25 (Deep-Dive Expansion Complete)  
-> **Current Phase:** Phase 1 Deep-Dive Complete (120 Live-Verified Sources, 85 Unique Websites, 278 Direct NU Official Files, 25 Search Dorks & 21 YouTube/App Hubs) → Ready for Phase 2 Collection
+> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**1.02 GB downloaded in Wave 1!**)  
+> **Companion Excel Workbook (9 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
+> **Last Updated:** 2026-12-25 (Phase 2 — Wave 1 Completed)  
+> **Current Phase:** **Phase 2 In Progress** — Wave 1 Official Bulk Downloads Complete (**500 official files + 3,571 open-source repo files = 1,018.1 MB**) → Next: Wave 2 (NCTB/OpenStax/NU Book Lists) & Wave 3 (MCQ Portals)
 
 ---
 
-## 1. Executive Summary & Deep-Dive Inventory (v2.1)
+## 1. Executive Summary & Live Progress (v2.2)
 
-| Tracker Module | Total Items Mapped | Completed | Status | Excel Sheet Tab |
+| Tracker Module | Total Mapped | Completed (Wave 1) | Size Downloaded | Excel Sheet Tab |
 | :--- | :---: | :---: | :---: | :--- |
-| **Master Sources (By Preparation Type)** | **120** | 0 (0%) | Planned | `Master Sources (By Prep Type)` |
-| **Unique Live Websites / Domains** | **85** | 0 (0%) | Verified Live | `Grouped by Website` |
-| **Job & License Exam Deliverables** | **34** *(+7 new)* | 0 (0%) | Planned | `Job Exam Checklist` |
-| **National University Departments & Programs** | **54** *(×6 cols = 324 checks)* | 0 (0%) | Planned | `NU Departments & Programs` |
-| **Verified Direct Official NU Files (`nu.ac.bd`)** | **278** *(incl. 10 NU Books)* | 0 (0%) | Ready for Batch DL | `NU Direct Syllabus & Books` |
-| **Bangla + English Search Dorks & Drive Queries** | **25** *(+10 new)* | 0 (0%) | Ready | `Search Dorks & Drive Queries` |
-| **Free YouTube Channels, Android Apps & Communities** | **21** *(NEW tab!)* | 0 (0%) | Mapped | `YouTube, Apps & Communities` |
+| **Master Sources (By Preparation Type)** | **120** | **10 Completed + 3 Partial** | — | `Master Sources (By Prep Type)` |
+| **Unique Live Websites / Domains** | **85** | **4 Completed + 5 Partial** | — | `Grouped by Website` |
+| **Job & License Exam Deliverables** | **34** | **2 Completed + 5 In Progress** | — | `Job Exam Checklist` |
+| **National University Departments (Syllabi)** | **54** | **54 / 54 (100% Syllabi!)** | — | `NU Departments & Programs` |
+| **Direct Official NU Files (`nu.ac.bd`)** | **278** | **278 / 278 (100.0%)** | **388.93 MB** | `NU Direct Syllabus & Books` |
+| **Downloaded Official Govt/NBR/Bank/BOU PDFs** | **230** | **222 / 230 (96.5%)** | **495.31 MB** | `Downloaded Official PDFs` *(NEW!)* |
+| **Open-Source GitHub MCQ/CS Datasets** | **6 repos** | **5 / 6 Cloned (3,571 files)** | **133.86 MB** | `Master Sources` (`SRC-016..018, 075`) |
+| **Search Dorks & YouTube/App Hubs** | **46** | Ready for Wave 2/3 | — | `Search Dorks` + `YouTube, Apps` |
+
+**Wave 1 Downloaded Breakdown Inside `downloads/` (Gitignored):**
+- `downloads/08_National_University/` — **278 files (388.93 MB)**: 2024–25 Honours syllabi + Compulsory ICT/English + Sample Questions + 2013–14 Full ZIPs & Faculty PDFs + Degree Pass 2025–26 + Masters + Preliminary-to-Masters Complete RAR + Professionals + 14 PGDs + 2025 Revised Regulation + **10 Official NU Published Textbooks**!
+- `downloads/06_Tax_VAT_Customs_CNF/` — **103 official PDFs**: **89 NBR PDFs** (Income Tax Acts, VAT Acts & Rules, Customs Acts & Rules, main SROs) + **14 CEVTA PDFs**!
+- `downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/` — **90 official BOU PDFs**: Program guides, BA/BSS, BBA, MBA, B.Ed, DCSA, SSC & HSC!
+- `downloads/02_Govt_Banks/00_Official_BB_BSC/` — **28 official PDFs**: **20 Bangladesh Bank publications** + **8 BIBM banking research PDFs**!
+- `downloads/01_BCS/` — **3,483 files (~88 MB)**: `bcs-console` (10th–50th BCS), `Bangla-MCQ` (NOIRBETTIK), `BCS-Question-Bank-And-Online-exam`, `Musayahea/Quiz`, plus **1 MoF Economic Review PDF**!
+- `downloads/07_Other_Govt_Jobs/04_Power_Energy_Technical/LastMinuteNotes/` — **88 files (45.84 MB)**: CS Core revision notes (OS, DBMS, Networks, OOP)!
 
 ---
 
@@ -91,9 +101,9 @@ d:\Campus365\Collection\
   - [ ] `https://mof.gov.bd/` — **Bangladesh Economic Review (বাংলাদেশ অর্থনৈতিক সমীক্ষা)** PDF (Essential for Written!) `[P1]`
   - [ ] `https://www.bbs.gov.bd/` — **Statistical Yearbook of Bangladesh 2025** & Census PDFs `[P1]`
 - [ ] **Open-Source Structured Datasets (GitHub):**
-  - [ ] `https://github.com/SangbitDas/bcs-console` (10th–50th BCS structured dataset) `[P1]`
-  - [ ] `https://github.com/Software-Machine-Intelligence-Lab/Bangla-MCQ` (NOIRBETTIK Bangla MCQ dataset) `[P2]`
-  - [ ] `https://github.com/shahriarabiddut/BCS-Question-Bank-And-Online-exam`, `https://github.com/Musayahea/Quiz`, `https://github.com/Munfa/curriculum-based-qa-system` `[P3]`
+  - [x] `https://github.com/SangbitDas/bcs-console` (10th–50th BCS structured dataset — **1,077 files, 34.86 MB downloaded**) `[P1]`
+  - [x] `https://github.com/Software-Machine-Intelligence-Lab/Bangla-MCQ` (NOIRBETTIK Bangla MCQ dataset — **9 files, 4.27 MB downloaded**) `[P2]`
+  - [x] `https://github.com/shahriarabiddut/BCS-Question-Bank-And-Online-exam` (**2,392 files, 48.87 MB**) & `https://github.com/Musayahea/Quiz` (**5 files**) *(retry `curriculum-based-qa-system` later)* `[P3]`
 - [ ] **Dedicated MCQ & Past Paper Portals:**
   - [ ] **PorikkhaBD** (`https://porikkhabd.com/`) — 10th–50th BCS printable PDFs `[P1]`
   - [ ] **BCS Job Solution** (`https://bcsjobsolution.com/`) — Structured BCS prelim sets & explanations `[P1]`
@@ -116,8 +126,8 @@ d:\Campus365\Collection\
 
 ### B. Government Banks (Bangladesh Bank & Combined BSC Banks) — 13 Sources
 - [ ] **Official Banking Authorities & Research:**
-  - [ ] `https://erecruitment.bb.org.bd/` & `https://www.bb.org.bd/` — BB/BSC circulars, Monetary Policy & Annual Reports `[P1]`
-  - [ ] **BIBM** (`https://www.bibm.org.bd/`) — Free banking research papers & monographs (BIBM sets many BD bank exams!) `[P1]`
+  - [x] `https://erecruitment.bb.org.bd/` & `https://www.bb.org.bd/` — **20 official BB publication PDFs downloaded** into `downloads/02_Govt_Banks/00_Official_BB_BSC/` `[P1]`
+  - [x] **BIBM** (`https://www.bibm.org.bd/`) — **8 official banking research PDFs downloaded** into `downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM/` `[P1]`
   - [ ] **Dhaka Stock Exchange** (`https://www.dse.com.bd/`) — Capital market rules & literacy publications `[P3]`
 - [ ] **Previous Year Bank Question Banks:**
   - [ ] **Question Archive** (`https://www.questionarchive.com/`) — BB AD/Officer/Cash/IT & Combined 8/9/10 Govt Banks `[P1]`
@@ -146,9 +156,9 @@ d:\Campus365\Collection\
 
 ### F. Tax, VAT, Customs, ITP & C&F Agent Licensing (NBR / CEVTA / ICAB / ICMAB) — 12 Sources
 - [ ] **Official Laws, Tariffs & Gazettes:**
-  - [ ] **NBR** (`https://nbr.gov.bd/`) — Income Tax Act 2023 (BN+EN), VAT & SD Act 2012, VAT Rules 2016, Mushak forms, Customs Act 2023, SROs `[P1]`
+  - [x] **NBR** (`https://nbr.gov.bd/`) — **89 official PDFs downloaded** (Income Tax Acts, VAT Acts & Rules, Customs Acts & Rules, SROs) into `downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/` `[P1]`
   - [ ] **Bangladesh Customs** (`https://bangladeshcustoms.gov.bd/`) — Operative Tariff PDFs, HS Codes, Customs Procedure Manuals, Bonded Warehouse & ASYCUDA World `[P1]`
-  - [ ] **CEVTA** (`https://cevta.gov.bd/`) — Official Customs, Excise & VAT Training Academy regulating C&F licensing & training `[P1]`
+  - [x] **CEVTA** (`https://cevta.gov.bd/`) — **14 official CEVTA PDFs downloaded** into `downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA/` `[P1]`
   - [ ] **Ministry of Commerce** (`https://mincom.gov.bd/`) — **Import Policy Order 2026–2029** & Export Policy PDFs (tested directly in C&F exam!) `[P1]`
   - [ ] **BG Press** (`https://www.dpp.gov.bd/bgpress/`) — Official Bangladesh Gazette & Finance Act PDFs `[P1]`
   - [ ] **BD Laws** (`http://bdlaws.minlaw.gov.bd/`) — Consolidated allied laws (FERA 1947, Import-Export Control Act 1950, MLPA 2012, PDR Act 1913, ACC Act 2004, Copyright Act) `[P1]`
@@ -171,14 +181,14 @@ d:\Campus365\Collection\
 ### H. Engineering & Technical Government Jobs (BUET Pattern — Power, Energy, Civil, CSE/IT) — 5 Sources
 - [ ] **Engineering Classroom** (`https://engineeringclassroom.com/`) — BPDB, PGCB, DESCO, DPDC, PWD, LGED, HED past papers & BUET-pattern written solutions `[P1]`
 - [ ] **GeeksforGeeks** (`https://www.geeksforgeeks.org/`) & **Sanfoundry** (`https://www.sanfoundry.com/`) & **IndiaBIX Engineering** (`https://www.indiabix.com/`) — EEE, Civil, Mechanical & CSE technical MCQs `[P1]`
-- [ ] **GitHub: `anxkhn/LastMinuteNotes`** (`https://github.com/anxkhn/LastMinuteNotes`) — Concise OS, DBMS, Networking & OOP revision notes `[P2]`
+- [x] **GitHub: `anxkhn/LastMinuteNotes`** (`https://github.com/anxkhn/LastMinuteNotes`) — **88 files (45.84 MB) cloned** into `downloads/07_Other_Govt_Jobs/04_Power_Energy_Technical/LastMinuteNotes/` `[P2]`
 - [ ] **Scribd & SlideShare** — Petrobangla (GTCL/BGFCL/SGFL), BPDB & BUET EEE/Civil compiled job solutions `[P2]`
 
 ### I. National University (NU Bangladesh — All Programs, Departments, Books & Past Questions) — 16 Sources
-- [ ] **Batch Download ALL 278 Verified Direct Official `nu.ac.bd` Files (`NU Direct Syllabus & Books` tab):**
-  - [ ] 265 Official Syllabi & Sample Questions (Honours 2024–25 & 2013–14, Degree Pass 2025–26, Masters, Professionals, 14 PGDs) `[P1]`
-  - [ ] **10 Official NU Published Textbook PDFs** (`https://www.nu.ac.bd/national-university-book-publications.php`: Basic Micro Economics, Labour Economics, Environmental Economics, Intro to Social Work, Voluntarism & NGOs, Bangla, + 4 Tourism & Hospitality books!) `[P1]`
-  - [ ] **Preliminary-to-Masters Complete Syllabus RAR** + **NU Honours Revised Regulation 2025 PDF** + **NU Diary** `[P1]`
+- [x] **Batch Download ALL 278 Verified Direct Official `nu.ac.bd` Files (`NU Direct Syllabus & Books` tab) — 278/278 (100%, 388.93 MB) DOWNLOADED!**
+  - [x] 265 Official Syllabi & Sample Questions (Honours 2024–25 & 2013–14, Degree Pass 2025–26, Masters, Professionals, 14 PGDs) `[P1]`
+  - [x] **10 Official NU Published Textbook PDFs** (`downloads/08_National_University/04_Reference_PDFs/Official_NU_Textbooks/`) `[P1]`
+  - [x] **Preliminary-to-Masters Complete Syllabus RAR** + **NU Honours Revised Regulation 2025 PDF** + **NU Diary** `[P1]`
   - [ ] **NU Academic Journals** (`https://www.nu.ac.bd/journals.php`) `[P3]`
 - [ ] **Dedicated NU Question Bank, Notes & Book List Portals:**
   - [ ] **ZanoBD** (`https://www.zanobd.com/`), **NU Question Bank** (`https://nuquestionbank.com/`), **NU Question Bank Blogspot** (`https://nuquestionbank.blogspot.com/`), **EducationsInBD** (`https://educationsinbd.com/`) — Past board questions & Compulsory English PDFs `[P1]`
@@ -189,7 +199,7 @@ d:\Campus365\Collection\
 ### J. Core Textbooks, Bangla E-Books & Global Open Academic Libraries — 18 Sources
 - [ ] **Bangladesh Official Textbooks:**
   - [ ] **NCTB** (`https://nctb.gov.bd/`) — Class 6–12 Bangla & English official PDFs `[P1]`
-  - [ ] **BOU E-Books** (`https://ebookbou.edu.bd/`) — **150+ Free Bangla & English University PDFs** (`ba_bss.php`, `bbs.php`, `bba.php`, `osbba.php`, `mba.php`, `osmba.php`, `b_ed.php`, `m_ed.php`, `bmed.php`, `dcsa.php`, `B_Ag_Ed.php`, `ssc.php`, `hsc.php`, + Honours/Masters guides!) `[P1]`
+  - [x] **BOU E-Books** (`https://ebookbou.edu.bd/`) — **90 official BOU PDFs downloaded** into `downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/` (Guides, BA/BSS, BBA, MBA, B.Ed, DCSA, SSC, HSC) `[P1]`
 - [ ] **Bangla Language, History & Public-Domain Literature:**
   - [ ] **Banglapedia** (`https://en.banglapedia.org/` & `https://bn.banglapedia.org/`) `[P1]`
   - [ ] **Bangla Academy** (`https://banglaacademy.gov.bd/`) — Standard Bangla spelling rules `[P2]`

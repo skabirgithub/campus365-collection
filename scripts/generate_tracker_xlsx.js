@@ -6,6 +6,10 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const OUT_XLSX = path.join(ROOT_DIR, 'Collection_Master_Tracker.xlsx');
 const NU_RAW = require(path.join(ROOT_DIR, 'data', 'nu_syllabus_raw.json'));
 const EXTRA_DIRECT = require(path.join(ROOT_DIR, 'data', 'extra_direct_files.json'));
+const MANIFEST_PATH = path.join(ROOT_DIR, 'data', 'download_manifest.json');
+const MANIFEST = fs.existsSync(MANIFEST_PATH)
+  ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'))
+  : { nuFiles: {}, githubRepos: {}, officialPdfs: {} };
 
 const COLORS = {
   navy: 'FF1B365D',
@@ -559,6 +563,70 @@ async function buildWorkbook() {
     }
   }
 
+  // Compute live manifest aggregations per sourceId / webId
+  const srcCounts = {};
+  const webCounts = {};
+  const nuManifest = MANIFEST.nuFiles || {};
+  const pdfManifest = MANIFEST.officialPdfs || {};
+  const repoManifest = MANIFEST.githubRepos || {};
+
+  let nuBooksDone = 0, nuSylDone = 0;
+  for (const v of Object.values(nuManifest)) {
+    if (v.status === 'Completed') {
+      if ((v.localPath || '').includes('Official_NU_Textbooks')) nuBooksDone++;
+      else nuSylDone++;
+    }
+  }
+  if (nuSylDone > 0) { srcCounts['SRC-077'] = { status: nuSylDone >= 265 ? 'Completed' : 'Partial', count: nuSylDone }; }
+  if (nuBooksDone > 0) { srcCounts['SRC-078'] = { status: nuBooksDone >= 10 ? 'Completed' : 'Partial', count: nuBooksDone }; }
+  if (nuSylDone + nuBooksDone > 0) { webCounts['WEB-01'] = nuSylDone + nuBooksDone >= 275 ? 'Completed' : 'Partial'; }
+
+  // GitHub repos
+  const repoBySrc = {};
+  let repoDoneCount = 0;
+  for (const r of Object.values(repoManifest)) {
+    if (r.status === 'Completed') {
+      repoDoneCount++;
+      repoBySrc[r.sourceId] = (repoBySrc[r.sourceId] || 0) + (r.files || 1);
+    }
+  }
+  for (const [sid, cnt] of Object.entries(repoBySrc)) {
+    srcCounts[sid] = { status: sid === 'SRC-018' ? 'Partial' : 'Completed', count: cnt };
+  }
+  if (repoDoneCount > 0) webCounts['WEB-27'] = repoDoneCount >= 6 ? 'Completed' : 'Partial';
+
+  // Official PDFs (NBR, BB, BIBM, CEVTA, MoF, BOU)
+  const pdfBySrc = {};
+  const pdfByWeb = {};
+  const officialPdfRows = [];
+  for (const [href, v] of Object.entries(pdfManifest)) {
+    officialPdfRows.push({ href, ...v });
+    if (v.status === 'Completed') {
+      if (v.sourceId) pdfBySrc[v.sourceId] = (pdfBySrc[v.sourceId] || 0) + 1;
+      if (v.webId) pdfByWeb[v.webId] = (pdfByWeb[v.webId] || 0) + 1;
+    }
+  }
+  for (const [sid, cnt] of Object.entries(pdfBySrc)) {
+    const completeThreshold = { 'SRC-049': 50, 'SRC-020': 15, 'SRC-051': 10, 'SRC-094': 80 };
+    srcCounts[sid] = { status: cnt >= (completeThreshold[sid] || 999) ? 'Completed' : 'Partial', count: cnt };
+  }
+  for (const [wid, cnt] of Object.entries(pdfByWeb)) {
+    const completeThreshold = { 'WEB-02': 50, 'WEB-13': 15, 'WEB-04': 10 };
+    webCounts[wid] = cnt >= (completeThreshold[wid] || 999) ? 'Completed' : 'Partial';
+  }
+
+  // Apply manifest updates to Job Checklist rows
+  const jobStatusOverrides = {};
+  if (repoBySrc['SRC-016']) jobStatusOverrides['JOB-001'] = 'In Progress';
+  if (pdfBySrc['SRC-002']) jobStatusOverrides['JOB-004'] = 'In Progress';
+  if (pdfBySrc['SRC-020'] || pdfBySrc['SRC-021']) jobStatusOverrides['JOB-008'] = 'In Progress';
+  if ((pdfBySrc['SRC-049'] || 0) >= 50) {
+    jobStatusOverrides['JOB-018'] = 'Completed';
+    jobStatusOverrides['JOB-021'] = 'Completed';
+  }
+  if (pdfBySrc['SRC-051']) jobStatusOverrides['JOB-022'] = 'In Progress';
+  if (repoBySrc['SRC-075']) jobStatusOverrides['JOB-034'] = 'In Progress';
+
   const srcEnd = masterSources.length + 1;
   const webEnd = groupedByWebsite.length + 1;
   const jobEnd = jobChecklist.length + 1;
@@ -566,6 +634,7 @@ async function buildWorkbook() {
   const nuUrlEnd = nuFiles.length + 1;
   const dorkEnd = searchDorks.length + 1;
   const ecoEnd = mediaEcosystem.length + 1;
+  const offPdfEnd = Math.max(2, officialPdfRows.length + 1);
 
   // ==========================================================================
   // SHEET 1: DASHBOARD & SUMMARY
@@ -606,6 +675,7 @@ async function buildWorkbook() {
     ['5. NU Direct Official Files (nu.ac.bd)', `COUNTA('NU Direct Syllabus & Books'!A2:A${nuUrlEnd})`, `COUNTIF('NU Direct Syllabus & Books'!H2:H${nuUrlEnd},"Completed")`, `COUNTIF('NU Direct Syllabus & Books'!H2:H${nuUrlEnd},"In Progress")`, `COUNTIF('NU Direct Syllabus & Books'!H2:H${nuUrlEnd},"Not Started")`, `IF(B10=0,0,C10/B10)`, 'NU Direct Syllabus & Books'],
     ['6. Search Dorks & Drive Queries', `COUNTA('Search Dorks & Drive Queries'!A2:A${dorkEnd})`, `COUNTIF('Search Dorks & Drive Queries'!F2:F${dorkEnd},"Completed")`, `COUNTIF('Search Dorks & Drive Queries'!F2:F${dorkEnd},"In Progress")`, `COUNTIF('Search Dorks & Drive Queries'!F2:F${dorkEnd},"Not Started")`, `IF(B11=0,0,C11/B11)`, 'Search Dorks & Drive Queries'],
     ['7. YouTube, Apps & Study Communities', `COUNTA('YouTube, Apps & Communities'!A2:A${ecoEnd})`, `COUNTIF('YouTube, Apps & Communities'!H2:H${ecoEnd},"Completed")`, `COUNTIF('YouTube, Apps & Communities'!H2:H${ecoEnd},"In Progress")`, `COUNTIF('YouTube, Apps & Communities'!H2:H${ecoEnd},"Not Started")`, `IF(B12=0,0,C12/B12)`, 'YouTube, Apps & Communities'],
+    ['8. Downloaded Official Govt/BOU PDFs', `COUNTA('Downloaded Official PDFs'!A2:A${offPdfEnd})`, `COUNTIF('Downloaded Official PDFs'!G2:G${offPdfEnd},"Completed")`, `COUNTIF('Downloaded Official PDFs'!G2:G${offPdfEnd},"In Progress")`, `COUNTIF('Downloaded Official PDFs'!G2:G${offPdfEnd},"Not Started")`, `IF(B13=0,0,C13/B13)`, 'Downloaded Official PDFs'],
   ];
 
   kpiRows.forEach((kr, idx) => {
@@ -622,28 +692,28 @@ async function buildWorkbook() {
     for (let c = 2; c <= 6; c++) row.getCell(c).alignment = { horizontal: 'center', vertical: 'middle' };
   });
 
-  wsDash.getCell('A15').value = 'BREAKDOWN BY PREPARATION TYPE (LIVE FORMULAS)';
-  wsDash.getCell('A15').font = { name: 'Calibri', size: 12, bold: true, color: { argb: COLORS.navy } };
+  wsDash.getCell('A16').value = 'BREAKDOWN BY PREPARATION TYPE (LIVE FORMULAS)';
+  wsDash.getCell('A16').font = { name: 'Calibri', size: 12, bold: true, color: { argb: COLORS.navy } };
 
-  const r16 = wsDash.getRow(16);
-  r16.values = ['Preparation Type', 'Sources Found', 'P1 Critical', 'Completed', 'Not Started', '% Complete', 'Target Folder'];
-  styleHeaderRow(r16, COLORS.navy);
+  const r17 = wsDash.getRow(17);
+  r17.values = ['Preparation Type', 'Sources Found', 'P1 Critical', 'Completed', 'Not Started', '% Complete', 'Target Folder (inside downloads/)'];
+  styleHeaderRow(r17, COLORS.navy);
 
   const prepTypes = [
-    ['BCS', '01_BCS'],
-    ['Govt Banks', '02_Govt_Banks'],
-    ['Private Banks', '03_Private_Banks'],
-    ['NTRCA', '04_NTRCA'],
-    ['Primary Teacher', '05_Primary_Teacher'],
-    ['Tax, VAT & C&F', '06_Tax_VAT_Customs_CNF'],
-    ['Other Govt Jobs', '07_Other_Govt_Jobs'],
-    ['Engineering & Tech Jobs', '07_Other_Govt_Jobs\\04_Power_Energy_Technical'],
-    ['National University', '08_National_University'],
-    ['Core Books & Libraries', '09_Core_Books_And_Libraries'],
+    ['BCS', 'downloads\\01_BCS'],
+    ['Govt Banks', 'downloads\\02_Govt_Banks'],
+    ['Private Banks', 'downloads\\03_Private_Banks'],
+    ['NTRCA', 'downloads\\04_NTRCA'],
+    ['Primary Teacher', 'downloads\\05_Primary_Teacher'],
+    ['Tax, VAT & C&F', 'downloads\\06_Tax_VAT_Customs_CNF'],
+    ['Other Govt Jobs', 'downloads\\07_Other_Govt_Jobs'],
+    ['Engineering & Tech Jobs', 'downloads\\07_Other_Govt_Jobs\\04_Power_Energy_Technical'],
+    ['National University', 'downloads\\08_National_University'],
+    ['Core Books & Libraries', 'downloads\\09_Core_Books_And_Libraries'],
   ];
 
   prepTypes.forEach(([pt, folder], idx) => {
-    const rNum = 17 + idx;
+    const rNum = 18 + idx;
     const row = wsDash.getRow(rNum);
     row.getCell(1).value = pt;
     row.getCell(2).value = { formula: `COUNTIF('Master Sources (By Prep Type)'!$B$2:$B$${srcEnd}, A${rNum})` };
@@ -652,21 +722,21 @@ async function buildWorkbook() {
     row.getCell(5).value = { formula: `COUNTIFS('Master Sources (By Prep Type)'!$B$2:$B$${srcEnd}, A${rNum}, 'Master Sources (By Prep Type)'!$L$2:$L$${srcEnd}, "Not Started")` };
     row.getCell(6).value = { formula: `IF(B${rNum}=0,0,D${rNum}/B${rNum})` };
     row.getCell(6).numFmt = '0.0%';
-    row.getCell(7).value = `d:\\Campus365\\Collection\\${folder}\\`;
+    row.getCell(7).value = `${folder}\\`;
     styleDataRow(row, idx % 2 === 1);
     for (let c = 2; c <= 6; c++) row.getCell(c).alignment = { horizontal: 'center', vertical: 'middle' };
   });
 
-  const totR = 17 + prepTypes.length;
+  const totR = 18 + prepTypes.length;
   const tRow = wsDash.getRow(totR);
   tRow.getCell(1).value = 'TOTAL';
-  tRow.getCell(2).value = { formula: `SUM(B17:B${totR - 1})` };
-  tRow.getCell(3).value = { formula: `SUM(C17:C${totR - 1})` };
-  tRow.getCell(4).value = { formula: `SUM(D17:D${totR - 1})` };
-  tRow.getCell(5).value = { formula: `SUM(E17:E${totR - 1})` };
+  tRow.getCell(2).value = { formula: `SUM(B18:B${totR - 1})` };
+  tRow.getCell(3).value = { formula: `SUM(C18:C${totR - 1})` };
+  tRow.getCell(4).value = { formula: `SUM(D18:D${totR - 1})` };
+  tRow.getCell(5).value = { formula: `SUM(E18:E${totR - 1})` };
   tRow.getCell(6).value = { formula: `IF(B${totR}=0,0,D${totR}/B${totR})` };
   tRow.getCell(6).numFmt = '0.0%';
-  tRow.getCell(7).value = 'All 10 Preparation Tracks Mapped';
+  tRow.getCell(7).value = 'All 10 Preparation Tracks Mapped (gitignored downloads/)';
   styleHeaderRow(tRow, COLORS.slate);
   for (let c = 2; c <= 6; c++) tRow.getCell(c).alignment = { horizontal: 'center', vertical: 'middle' };
 
@@ -694,11 +764,22 @@ async function buildWorkbook() {
   styleHeaderRow(wsSrc.getRow(1), COLORS.navy);
 
   masterSources.forEach((s, i) => {
-    const row = wsSrc.addRow(s);
+    const rowData = [...s];
+    const hit = srcCounts[s[0]];
+    if (hit) {
+      rowData[11] = hit.status;
+      rowData[12] = hit.count;
+    }
+    rowData[13] = `downloads/${s[13]}`;
+    const row = wsSrc.addRow(rowData);
     styleDataRow(row, i % 2 === 1);
     row.getCell(5).value = { text: s[4], hyperlink: s[4] };
     row.getCell(5).font = { name: 'Calibri', size: 10, color: { argb: COLORS.linkBlue }, underline: true };
     applyPriorityStyle(row.getCell(11), s[10]);
+    if (rowData[11] === 'Completed') {
+      row.getCell(12).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(12).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
     row.getCell(13).alignment = { horizontal: 'center', vertical: 'top' };
   });
   wsSrc.autoFilter = `A1:O${srcEnd}`;
@@ -725,13 +806,19 @@ async function buildWorkbook() {
   styleHeaderRow(wsWeb.getRow(1), COLORS.teal);
 
   groupedByWebsite.forEach((w, i) => {
-    const row = wsWeb.addRow(w);
+    const rowData = [...w];
+    if (webCounts[w[0]]) rowData[10] = webCounts[w[0]];
+    const row = wsWeb.addRow(rowData);
     styleDataRow(row, i % 2 === 1);
     row.getCell(3).value = { text: w[2], hyperlink: w[2] };
     row.getCell(3).font = { name: 'Calibri', size: 10, color: { argb: COLORS.linkBlue }, underline: true };
     if (w[3].startsWith('Tier 1')) {
       row.getCell(4).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
       row.getCell(4).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
+    if (rowData[10] === 'Completed') {
+      row.getCell(11).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(11).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
     }
   });
   wsWeb.autoFilter = `A1:L${webEnd}`;
@@ -756,9 +843,16 @@ async function buildWorkbook() {
   styleHeaderRow(wsJob.getRow(1), COLORS.navy);
 
   jobChecklist.forEach((j, i) => {
-    const row = wsJob.addRow(j);
+    const rowData = [...j];
+    if (jobStatusOverrides[j[0]]) rowData[7] = jobStatusOverrides[j[0]];
+    rowData[8] = `downloads/${j[8]}`;
+    const row = wsJob.addRow(rowData);
     styleDataRow(row, i % 2 === 1);
     applyPriorityStyle(row.getCell(7), j[6]);
+    if (rowData[7] === 'Completed') {
+      row.getCell(8).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(8).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
   });
   wsJob.autoFilter = `A1:J${jobEnd}`;
   applyStatusDropdown(wsJob, 'H', 2, jobEnd);
@@ -784,10 +878,17 @@ async function buildWorkbook() {
   ];
   styleHeaderRow(wsNuDept.getRow(1), COLORS.teal);
 
+  const nuBooksPartialSet = new Set(['NU-001', 'NU-011', 'NU-014', 'NU-034', 'NU-035', 'NU-036', 'NU-044', 'NU-045', 'NU-048', 'NU-050', 'NU-052']);
   nuDepartments.forEach((d, i) => {
-    const row = wsNuDept.addRow([...d, 'Not Started', 'Not Started', 'Not Started', 'Not Started', 'Not Started', 'Not Started']);
+    const sylStatus = nuSylDone >= 265 ? 'Completed' : 'Not Started';
+    const bookStatus = (nuBooksDone > 0 && nuBooksPartialSet.has(d[0])) ? 'Partial' : 'Not Started';
+    const row = wsNuDept.addRow([...d, sylStatus, 'Not Started', 'Not Started', 'Not Started', bookStatus, 'Not Started']);
     styleDataRow(row, i % 2 === 1);
     applyPriorityStyle(row.getCell(7), d[6]);
+    if (sylStatus === 'Completed') {
+      row.getCell(8).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(8).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
   });
   wsNuDept.autoFilter = `A1:M${nuDeptEnd}`;
   ['H', 'I', 'J', 'K', 'L', 'M'].forEach(col => applyStatusDropdown(wsNuDept, col, 2, nuDeptEnd));
@@ -812,13 +913,20 @@ async function buildWorkbook() {
   nuFiles.forEach((f, i) => {
     const ext = (f.href.match(/\.([a-z0-9]+)$/i)?.[1] || 'PDF').toUpperCase();
     const id = `NUF-${String(i + 1).padStart(3, '0')}`;
-    const row = wsNuUrls.addRow([id, f.prog, f.fac, f.title, ext, f.href, f.src, 'Not Started', '']);
+    const mf = nuManifest[f.href];
+    const dlStatus = mf ? mf.status : 'Not Started';
+    const localPath = mf && mf.localPath ? mf.localPath : '';
+    const row = wsNuUrls.addRow([id, f.prog, f.fac, f.title, ext, f.href, f.src, dlStatus, localPath]);
     styleDataRow(row, i % 2 === 1);
     row.getCell(5).alignment = { horizontal: 'center', vertical: 'top' };
     row.getCell(6).value = { text: f.href, hyperlink: f.href };
     row.getCell(6).font = { name: 'Calibri', size: 10, color: { argb: COLORS.linkBlue }, underline: true };
     row.getCell(7).value = { text: f.src, hyperlink: f.src };
     row.getCell(7).font = { name: 'Calibri', size: 10, color: { argb: COLORS.linkBlue }, underline: true };
+    if (dlStatus === 'Completed') {
+      row.getCell(8).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(8).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
   });
   wsNuUrls.autoFilter = `A1:I${nuUrlEnd}`;
   applyStatusDropdown(wsNuUrls, 'H', 2, nuUrlEnd);
@@ -870,9 +978,42 @@ async function buildWorkbook() {
   wsEco.autoFilter = `A1:H${ecoEnd}`;
   applyStatusDropdown(wsEco, 'H', 2, ecoEnd);
 
+  // ==========================================================================
+  // SHEET 9: DOWNLOADED OFFICIAL GOVT, NBR, BANKING & BOU PDFs (LIVE MANIFEST)
+  // ==========================================================================
+  const wsOffPdf = wb.addWorksheet('Downloaded Official PDFs', { views: [{ state: 'frozen', ySplit: 1 }] });
+  wsOffPdf.columns = [
+    { header: 'PDF ID', width: 11 },
+    { header: 'Portal Group', width: 22 },
+    { header: 'Source ID', width: 11 },
+    { header: 'Document Title', width: 52 },
+    { header: 'Size (MB)', width: 12 },
+    { header: 'Direct Download URL', width: 50 },
+    { header: 'Status', width: 14 },
+    { header: 'Local Saved Path', width: 50 },
+  ];
+  styleHeaderRow(wsOffPdf.getRow(1), COLORS.teal);
+
+  officialPdfRows.forEach((p, i) => {
+    const pid = `PDF-${String(i + 1).padStart(3, '0')}`;
+    const sizeMb = p.bytes ? Number((p.bytes / 1048576).toFixed(2)) : 0;
+    const row = wsOffPdf.addRow([pid, p.key || '', p.sourceId || '', p.title || '', sizeMb, p.href, p.status || 'Not Started', p.localPath || '']);
+    styleDataRow(row, i % 2 === 1);
+    row.getCell(5).alignment = { horizontal: 'center', vertical: 'top' };
+    row.getCell(5).numFmt = '0.00';
+    row.getCell(6).value = { text: p.href, hyperlink: p.href };
+    row.getCell(6).font = { name: 'Calibri', size: 10, color: { argb: COLORS.linkBlue }, underline: true };
+    if (p.status === 'Completed') {
+      row.getCell(7).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.okFill } };
+      row.getCell(7).font = { name: 'Calibri', size: 10, bold: true, color: { argb: COLORS.okFont } };
+    }
+  });
+  wsOffPdf.autoFilter = `A1:H${offPdfEnd}`;
+  applyStatusDropdown(wsOffPdf, 'G', 2, offPdfEnd);
+
   await wb.xlsx.writeFile(OUT_XLSX);
   console.log(`SUCCESS: Wrote expanded ${OUT_XLSX}`);
-  console.log(`v2.1 Counts -> MasterSources: ${masterSources.length}, Websites: ${groupedByWebsite.length}, JobTasks: ${jobChecklist.length}, NUDepts: ${nuDepartments.length}, NUDirectFiles: ${nuFiles.length}, SearchDorks: ${searchDorks.length}, MediaEcosystem: ${mediaEcosystem.length}`);
+  console.log(`v2.2 Counts -> MasterSources: ${masterSources.length}, Websites: ${groupedByWebsite.length}, JobTasks: ${jobChecklist.length}, NUDepts: ${nuDepartments.length}, NUDirectFiles: ${nuFiles.length} (${nuSylDone + nuBooksDone} downloaded), OfficialPDFs: ${officialPdfRows.length}, SearchDorks: ${searchDorks.length}, MediaEcosystem: ${mediaEcosystem.length}`);
 }
 
 buildWorkbook().catch(err => { console.error(err); process.exit(1); });

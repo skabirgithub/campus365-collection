@@ -6,7 +6,10 @@
   "scripts": {
     "build:tracker": "node scripts/generate_tracker_xlsx.js",
     "crawl:nu": "node scripts/crawl_nu_syllabi.js",
-    "verify:urls": "node scripts/verify_urls.js"
+    "verify:urls": "node scripts/verify_urls.js",
+    "download:nu": "node scripts/download_wave1_nu.js",
+    "download:repos": "node scripts/download_wave1_repos.js",
+    "download:official": "node scripts/download_wave1_official_pdfs.js"
   },
   "keywords": [
     "bangladesh",

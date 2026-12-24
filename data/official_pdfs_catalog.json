@@ -1,0 +1,1846 @@
+{
+  "crawledAt": "2026-12-24T22:39:07.102Z",
+  "count": 230,
+  "items": [
+    {
+      "key": "MoF_EconomicReview",
+      "sourceId": "SRC-002",
+      "webId": "WEB-08",
+      "dir": "downloads/01_BCS/00_Official_BPSC/Economic_Review",
+      "title": "ড. মোঃ খায়েরুজ্জামান মজুমদার",
+      "href": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2024/12/8e5010ed9dd04adc9058c56ffa0fa6be.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etnov26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etoct26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etsep26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etaug26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etjuly26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etjune26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etmay26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etapril26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etmarch26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etfeb26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etjan26.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etdec25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etnov25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etoct25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etsep25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etaug25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etjuly25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etjun25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etmay25.pdf"
+    },
+    {
+      "key": "BB_Official",
+      "sourceId": "SRC-020",
+      "webId": "WEB-13",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC",
+      "title": "[download]",
+      "href": "https://www.bb.org.bd//pub/monthly/econtrds/etapr25.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CPDB",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/UJK30qQGeSYRoEvGEj0nczOTL1Ko9WdKWxUBDBqn.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CPRMRBS",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/yJT5EGpCA3nL98PBaPQL7icnpWzBMRsbiptCrrsh.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CPSMEF",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/PP4TmZ0W4kBhHhs600w3DPDG63I06J3DcRGtO1Pi.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CPAI",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/QLNYj5aQ3FJPuqI1pGXQwc4L7hRunvxKhkLng7ko.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CIBFP",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/LPj419yV2mLzNOndakJ7amzs11prTFJC8XlLFCH9.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CECM",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/CQLUApiYdeqED6cQvYUahvkmfHEfbvxZx1ycOuxp.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CETS",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/hDRpANYWZFTfNFsOfRRb6WcEXe6Z1APVGLZKY19e.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CEAF",
+      "href": "https://zarss-bibm.s3.amazonaws.com/bibm_org/certification/Ytj4Tbh8P3xKOL78AdJv7yCFf0iNnUjhjGIOpESL.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "CECM",
+      "href": "https://zarss.s3-ap-southeast-1.amazonaws.com/1592889771219016213843823.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "download the CICC brochure.",
+      "href": "https://zarss.s3-ap-southeast-1.amazonaws.com/1593581032324172274477642.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "download the CICC brochure.",
+      "href": "https://zarss.s3-ap-southeast-1.amazonaws.com/159358101340703386932954.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "About DSBM",
+      "href": "https://www.bibm.org.bd/pdf_files/About%20-DSBM.pdf"
+    },
+    {
+      "key": "BIBM",
+      "sourceId": "SRC-021",
+      "webId": "WEB-14",
+      "dir": "downloads/02_Govt_Banks/00_Official_BB_BSC/BIBM",
+      "title": "DSBM Governing Body",
+      "href": "https://www.bibm.org.bd/pdf_files/MBM%20GB%20Body%20Nov%202026.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Vat",
+      "href": "https://nbr.gov.bd/uploads/publications/VAT-Instruction_(2026-27).pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "List of Organizations (Devices of Genex)",
+      "href": "https://nbr.gov.bd/uploads/publications/BIN_Holder_List.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A6%87%E0%A6%8F%E0%A6%AB%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%8F%E0%A6%B8_%E0%A6%93_%E0%A6%8F%E0%A6%B8%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%8F%E0%A6%B0_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF_(7_PAGE).pdf",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/%E0%A6%87%E0%A6%8F%E0%A6%AB%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%8F%E0%A6%B8_%E0%A6%93_%E0%A6%8F%E0%A6%B8%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%8F%E0%A6%B0_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF_(7_PAGE).pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "আয়কর পরিপত্র, ২০২৬-২০২৭",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/Aykor_Poripothro_2026-2027_BG_Press_Modify_Copy.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "আয়কর নির্দেশিকা, ২০২৬-২০২৭",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/Aykor_Nirdashikha_2026-2027_BG_Press_Modify_Copy.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "e-Return সম্পর্কিত সচরাচর জিজ্ঞাসা ও উত্তর, ২০২৬",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/FAQ_e-Return_-_2026.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "২০২৩-২০২৪ করবর্ষের স্বাভাবিক ব্যক্তি শ্রেণির করদাতার ৩য় পর্যায়ে অডিটভুক্ত রিটার্ন এর তালিকা",
+      "href": "https://nbr.gov.bd/uploads/publications/AUDIT_SELECTION_V3_2023-2024.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "জাতীয় রাজস্ব বোর্ডের ওয়েবসাইটের কর্মকর্তা তালিকা হালনাগাদকরণ ফরম (জরুরি)",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/form11.doc"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "e-VAT System এ স্বয়ংক্রিয়ভাবে অডিটের জন্য নির্বাচিত প্রতিষ্ঠানের তালিকা",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/Audit_BIN_List_(3).pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "আয়কর রিটার্ন অডিট নির্দেশনা, ২০২৫",
+      "href": "https://nbr.gov.bd/uploads/publications/Audit_Guideline_2025_Final.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Income Tax all Audit List&nbsp; (Assessment Year 2023-2024)",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/Audit_List_Assessment_Year_2023_2024.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "e-Return সম্পর্কিত সচরাচর জিজ্ঞাসা ও উত্তর, ২০২৫",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/FAQ_e-Return_-_20251.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "এ-চালান হেল্প ডেস্ক নাম্বার",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/27.iBAS_office_order_for_E-return_A-Challan_.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "ট্যাক্স ও ভ্যাটের ই-পেমেন্ট সংক্রান্ত সমস্যা সমাধানের জন্য&nbsp;ক্লিক&nbsp;করুন",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/Instructions_of_e-Payment1.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A9-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA_%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%9F%E0%A7%87_%E0%A6%86%E0%A7%9F%E0%A6%95%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%9F%E0%A6%95_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B92.pdf",
+      "href": "https://nbr.gov.bd/uploads/news-scroller/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A9-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA_%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%9F%E0%A7%87_%E0%A6%86%E0%A7%9F%E0%A6%95%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%9F%E0%A6%95_%E0%A6%89%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B92.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "CamScanner_12-24-2026_17.39_.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/CamScanner_12-24-2026_17.39_.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A6%9C%E0%A6%A8%E0%A6%BE%E0%A6%AC_%E0%A6%AE%E0%A7%8B%E0%A6%83_%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%9C_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8,_%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%8F%E0%A6%B0_%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4_%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AC_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2_(2).pdf",
+      "href": "https://nbr.gov.bd/uploads/TransferPostingVat/%E0%A6%9C%E0%A6%A8%E0%A6%BE%E0%A6%AC_%E0%A6%AE%E0%A7%8B%E0%A6%83_%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A6%B9%E0%A6%BE%E0%A6%9C_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8,_%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%8F%E0%A6%B0_%E0%A6%85%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%A4_%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AC_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2_(2).pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261224_0005.pdf",
+      "href": "https://nbr.gov.bd/uploads/ARBD/NBR_20261224_0005.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261224_0004.pdf",
+      "href": "https://nbr.gov.bd/uploads/ARBD/NBR_20261224_0004.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261224_0003.pdf",
+      "href": "https://nbr.gov.bd/uploads/ARBD/NBR_20261224_0003.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261224_0002.pdf",
+      "href": "https://nbr.gov.bd/uploads/ARBD/NBR_20261224_0002.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261224_0001.pdf",
+      "href": "https://nbr.gov.bd/uploads/ARBD/NBR_20261224_0001.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A6%9C%E0%A6%A8%E0%A6%BE%E0%A6%AC_%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%A8,_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A6%BF_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6.pdf",
+      "href": "https://nbr.gov.bd/uploads/TransferPostingVat/%E0%A6%9C%E0%A6%A8%E0%A6%BE%E0%A6%AC_%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%86%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%81%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%A8,_%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A6%BF_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A6%BF_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6-2.pdf",
+      "href": "https://nbr.gov.bd/uploads/TransferPostingVat/%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%A3%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A6%BF_%E0%A6%86%E0%A6%A6%E0%A7%87%E0%A6%B6-2.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261223_0002.pdf",
+      "href": "https://nbr.gov.bd/uploads/prlbd/NBR_20261223_0002.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_20261223_0001.pdf",
+      "href": "https://nbr.gov.bd/uploads/prlbd/NBR_20261223_0001.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A7%E0%A7%AF%E0%A7%A7_(%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A7%87%E0%A6%B0_%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A6%BE).pdf",
+      "href": "https://nbr.gov.bd/uploads/publications/%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A7%E0%A7%AF%E0%A7%A7_(%E0%A6%A7%E0%A6%BE%E0%A6%A8_%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%9F%E0%A7%87%E0%A6%B0_%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A6%BE).pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Press_Release25.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/Press_Release25.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Press_Release_of_9-26_10-26.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/Press_Release_of_9-26_10-26.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "eReturn_Press_Release-2026.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/eReturn_Press_Release-2026.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Press_Release_pdf.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/Press_Release_pdf.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "Press_Release_Fraud_Alert_1.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/Press_Release_Fraud_Alert_1.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "NBR_Tax_collection_May_2026.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/NBR_Tax_collection_May_2026.pdf"
+    },
+    {
+      "key": "NBR_Main",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts",
+      "title": "E-Auction_Dhaka_Costoms_House.pdf",
+      "href": "https://nbr.gov.bd/uploads/public-notice/E-Auction_Dhaka_Costoms_House.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/regulations/acts/income-tax-acts/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Vat",
+      "href": "https://nbr.gov.bd//uploads/publications/VAT-Instruction_(2026-27).pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Authentic English Text (Income Tax Act, 2023)",
+      "href": "https://nbr.gov.bd/uploads/acts/3190-SRO-404-NBR-16_October_2025(10455-10741).pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "আয়কর (সংশোধন) অধ্যাদেশ-৫৯, ২০২৫",
+      "href": "https://nbr.gov.bd/uploads/acts/%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6_%E0%A6%A8%E0%A6%82-%E0%A7%AB%E0%A7%AF,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "অর্থ সংক্রান্ত কতিপয় আইন (দ্বিতীয় সংশোধন) অধ্যাদেশ, ২০২৫ (অধ্যাদেশ নং-৫২, ২০২৫)",
+      "href": "https://nbr.gov.bd/uploads/acts/%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-52,_2025.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Income Tax Act, 2023 (English)",
+      "href": "https://nbr.gov.bd/uploads/acts/Income_tax_act_2023.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Income Tax Act-2023",
+      "href": "https://nbr.gov.bd/uploads/acts/Income_Tax_act.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "The Gift Tax Act-1990",
+      "href": "https://nbr.gov.bd/uploads/acts/22.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "The Travel Tax Act-2003",
+      "href": "https://nbr.gov.bd/uploads/acts/23.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "IT Ordinance, 1984 as amended up to July, 2015",
+      "href": "https://nbr.gov.bd/uploads/acts/25.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "আয়কর রিটার্ন অডিট নির্দেশিকা, ২০২৬",
+      "href": "https://nbr.gov.bd/uploads/publications/Audit_Guideline_2026_pdf.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "আয়কর আইন, ২০২৩ এর ধারা&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/%E0%A6%A8%E0%A6%97%E0%A6%A6_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%95%E0%A6%BF_(%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A7%E0%A7%AE%E0%A7%AA).pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "পণ্যের Sample পরীক্ষা ও সার্টিফিকেশন&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0_%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B2_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE_(%E0%A6%87%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%81_%E0%A6%A8%E0%A6%82-%E0%A7%A7%E0%A7%AE%E0%A7%A9).pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "ঝুঁকি ব্যবস্থাপনার ভিত্তিতে আমদানি-রপ্তানি পণ্য&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/ARMS1.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "কাস্টম হাউস, চট্টগ্রাম-এর অধিক্ষেত্র সংক্রান্ত&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/ctg_customs1.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "Import Statement-IM-7-Bond(November,2026)",
+      "href": "https://nbr.gov.bd/uploads/publications/Import_Statement-IM-7-Bond(November,2026).pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "কাস্টম হাউস, আইসিডি, চট্টগ্রাম-এর অধিক্ষেত্র&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/icd_ctg.pdf"
+    },
+    {
+      "key": "NBR_IncomeTax",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Income_Tax",
+      "title": "কাস্টমস কেন্দ্রীয় রাসায়নিক পরীক্ষাগার কমিশনারেট,&#8230;",
+      "href": "https://nbr.gov.bd/uploads/publications/%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A6%B8_%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A7%9F_%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95_%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0_%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9F,_%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E2%80%98%E0%A6%B0_%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0_%E0%A6%93_%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3%E0%A5%A4.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/regulations/acts/vat-acts/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "ব্যাখ্যা পত্র নং-০৭/মূসক/২০২০, (মূসক ৪.৩) দাখিল সংক্রান্ত বিষয়ে স্পষ্টীকরণ ও দিক নির্দেশনা প্রদান",
+      "href": "https://nbr.gov.bd/uploads/acts/IMG_20201006_0006.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Value Added Tax Act, 1991",
+      "href": "https://nbr.gov.bd/uploads/acts/5.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Value Added Tax and Supplementary Duty Act, 2012",
+      "href": "https://nbr.gov.bd/uploads/acts/6.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Value Added Tax and Supplementary Duty Act, 2012 (English - Draft)",
+      "href": "https://nbr.gov.bd/uploads/acts/18.pdf"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Value Added Tax and Supplementary Duty Act, 2012 (Bangla)",
+      "href": "https://nbr.gov.bd/uploads/acts/21.doc"
+    },
+    {
+      "key": "NBR_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT",
+      "title": "Development Surcharge and Levy (Imposition and Collection) Act, 2015",
+      "href": "https://nbr.gov.bd/uploads/acts/26.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/regulations/acts/customs-acts/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Authentic English Text (Customs Act, 2023)",
+      "href": "https://nbr.gov.bd/uploads/acts/Customs_Act_23_English.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs Act-1969 (Amendment) (Again Uploaded)",
+      "href": "https://nbr.gov.bd/uploads/acts/Customs-act-amend-2022-20231.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs Act-2023 (Amendment) (Again uploaded)",
+      "href": "https://nbr.gov.bd/uploads/acts/Act_Amendment_FY_2024-2025.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs Act-2023",
+      "href": "https://nbr.gov.bd/uploads/acts/Customs_act-2023.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs Act, 1969 (English)",
+      "href": "https://nbr.gov.bd/uploads/acts/7.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs Act, 1969 (Bangla)",
+      "href": "https://nbr.gov.bd/uploads/acts/8.pdf"
+    },
+    {
+      "key": "NBR_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs",
+      "title": "Customs ACT -2014",
+      "href": "https://nbr.gov.bd/uploads/acts/19.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/regulations/rules/vat-rules/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Authentic English Text (VAT and Supplementary Duty Rules, 2016)",
+      "href": "https://nbr.gov.bd/uploads/rules/Authentic_English_Text_VAT_Rules_2016.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Amendment of VAT Rules, 1991",
+      "href": "https://nbr.gov.bd/uploads/rules/SRO_189_18_803.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Amendment of Value Added Tax Rules, 1991",
+      "href": "https://nbr.gov.bd/uploads/rules/VATSRO-789.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Value Added Tax and Supplementary Duty Rules, 2016",
+      "href": "https://nbr.gov.bd/uploads/rules/VATR2016.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Value Added Tax Rules, 1991",
+      "href": "https://nbr.gov.bd/uploads/rules/6.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Amendment of VAT Rules, 1991",
+      "href": "https://nbr.gov.bd/uploads/rules/8.pdf"
+    },
+    {
+      "key": "NBR_Rules_VAT",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/VAT_Rules",
+      "title": "Value Added Tax (VAT) Rules amendment",
+      "href": "https://nbr.gov.bd/uploads/rules/13.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "Customs",
+      "href": "https://nbr.gov.bd/regulations/rules/customs-rules/uploads/public-notice/Final_Report_for_Print_10.10_.2021-compressed_.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "Customs Risk Management Rules, 2025",
+      "href": "https://nbr.gov.bd/uploads/rules/10mar.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "এক্সপ্রেস পদ্ধতির আওতাভুক্ত পণ্যচালান দ্রুত খালাসকরণ বিধিমালা, ২০২৪",
+      "href": "https://nbr.gov.bd/uploads/rules/%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8_%E0%A6%AA%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A4%E0%A6%BF%E0%A6%B0_%E0%A6%86%E0%A6%93%E0%A6%A4%E0%A6%BE%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4_%E0%A6%AA%E0%A6%A3%E0%A7%8D%E0%A6%AF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8_%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4_%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A6%B0%E0%A6%A3_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "অথরাইজড ইকোনোমিক অপারেটর (স্বীকৃতি প্রদান ও পরিচালনা) বিধিমালা, ২০২৪",
+      "href": "https://nbr.gov.bd/uploads/rules/%E0%A6%85%E0%A6%A5%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%A1_%E0%A6%87%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%85%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9F%E0%A6%B0_(%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8_%E0%A6%93_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE)_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA1.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "SRO-217-Ain-2024-67-Customs",
+      "href": "https://nbr.gov.bd/uploads/rules/%E0%A6%85%E0%A6%A5%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%A1_%E0%A6%87%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B%E0%A6%AE%E0%A6%BF%E0%A6%95_%E0%A6%85%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%9F%E0%A6%B0_(%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8_%E0%A6%93_%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%A8%E0%A6%BE)_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "SRO-203-Ain-2024-55-Customs_Baggage-Rules-New",
+      "href": "https://nbr.gov.bd/uploads/rules/42._SRO-203-Ain-2024-55-Customs_Baggage-Rules-New__.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "Baggage rule amendment FY: 2019-20",
+      "href": "https://nbr.gov.bd/uploads/rules/Baggage_Rule_Amend-for_FY_2019-20.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "Rules for speedy disposal and disposal of perishable goods, 2021",
+      "href": "https://nbr.gov.bd/uploads/rules/IMG_20210829_0005.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "C&F Agents licensing Rules, 2016",
+      "href": "https://nbr.gov.bd/uploads/rules/16.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "Advance Rulings Rules, 2016",
+      "href": "https://nbr.gov.bd/uploads/rules/17.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "BAGGAGE RULES,2016",
+      "href": "https://nbr.gov.bd/uploads/rules/9.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "TRANSFER OF RESIDENCE RULES CORRECTION",
+      "href": "https://nbr.gov.bd/uploads/rules/11.pdf"
+    },
+    {
+      "key": "NBR_Rules_Customs",
+      "sourceId": "SRC-049",
+      "webId": "WEB-02",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/00_Official_NBR_Acts/Customs_Rules",
+      "title": "BONDED WARE HOUSE LICENSING RULES CORRECTION",
+      "href": "https://nbr.gov.bd/uploads/rules/12.pdf"
+    },
+    {
+      "key": "BD_Customs",
+      "sourceId": "SRC-050",
+      "webId": "WEB-03",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/Bangladesh_Customs",
+      "title": "Work Distribution",
+      "href": "http://www.bangladeshcustoms.gov.bd/download/Work-Distribution-of-NBR.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NEWES lETTER -",
+      "href": "https://cevta.gov.bd/assets/document/scroll-news/resource_1784712221GBgrgnVX0HCSDXi.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "অফিস সহায়ক, পাম্প অপারেটর, বাবুর্চি, ড্রাইভার, প্রজেক্ট অপারেট, লাইনম্যান ইলেকট্রিশিয়ান পদে লিখিত পরীক্ষা আসন বিন্যাস (বেলা ৩.৩০ ঘটিকা থেকে ৪.৩০ ঘটিকা পর্যন্ত) -",
+      "href": "https://cevta.gov.bd/assets/document/scroll-news/resource_1781266747XdZUxk1wr5RAgot.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "নিলাম বিজ্ঞপ্তি 12-06-2026",
+      "href": "https://cevta.gov.bd/assets/document/notices/notice_17965345117uGtXAWsjVKSdOi.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NOC of Rupan Chakma, ARO 09-22-2026",
+      "href": "https://cevta.gov.bd/assets/document/notices/notice_17900487388vUKz7cSU85qtyk.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "OTM tender notice 09-21-2026",
+      "href": "https://cevta.gov.bd/assets/document/notices/notice_1790048296YM4lxU7C7iBLCRm.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NOC of Foizun Nahar, ARO 09-17-2026",
+      "href": "https://cevta.gov.bd/assets/document/notices/notice_1789627454CJQQ7vSpBO3qc0q.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NOC of Mosammat Ferdousi Akter, ARO 09-17-2026",
+      "href": "https://cevta.gov.bd/assets/document/notices/notice_1789627276mmig1hHzHAKt8p2.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NEWES lETTER",
+      "href": "https://cevta.gov.bd/assets/document/newsnews_1784712136AluXWWbHxgITLev.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের মৌখিক পরীক্ষার তারিখ এবং সময়সূচী",
+      "href": "https://cevta.gov.bd/assets/document/newsnews_1781426539ehI2DE8RT57sji3.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "বিজ্ঞপ্তি",
+      "href": "https://cevta.gov.bd/assets/document/%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80%20%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%AC%20%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%20%E0%A6%AA%E0%A6%A6%E0%A7%87%20%E0%A6%AA%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%A4%E0%A6%BF%E0%A6%B0%20%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%A4%20%E0%A6%A6%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%20%E0%A6%86%E0%A6%B9%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A8%20.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "Corrigendum of e- Tender Notice",
+      "href": "https://cevta.gov.bd/assets/document/tender/tender_1778405078qoFc2skqsWtTKo6.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "e-Tender Notice",
+      "href": "https://cevta.gov.bd/assets/document/tender/tender_17784050478XagL9xjlaYznxX.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "কোটেশন বিজ্ঞপ্তি",
+      "href": "https://cevta.gov.bd/assets/document/tender/tender_1731826553oxgMN6nTNpEeuPr.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "জাতীয় রাজস্ব বোর্ডের চেয়ারম্যান এর পক্ষে সদস্য (কাস্টমস: নীতি ও আইসিটি), কাস্টমস অনুবিভাগ, জাতীয় রাজস্ব বোর্ড এর মধ্যে স্বাক্ষরিত বার্ষিক কর্ম সম্পাদক চুক্তি ।",
+      "href": "https://cevta.gov.bd/assets/document/apa/apa_1746530775SJmDPQUhZ1OjToz.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "NBR General Order for Implementing Right To Information Act, 2009",
+      "href": "https://cevta.gov.bd/assets/document/rti/rti_1731833643lCCyRwOJx92qdlU.pdf"
+    },
+    {
+      "key": "CEVTA",
+      "sourceId": "SRC-051",
+      "webId": "WEB-04",
+      "dir": "downloads/06_Tax_VAT_Customs_CNF/04_CNF_Agent_Prep/CEVTA",
+      "title": "সিটিজেন চার্টার",
+      "href": "https://cevta.gov.bd/assets/document/citizen-charter/citizen-charter_1744722889xtWv7ubzI0AnHiF.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "Bachelor of Education (BEd)",
+      "href": "https://ebookbou.edu.bd/guide/bed_learner_guide_270319.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "Master of Education (MEd)",
+      "href": "https://ebookbou.edu.bd/guide/med_study_guide_240419.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Bangla,",
+      "href": "https://ebookbou.edu.bd/guide/hb_bang_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->History,",
+      "href": "https://ebookbou.edu.bd/guide/hb_histo_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Islamic Studies,",
+      "href": "https://ebookbou.edu.bd/guide/hb_is_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Philosophy,",
+      "href": "https://ebookbou.edu.bd/guide/hb_philo_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Sociology,",
+      "href": "https://ebookbou.edu.bd/guide/hb_soci_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Political Science,",
+      "href": "https://ebookbou.edu.bd/guide/hb_poli_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Law",
+      "href": "https://ebookbou.edu.bd/guide/hb_law_hons_281019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Bangla,",
+      "href": "https://ebookbou.edu.bd/guide/ma_bangla_hb_031019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->History,",
+      "href": "https://ebookbou.edu.bd/guide/ma_history_hb_031019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Islamic Studies,",
+      "href": "https://ebookbou.edu.bd/guide/ma_islamic_hb_031019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Sociology,",
+      "href": "https://ebookbou.edu.bd/guide/mss_sociology_hb_031019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Political Science,",
+      "href": "https://ebookbou.edu.bd/guide/mss_political_hb_031019.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "-->Philosophy",
+      "href": "https://ebookbou.edu.bd/guide/ma_philosophy_hb_011221.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "B.Ag.Ed, DYDW, CLP, CPFP",
+      "href": "https://ebookbou.edu.bd/guide/sard_learners_guide-2016.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "SSC,",
+      "href": "https://ebookbou.edu.bd/guide/ssc_guide_17_220318.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "HSC,",
+      "href": "https://ebookbou.edu.bd/guide/hsc_guide20_180320.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "BBS,",
+      "href": "https://ebookbou.edu.bd/guide/bbs_learners_guide_230517.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "BBA (Bangla Medium)",
+      "href": "https://ebookbou.edu.bd/guide/bba_bn_student_guide_071124.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "DCSA,",
+      "href": "https://ebookbou.edu.bd/guide/dcsa_guide_201218.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "MDMR",
+      "href": "https://ebookbou.edu.bd/guide/flyer_mdmr_090717.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "MBA,",
+      "href": "https://ebookbou.edu.bd/guide/mba_hb_061119.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "CEMBA/CEMPA",
+      "href": "https://ebookbou.edu.bd/guide/cemba_prospectus_130917.pdf"
+    },
+    {
+      "key": "BOU_Home_Guides",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/00_Program_Guides",
+      "title": "PGDM/CIM",
+      "href": "https://ebookbou.edu.bd/guide/pgdm191_hb_141019.pdf"
+    },
+    {
+      "key": "BOU_BA_BSS",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BA_BSS",
+      "title": "Code: BBA-2302 বাংলা ভাষা-২ (আবশ্যিক)",
+      "href": "https://ebookbou.edu.bd/Books/Text/SSHL/BABSS/BBA_2302_2024.pdf"
+    },
+    {
+      "key": "BOU_BA_BSS",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BA_BSS",
+      "title": "Code: BGE-5304 ভূগোল ও পরিবেশ-৪ Code: BGE-5304 ভূগোল ও পরিবেশ-৪ -->",
+      "href": "https://ebookbou.edu.bd/Books/Text/SSHL/BABSS/BGE_5304_full.pdf"
+    },
+    {
+      "key": "BOU_BBA_EN",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BBA_English",
+      "title": "Code: BBA 1301 Introduction to Business Code: BBA 1302 Financial Accounting-I Code: BBA 1303 Business English Code: BBA 1304 Business Mathematics 2ND LEVEL Code: BBA 2305 Fundamentals of Management Code: BBA 2306 Principles of Marketing Code: BBA 2307 Microeconomics Code: BBA 2308 Business Communication Code: BBA 2309 Computer Application in Business 3RD LEVEL Code: BBA 3310 Business Law Code: BBA 3311 Macroeconomics Code: BBA 3312 Fundamentals of Statistics Code: BBA 3313 Law and Practice of Banking Code: BBA 3314 Fundamentals of Business Finance Title: FINANCIAL ACCOUNTING Title:MICROECONOMICS --> 4TH LEVEL Code: BBA 4317 Organizational Behavior Code: BBA 4319 Marketing Management 5TH LEVEL Code: BBA 5320 Industrial and Company Law Code: BBA 5321 Financial Management and Policy Code: BBA 5322 Entrepreneurship Development and Small Business Management 6TH LEVEL Code: BBA 6326 Human Resource Management Code: BBA 6329 Taxation and Public Finance 7TH LEVEL Code: BBA 7332 Business Ethics 8TH LEVEL (For Major in HRM) Code: BBA 8344 Industrial Relations Code: BBA 8345 Total Quality Management 8TH LEVEL (For Major in Marketing) Code: BBA 8346 Services Marketing #submain { margin:0 auto; width:100%; } #sub-left { float:left; width:50%; color:#FCC; } #sub-right { float:right; width:50%; text-align: right; } Disclaimer All contents of this website like texts, images, graphics, audios and videos are the property of BOU. Electronic version (eBook) of books in this site are not traditional text book, these are especially designed books of modular format for ODL based students/learners. The Bangladesh Open University (BOU) is to keep information on this website up-to-date, but does not guarantee the accuracy and reliability.",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/BBA/bba_1301.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 1301 Principles of Management",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_1301_full.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 1302 Principles of Marketing",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_1302_full.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 1303 Financial Accounting",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_1303.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code:MBA 1304 Microeconomics",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_1304_full.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 2305 Business Mathematics Code:MBA 2306 Business Mathematics -->",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_2305.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 2307 Business Statistics For Decision Making",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_2307.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 2308 Organizational Behavior",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_2308.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 2309 Human Resource Management",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/MBA_2309.pdf"
+    },
+    {
+      "key": "BOU_MBA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/MBA",
+      "title": "Code: MBA 2310 Managerial Economics",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOB/MBA/mba_2310.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1522 ব্যবসায় শিক্ষা শিক্ষণ-১",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/soe_edbn_1522_business_1_3.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1523 ইংরেজি শিক্ষণ-১",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/soe_edbn_1523_teaching_eng_1.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-2523 ইংরেজি শিক্ষণ-২",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/soe_edbn_2523.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-2532 কৃষি শিক্ষা শিক্ষণ-২",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/soe_edbn_2532.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1401 মাধ্যমিক শিক্ষা",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1401/edbn_1401.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1402 শিখন-শেখানো দক্ষতা ও কৌশল",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1402/edbn_1402.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1403 শিক্ষায় আইসিটি",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1403/edbn_1403.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1411 বাংলা শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1411/edbn_1411.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1412 Teaching English",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1412/edbn_1412.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1416 বাংলাদেশ ও বিশ্বপরিচয় শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1416/edbn_1416.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1417 ভূগোল ও পরিবেশ শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1417/edbn_1417.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1418 অ্যাডভান্সড আইসিটি শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1418/edbn_1418.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1421 গণিত শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1421/edbn_1421.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1422 পদার্থবিজ্ঞান শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1422/edbn_1422.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1423 রসায়ন শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1423/edbn_1423.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1424 জীববিজ্ঞান শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1424/edbn_1424.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1431 ব্যবসায় উদ্যোগ শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1431/edbn_1431.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1432 হিসাববিজ্ঞান শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1432/edbn_1432.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-1433 ফিন্যান্স ও ব্যাংকিং শিক্ষণ",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn1433/edbn_1433.pdf"
+    },
+    {
+      "key": "BOU_BEd",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/BEd",
+      "title": "CODE:EDBN-2401 শিখন ও শিখনযাচাই",
+      "href": "https://ebookbou.edu.bd/Books/Text/SOE/BEd/edbn_2401_2022.pdf"
+    },
+    {
+      "key": "BOU_DCSA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/DCSA_ComputerScience",
+      "title": "CODE: DCSA 3302 MICROCOMPUTER TROUBLESHOOTING",
+      "href": "https://ebookbou.edu.bd/Books/Text/SST/DCSA/DCSA_3302_full.pdf"
+    },
+    {
+      "key": "BOU_DCSA",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/DCSA_ComputerScience",
+      "title": "CODE: DCSA 3303 COMPUTER NETWORKS",
+      "href": "https://ebookbou.edu.bd/Books/Text/SST/DCSA/DCA_3303_full.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ১৬৫১ বাংলা প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1651_2026.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "Code:SSC 1652 Title: English One",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1652_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ১৬৫৪ ইসলাম ও নৈতিক শিক্ষা",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1654_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ১৬৫৫ হিন্দুধর্ম ও নৈতিক শিক্ষা",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1655_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ১৬৫৬ খ্রিষ্টধর্ম ও নৈতিক শিক্ষা",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1656_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ১৬৫৯, বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_1659_2026.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড:২৬৫১ বাংলা দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2651_2026.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "Course Code : 2652 ENGLISH TWO",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2652_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড:২৬৭১ অর্থনীতি",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2671_2022.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ২৬৭২ পৌরনীতি ও নাগরিকতা (দ্বিতীয় বর্ষ)",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2672_2025.pdf"
+    },
+    {
+      "key": "BOU_SSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/SSC",
+      "title": "কোর্স কোড: ২৬৮১ বাংলাদেশ ও বিশ্বপরিচয়",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/SSC/ssc_2681_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫১ বাংলা প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1851_2026.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "Course Code: 1852 English One",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1852_2026.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫৫ ইতিহাস প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1855_2026.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫৬ ইসলামের ইতিহাস ও সংস্কৃতি প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1856_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫৭ পৌরনীতি ও সুশাসন প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1857_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫৮ অর্থনীতি প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1858_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৫৯ সমাজবিজ্ঞান প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1859_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: ১৮৬০ যুক্তিবিদ্যা প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1860_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: ১৮৬১ ইসলাম শিক্ষা ১ম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1861_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৬২ সমাজকর্ম প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1862_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-১৮৮৮ উৎপাদন ব্যবস্থাপনা ও বিপণন প্রথম পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_1888_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৫১ বাংলা দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2851_2026.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "Course Code: HSC-2852 ENGLISH TWO",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2852_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৫৫ ইতিহাস দ্বিতীয় পত্র (স্টাডি গাইড) কোর্স কোড: এইচএসসি-২৮৫৬ ইসলামের ইতিহাস ও সংস্কৃতি দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2855_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৫৭ পেীরনীতি ও সুশাসন দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2857_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৫৮ অর্থনীতি দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2858_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৫৯ সমাজবিজ্ঞান দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2859_2025.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৬০ যুক্তিবিদ্যা দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2860_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৬১ ইসলাম শিক্ষা দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2861_2022.pdf"
+    },
+    {
+      "key": "BOU_HSC",
+      "sourceId": "SRC-094",
+      "webId": "WEB-23",
+      "dir": "downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/HSC",
+      "title": "কোর্স কোড: এইচএসসি-২৮৬২ সমাজকর্ম দ্বিতীয় পত্র",
+      "href": "https://ebookbou.edu.bd/Books/Text/OS/HSC/hsc_2862_2022.pdf"
+    }
+  ]
+}
