@@ -207,6 +207,7 @@ function extractInlineMcqs(text, meta) {
   const deepSources = [
     { file: 'downloads/11_Site_Deep_Downloads/sattacademy_com/sattacademy_all_mcqs_combined.json', label: 'sattacademy.com (Deep)' },
     { file: 'downloads/11_Site_Deep_Downloads/avijatra_com/avijatra_all_mcqs_combined.json', label: 'avijatra.com (Deep)' },
+    { file: 'downloads/11_Site_Deep_Downloads/avijatra_com/03_board_questions/avijatra_board_mcqs_all.json', label: 'avijatra.com (HSC/SSC/JSC Boards)' },
   ];
   for (const ds of deepSources) {
     const fp = path.join(ROOT, ds.file);

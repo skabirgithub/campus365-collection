@@ -1,0 +1,40 @@
+{
+  "source": "avijatra.com/board-questions",
+  "started_at": "2026-12-25T09:03:18.157Z",
+  "completed_at": "2026-12-25T09:26:39.453Z",
+  "output_dir": "downloads/11_Site_Deep_Downloads/avijatra_com/03_board_questions",
+  "summary": {
+    "board_hubs_total": 435,
+    "board_hubs_with_subjects": 429,
+    "subject_leaves_discovered": 9366,
+    "mcq_papers_saved": 2147,
+    "cq_papers_saved": 2029,
+    "total_papers_saved": 4176,
+    "mcqs_raw": 51829,
+    "mcqs_unique": 44383,
+    "mcqs_with_answer": 44115,
+    "cqs_raw": 16039,
+    "cqs_unique": 12829,
+    "diagram_images_linked": 8422,
+    "by_level": {
+      "HSC": {
+        "mcqPapers": 1171,
+        "cqPapers": 1413,
+        "mcqs": 27363,
+        "cqs": 11055
+      },
+      "JSC": {
+        "mcqPapers": 42,
+        "cqPapers": 0,
+        "mcqs": 685,
+        "cqs": 0
+      },
+      "SSC": {
+        "mcqPapers": 934,
+        "cqPapers": 616,
+        "mcqs": 23781,
+        "cqs": 4984
+      }
+    }
+  }
+}

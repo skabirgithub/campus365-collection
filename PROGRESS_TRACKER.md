@@ -1,12 +1,12 @@
-# Campus365 Collection — Master Progress Tracker (v3.3 — 13.19 GB Collected!)
+# Campus365 Collection — Master Progress Tracker (v3.4 — 13.51 GB / 150,968 MCQs!)
 
 > **Workspace:** `d:\Campus365\Collection`  
-> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**12,810 files | 13,504.37 MB / 13.19 GB collected!**)  
-> **Unified Campus365 MCQ Dataset:** `downloads/00_UNIFIED_CAMPUS365_DATASET/` (**107,753 deduplicated unique MCQs** in JSON + Excel-ready UTF-8 CSV + 12 per-category JSONs!)  
+> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**16,872 files | 13,835.12 MB / 13.51 GB collected!**)  
+> **Unified Campus365 MCQ Dataset:** `downloads/00_UNIFIED_CAMPUS365_DATASET/` (**150,968 deduplicated unique MCQs** in JSON + Excel-ready UTF-8 CSV + 12 per-category JSONs!)  
 > **Companion Excel Workbook (11 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
 > **NU Prescribed Writers & Book Lists (Extracted from 246 Official Syllabi):** `downloads/08_National_University/03_Book_Lists_And_Guides/NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md` (**9,199 prescribed writer/book entries!**)  
 > **Master Public Google Drive Links Index:** `downloads/MASTER_GOOGLE_DRIVE_LINKS_INDEX.md` (1,669 Wave 3 links) + `downloads/11_Site_Deep_Downloads/talimit_net/TALIMIT_ALL_LINKS_INDEX.md` (**7,683** Talimit Drive IDs!)  
-> **Last Updated:** 2026-12-25 (Wave 6 Complete: SattAcademy + Avijatra + Talimit Deep Downloads → **107,753 Unique MCQs** & **13.19 GB** Total Archive)
+> **Last Updated:** 2026-12-25 (Wave 6B Complete: Avijatra Full HSC/SSC/JSC Board MCQ & CQ Deep Crawl → **4,179 Board Papers**, **150,968 Unique MCQs**, **13.51 GB** Total Archive)
 
 ---
 
@@ -14,7 +14,7 @@
 
 | Organized Folder (`downloads/...`) | Files on Disk | Size (MB) | Key Collected Assets |
 | :--- | :---: | :---: | :--- |
-| **`00_UNIFIED_CAMPUS365_DATASET/`** | **15** | **311.74** | **107,753 deduplicated unique MCQs**: `campus365_unified_mcqs.json` (120.2 MB), Excel-ready UTF-8 BOM `campus365_unified_mcqs.csv` (75.1 MB), 12 category JSON splits (`BCS`: 11,343, `NTRCA & Primary`: 16,102, `Bank Jobs`: 5,210, `Tax/VAT/C&F`: 5,254, `Other Govt Jobs & BJS`: 28,416, `Bangla GK`: 5,180, `English GK`: 5,173, `NU`: 1,242, `Admission`: 162, `Academic & Board`: 29,636) |
+| **`00_UNIFIED_CAMPUS365_DATASET/`** | **15** | **457.37** | **150,968 deduplicated unique MCQs**: `campus365_unified_mcqs.json` (174.1 MB), Excel-ready UTF-8 BOM `campus365_unified_mcqs.csv` (114.5 MB), 12 category JSON splits (`BCS`: 11,343, `NTRCA & Primary`: 16,102, `Bank Jobs`: 7,451, `Tax/VAT/C&F`: 5,528, `Other Govt Jobs & BJS`: 28,416, `Bangla GK`: 5,180, `English GK`: 5,173, `NU`: 1,242, `Admission`: 162, `Academic & Board`: 70,336) |
 | **`01_BCS/`** | **3,618** | **371.54** | 42 structured 10th–50th BCS JSON files (`bcs-console`), `Bangla-MCQ` (NOIRBETTIK), `BCS-Question-Bank`, `porikha.com` (500 posts), `exambd.net` (400 posts + 402 Drive links), `talimit.net` (113 posts + 233 Drive links), `wikijana.com` (243 posts + PDFs), `porikkhabd.com` (80 pages), `bcsjobsolution.com` (80 pages), `avijatra.com` (70 pages), `biddabari.com` (60 pages + 8 PDFs), `sattacademy.com` (60 pages), MoF Economic Review PDF |
 | **`02_Govt_Banks/`** | **32** | **88.86** | 20 official Bangladesh Bank publications, 8 BIBM banking research PDFs, Bank Company Act 1991, `questionarchive.com` (100 Bank exam pages) |
 | **`03_Private_Banks/`** | **39** | **4.24** | `masterclass.com.bd` (44 pages + **35 downloaded Private Bank PDFs**), `shikkhangon.com` (32 Private/Islami Bank pages) |
@@ -24,9 +24,9 @@
 | **`08_National_University/`** | **539** | **2,723.57** | **278 / 278 (100%) official `nu.ac.bd` files** (+ **10 Official NU Textbooks**), **9,199 prescribed writer/book entries** extracted from all 246 syllabi (`NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md`), **71 NU English Honours/Masters classics** (142 TXT+EPUB organized Year 1 → Masters), **18 OpenStax CC-BY textbooks (2.02 GB)** in `05_Books_By_Department/`, **10 DOAB/Archive.org dept textbooks (99.7 MB)**, plus `zanobd`, `educationsinbd`, `nubd24` (25 PDFs), `courstika`, `nustudyhub`, `mmritbd`, `nuquestionbank` |
 | **`09_Core_Books_And_Libraries/`** | **2,675** | **3,187.79** | **16 OpenStax CC-BY Textbooks (1.42 GB)** + **2,650 official BOU Bangla/English textbook PDFs (1.77 GB)** across ALL 16 programs (`BA/BSS`, `BBS`, `BBA`, `MBA EN/BN`, `CEMBA/CEMPA`, `B.Ed`, `M.Ed`, `B.M.Ed`, `C.Ed`, `DCSA/CSE`, `B.Ag.Ed`, `BSN`, `SSC`, `HSC`), + **9 Bangla Wikisource classics** |
 | **`10_Public_Drive_Collections/`** | **102** | **504.05** | **111 downloaded live public Google Drive PDFs (504.4 MB)** via `gdrive readonly` across 12 BD portals (`exambd_net` 34, `courstika_com` 30, `eea_bd` 10, `admissionwar_com` 8, `educationsinbd_com` 7, `wikijana_com` 5, `zanobd_com` 4, `masterclass_com_bd` 4, `talimit_net` 3, `nubd24_com` 3, `engineeringclassroom_com` 2, `porikha_com` 1) |
-| **`11_Site_Deep_Downloads/`** | **5,453** | **5,839.91** | **Wave 6 Deep Downloads (3 Major Portals):** `sattacademy_com/` (2,701 files, 1,374.7 MB — **299 open handnote ZIPs [689 MB]** + **1,300/1,300 PDF question paper scans [2,280 files, 678 MB]** + 118 MCQ sets [1,680 unique MCQs] + 258 free books cataloged); `avijatra_com/` (2,373 files, 213.2 MB — **94,105 unique structured Qs** [64,848 w/ answers] across 2,475 Job leaves + 518 Practice chapters + 120 Board pages); `talimit_net/` (379 files, 4,252.0 MB — all **1,444 posts** & **7,683 Drive IDs** indexed + **369 PDFs [4.22 GB]** downloaded across Govt Jobs, NU & Admission) |
+| **`11_Site_Deep_Downloads/`** | **9,515** | **6,025.03** | **Wave 6 Deep Downloads (3 Major Portals):** `sattacademy_com/` (2,701 files, 1,374.7 MB — **299 open handnote ZIPs [689 MB]** + **1,300/1,300 PDF question paper scans [2,280 files, 678 MB]** + 118 MCQ sets [1,680 unique MCQs] + 258 free books cataloged); `avijatra_com/` (6,435 files, 398.3 MB — **94,105 Job/Practice Qs** + **4,179 HSC/SSC/JSC Board MCQ & CQ papers** organized as `<LEVEL>/<BOARD_YEAR>/<MCQ\|CQ>/<Subject>.json` with **44,383 unique Board MCQs** [99.4% w/ answers], **12,829 unique CQs** & **8,422 diagram links**); `talimit_net/` (379 files, 4,252.0 MB — all **1,444 posts** & **7,683 Drive IDs** indexed + **369 PDFs [4.22 GB]** downloaded across Govt Jobs, NU & Admission) |
 | **`MASTER_GOOGLE_DRIVE_LINKS_INDEX.md`** | **1** | **0.59** | **1,669 unique public Google Drive links** deduplicated across Wave 3 portals (+ 7,683 Talimit Drive IDs indexed in `11_Site_Deep_Downloads/talimit_net/`) |
-| **GRAND TOTAL** | **12,810** | **13,504.37 MB (13.19 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook (v3.3)** |
+| **GRAND TOTAL** | **16,872** | **13,835.12 MB (13.51 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook (v3.4)** |
 
 ---
 
@@ -92,9 +92,10 @@ npm run download:openstax  # 16 OpenStax CC-BY NU university textbooks
 npm run download:wave3a    # 17 WP-API & Blogger-JSON BD job/tax/law/NU portals
 npm run download:wave3b    # 14 Bank/Private Bank/BCS/Engg/NU sitemap portals
 npm run compile:indices    # Wave 3B PDFs + Master 1,669 Google Drive Links Index
-npm run normalize:mcqs     # Merges & deduplicates 107,753 unique MCQs into JSON + UTF-8 CSV
+npm run normalize:mcqs     # Merges & deduplicates 150,968 unique MCQs into JSON + UTF-8 CSV
 npm run download:sattacademy # Deep open handnotes, 1,300 PDF question scans & MCQs from sattacademy.com
 npm run download:avijatra  # Deep sitemap + 2,475 Job & Academic question banks from avijatra.com
+npm run download:avijatra-board # All 435 HSC/SSC/JSC Board hubs -> 9,366 MCQ & CQ subject papers (supports --resume)
 npm run download:talimit   # Full 1,444-post crawl + direct & Drive PDFs from talimit.net (--all for HSC/SSC)
-npm run build:tracker      # Rebuilds 11-sheet Collection_Master_Tracker.xlsx (v3.3) from manifests
+npm run build:tracker      # Rebuilds 11-sheet Collection_Master_Tracker.xlsx (v3.4) from manifests
 ```

@@ -42,6 +42,10 @@ const AVI_DEEP_PATH = path.join(ROOT_DIR, 'data', 'avijatra_deep_manifest.json')
 const AVI_DEEP = fs.existsSync(AVI_DEEP_PATH)
   ? JSON.parse(fs.readFileSync(AVI_DEEP_PATH, 'utf8'))
   : null;
+const AVI_BOARD_PATH = path.join(ROOT_DIR, 'data', 'avijatra_board_manifest.json');
+const AVI_BOARD = fs.existsSync(AVI_BOARD_PATH)
+  ? JSON.parse(fs.readFileSync(AVI_BOARD_PATH, 'utf8'))
+  : null;
 const TALI_DEEP_PATH = path.join(ROOT_DIR, 'data', 'talimit_deep_manifest.json');
 const TALI_DEEP = fs.existsSync(TALI_DEEP_PATH)
   ? JSON.parse(fs.readFileSync(TALI_DEEP_PATH, 'utf8'))
@@ -711,6 +715,10 @@ async function buildWorkbook() {
     const aviPages = (av.jobLeavesWithQ || 0) + (av.acadLeavesWithQ || 0) + (av.boardWithQ || 0);
     portalSummaryRows.push(['W6-02', 'Avijatra Deep (94,105 Structured Qs / 2,371 Pages)', 'SRC-112', 'https://avijatra.com/', av.mcqs_unique || aviPages, 0, 0, 0, 'Completed', 'downloads/11_Site_Deep_Downloads/avijatra_com']);
   }
+  if (AVI_BOARD && AVI_BOARD.summary) {
+    const ab = AVI_BOARD.summary;
+    portalSummaryRows.push(['W6-04', 'Avijatra Board Questions (HSC/SSC/JSC MCQ+CQ)', 'SRC-112', 'https://www.avijatra.com/board-questions', ab.total_papers_saved || 0, 0, 0, 0, 'Completed', 'downloads/11_Site_Deep_Downloads/avijatra_com/03_board_questions']);
+  }
   if (TALI_DEEP && TALI_DEEP.summary) {
     const tl = TALI_DEEP.summary;
     const tlPdfs = (tl.direct_pdfs_downloaded || 0) + (tl.drive_files_downloaded_new || 0) + (tl.drive_files_existing || 0);
@@ -821,7 +829,7 @@ async function buildWorkbook() {
 
   wsDash.mergeCells('A1:G1');
   const tCell = wsDash.getCell('A1');
-  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.3)';
+  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.4)';
   tCell.font = { name: 'Calibri', size: 16, bold: true, color: { argb: COLORS.white } };
   tCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.navy } };
   tCell.alignment = { vertical: 'middle', horizontal: 'left', indent: 1 };

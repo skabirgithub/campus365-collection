@@ -24,6 +24,7 @@
     "download:gdrive-public": "node scripts/download_public_gdrive_pdfs.js",
     "download:sattacademy": "node scripts/download_sattacademy_deep.js",
     "download:avijatra": "node scripts/download_avijatra_deep.js",
+    "download:avijatra-board": "node scripts/download_avijatra_board_questions.js",
     "download:talimit": "node scripts/download_talimit_deep.js"
   },
   "keywords": [
