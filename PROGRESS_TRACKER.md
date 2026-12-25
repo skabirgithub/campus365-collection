@@ -34,7 +34,7 @@
 - [x] **Porikha.com** (500 posts), **ExamBD** (400 posts + 402 Drive links), **Talimit.Net** (113 posts + 233 Drive links), **WikiJana** (243 posts + PDFs)
 - [x] **PorikkhaBD** (80 pages), **BCS Job Solution** (80 pages), **Avijatra** (70 pages), **Biddabari** (60 pages + 8 PDFs), **Satt Academy** (60 pages), **BCS Study** (10 posts)
 - [x] **Ministry of Finance** (Economic Review PDF downloaded)
-- [ ] **Remaining Manual/Browser:** Official BPSC syllabus subpage PDFs (`bpsc.gov.bd`), BBS Statistical Yearbook (`bbs.gov.bd` — Gov TLS), `freemcq.com` / `mcquest.com.bd` / `studypress.org` / `livemcq.com` (JS-rendered/auth).
+- [ ] **Remaining Manual/Browser:** Official BPSC syllabus subpage PDFs (`bpsc.gov.bd`), BBS Statistical Yearbook (`bbs.gov.bd` — Gov TLS), `freemcq.com` / `mcquest.com.bd` / `studypress.org` / `livemcq.com` (JS-rendered/auth), **`qztestexam.com`** (QZ Test by Hulkenstein — added to tracker as `Blocked` / Manual Reference due to paid subscription paywall & `robots.txt` crawler disallow; Android app `com.qztestbd.app` & `/free-guideline` playlist listed in Sheet 8).
 
 ### B. Government Banks (BB & Combined BSC)
 - [x] **Bangladesh Bank** (20 official publications) & **BIBM** (8 banking research PDFs) + **Bank Company Act 1991**
