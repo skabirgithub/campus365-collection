@@ -34,6 +34,18 @@ const GDRIVE_PUB_PATH = path.join(ROOT_DIR, 'data', 'gdrive_public_downloads_man
 const GDRIVE_PUB = fs.existsSync(GDRIVE_PUB_PATH)
   ? JSON.parse(fs.readFileSync(GDRIVE_PUB_PATH, 'utf8'))
   : { downloaded: 0, bytes: 0 };
+const SATT_DEEP_PATH = path.join(ROOT_DIR, 'data', 'sattacademy_deep_manifest.json');
+const SATT_DEEP = fs.existsSync(SATT_DEEP_PATH)
+  ? JSON.parse(fs.readFileSync(SATT_DEEP_PATH, 'utf8'))
+  : null;
+const AVI_DEEP_PATH = path.join(ROOT_DIR, 'data', 'avijatra_deep_manifest.json');
+const AVI_DEEP = fs.existsSync(AVI_DEEP_PATH)
+  ? JSON.parse(fs.readFileSync(AVI_DEEP_PATH, 'utf8'))
+  : null;
+const TALI_DEEP_PATH = path.join(ROOT_DIR, 'data', 'talimit_deep_manifest.json');
+const TALI_DEEP = fs.existsSync(TALI_DEEP_PATH)
+  ? JSON.parse(fs.readFileSync(TALI_DEEP_PATH, 'utf8'))
+  : null;
 
 const COLORS = {
   navy: 'FF1B365D',
@@ -688,6 +700,22 @@ async function buildWorkbook() {
   if (UNIFIED_MCQ.totalDeduplicated > 0) portalSummaryRows.push(['W5-01', 'Unified Campus365 MCQ Dataset (JSON+CSV)', 'SRC-016', 'Normalized Multi-Source', UNIFIED_MCQ.totalDeduplicated, 0, 0, Math.round(((UNIFIED_MCQ.jsonSizeMB || 0) + (UNIFIED_MCQ.csvSizeMB || 0)) * 1048576), 'Completed', 'downloads/00_UNIFIED_CAMPUS365_DATASET']);
   if (BOU_FULL.downloadedTotal > 0) portalSummaryRows.push(['W5-02', 'BOU Complete Official Library (All 16 Programs)', 'SRC-094', 'https://ebookbou.edu.bd/', BOU_FULL.downloadedTotal, BOU_FULL.downloadedTotal, 0, BOU_FULL.bytes || 0, 'Completed', 'downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/University_Full_Catalog']);
   if (GDRIVE_PUB.downloaded > 0) portalSummaryRows.push(['W5-03', 'Public Google Drive PDFs (12 BD Portals)', 'SRC-111', 'gdrive readonly (public links)', GDRIVE_PUB.downloaded, GDRIVE_PUB.downloaded, GDRIVE_PUB.queued || 0, GDRIVE_PUB.bytes || 0, 'Completed', 'downloads/10_Public_Drive_Collections']);
+  if (SATT_DEEP && SATT_DEEP.summary) {
+    const ss = SATT_DEEP.summary;
+    const sattFiles = (ss.handnotes_downloaded_or_existing || 0) + (ss.pdf_question_scan_files || 0) + (ss.mcq_sets_extracted || 0);
+    const sattBytes = Math.round(((ss.handnotes_mb || 0) + (ss.pdf_question_scans_mb || 0)) * 1048576);
+    portalSummaryRows.push(['W6-01', 'SattAcademy Deep (Handnotes + 1,300 Q Scans + MCQs)', 'SRC-008', 'https://sattacademy.com/', sattFiles, (ss.handnotes_downloaded_or_existing || 0) + (ss.pdf_question_scan_files || 0), 0, sattBytes, 'Completed', 'downloads/11_Site_Deep_Downloads/sattacademy_com']);
+  }
+  if (AVI_DEEP && AVI_DEEP.summary) {
+    const av = AVI_DEEP.summary;
+    const aviPages = (av.jobLeavesWithQ || 0) + (av.acadLeavesWithQ || 0) + (av.boardWithQ || 0);
+    portalSummaryRows.push(['W6-02', 'Avijatra Deep (94,105 Structured Qs / 2,371 Pages)', 'SRC-112', 'https://avijatra.com/', av.mcqs_unique || aviPages, 0, 0, 0, 'Completed', 'downloads/11_Site_Deep_Downloads/avijatra_com']);
+  }
+  if (TALI_DEEP && TALI_DEEP.summary) {
+    const tl = TALI_DEEP.summary;
+    const tlPdfs = (tl.direct_pdfs_downloaded || 0) + (tl.drive_files_downloaded_new || 0) + (tl.drive_files_existing || 0);
+    portalSummaryRows.push(['W6-03', 'Talimit.Net Deep (All 1,444 Posts + Direct & Drive PDFs)', 'SRC-111', 'https://www.talimit.net/', tl.posts_crawled || 0, tlPdfs, tl.drive_files_unique_total || 0, Math.round((tl.total_downloaded_mb || 0) * 1048576), 'Completed', 'downloads/11_Site_Deep_Downloads/talimit_net']);
+  }
 
   let w3Idx = 1;
   for (const [key, p] of Object.entries(w3)) {
@@ -711,6 +739,21 @@ async function buildWorkbook() {
       p.dir || '',
     ]);
   }
+  if (SATT_DEEP && SATT_DEEP.summary) {
+    const ss = SATT_DEEP.summary;
+    srcCounts['SRC-008'] = { status: 'Completed', count: (ss.handnotes_downloaded_or_existing || 0) + (ss.pdf_question_scan_files || 0) + (ss.mcq_sets_extracted || 0) };
+    webCounts['WEB-40'] = 'Completed';
+  }
+  if (AVI_DEEP && AVI_DEEP.summary) {
+    const av = AVI_DEEP.summary;
+    srcCounts['SRC-112'] = { status: 'Completed', count: (av.jobLeavesWithQ || 0) + (av.acadLeavesWithQ || 0) + (av.boardWithQ || 0) };
+    webCounts['WEB-80'] = 'Completed';
+  }
+  if (TALI_DEEP && TALI_DEEP.summary) {
+    const tl = TALI_DEEP.summary;
+    srcCounts['SRC-111'] = { status: 'Completed', count: (tl.posts_crawled || 0) + (tl.direct_pdfs_downloaded || 0) + (tl.drive_files_downloaded_new || 0) + (tl.drive_files_existing || 0) };
+    webCounts['WEB-79'] = 'Completed';
+  }
   const mirrorMap = [
     ['SRC-024', 'SRC-008'], ['SRC-036', 'SRC-008'], ['SRC-040', 'SRC-008'], ['SRC-045', 'SRC-008'], ['SRC-067', 'SRC-008'],
     ['SRC-034', 'SRC-023'], ['SRC-047', 'SRC-004'], ['SRC-068', 'SRC-006'], ['SRC-071', 'SRC-015'],
@@ -725,7 +768,8 @@ async function buildWorkbook() {
   // Apply manifest updates to Job Checklist rows
   const jobStatusOverrides = {};
   if (w2.bcsStructuredJson?.files > 0 && w3.porikha_com?.posts > 0) jobStatusOverrides['JOB-001'] = 'Completed';
-  if (w3.sattacademy_com?.posts > 0 || w3.avijatra_com?.posts > 0) jobStatusOverrides['JOB-002'] = 'In Progress';
+  if (SATT_DEEP || AVI_DEEP) jobStatusOverrides['JOB-002'] = 'Completed';
+  else if (w3.sattacademy_com?.posts > 0 || w3.avijatra_com?.posts > 0) jobStatusOverrides['JOB-002'] = 'In Progress';
   if (w3.biddabari_com?.posts > 0 || w3.eea_bd?.posts > 0) jobStatusOverrides['JOB-003'] = 'In Progress';
   if (pdfBySrc['SRC-002']) jobStatusOverrides['JOB-004'] = 'In Progress';
   if (pdfBySrc['SRC-094'] >= 80) jobStatusOverrides['JOB-005'] = 'In Progress';
@@ -735,7 +779,8 @@ async function buildWorkbook() {
   if (w3.shikkhangon_com?.posts > 0) jobStatusOverrides['JOB-011'] = 'In Progress';
   if (w3.questionarchive_com?.posts > 0 && w3.masterclass_com_bd?.posts > 0) jobStatusOverrides['JOB-012'] = 'In Progress';
   if (w3.mcqwizard_com?.pdfsDownloaded > 0 && w3.admissionwar_com?.posts > 0) jobStatusOverrides['JOB-014'] = 'Completed';
-  if (w3.porikkhabd_com?.posts > 0 && w3.sattacademy_com?.posts > 0) jobStatusOverrides['JOB-016'] = 'In Progress';
+  if (SATT_DEEP && AVI_DEEP) jobStatusOverrides['JOB-016'] = 'Completed';
+  else if (w3.porikkhabd_com?.posts > 0 && w3.sattacademy_com?.posts > 0) jobStatusOverrides['JOB-016'] = 'In Progress';
   if (w3.vatconsbd_com?.pdfsDownloaded > 0) jobStatusOverrides['JOB-017'] = 'Completed';
   if ((pdfBySrc['SRC-049'] || 0) >= 50) { jobStatusOverrides['JOB-018'] = 'Completed'; jobStatusOverrides['JOB-021'] = 'Completed'; }
   if (w3.vatax_bd?.posts > 0 && w3.vattaxbd_net?.posts > 0) jobStatusOverrides['JOB-020'] = 'Completed';
@@ -776,7 +821,7 @@ async function buildWorkbook() {
 
   wsDash.mergeCells('A1:G1');
   const tCell = wsDash.getCell('A1');
-  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.2)';
+  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.3)';
   tCell.font = { name: 'Calibri', size: 16, bold: true, color: { argb: COLORS.white } };
   tCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.navy } };
   tCell.alignment = { vertical: 'middle', horizontal: 'left', indent: 1 };

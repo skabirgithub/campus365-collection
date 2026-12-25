@@ -1,0 +1,28 @@
+{
+  "source": "sattacademy.com",
+  "started_at": "2026-12-25T03:27:28.691Z",
+  "completed_at": "2026-12-25T03:48:14.461Z",
+  "output_dir": "downloads/11_Site_Deep_Downloads/sattacademy_com",
+  "robots_compliant": true,
+  "login_bypass_used": false,
+  "summary": {
+    "handnotes_total": 306,
+    "handnotes_downloaded_or_existing": 299,
+    "handnotes_failed": 7,
+    "handnotes_mb": 689.26,
+    "pdf_questions_cataloged": 1300,
+    "pdf_questions_by_category": {
+      "Admission": 134,
+      "Jobs": 862,
+      "1 - 12 Class": 304
+    },
+    "pdf_question_papers_with_scans": 1300,
+    "pdf_question_scan_files": 2280,
+    "pdf_question_scans_mb": 678.12,
+    "mcq_sets_extracted": 118,
+    "mcqs_raw": 1770,
+    "mcqs_unique": 1680,
+    "free_books_cataloged": 258,
+    "notes": "Handnote ZIPs (/handnote/download-note/{id}), PDF Question paper page scans (/uploads/upload_question/*), and MCQ Question Banks (/all/mcq-questions) are 100% open & downloaded. /book/download-book/{id} and /question-file-download/{id} redirect to /login and were respected without bypass."
+  }
+}

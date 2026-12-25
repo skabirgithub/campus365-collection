@@ -1,0 +1,23 @@
+{
+  "source": "avijatra.com",
+  "started_at": "2026-12-25T03:17:19.631Z",
+  "completed_at": "2026-12-25T03:26:35.806Z",
+  "output_dir": "downloads/11_Site_Deep_Downloads/avijatra_com",
+  "login_bypass_used": false,
+  "summary": {
+    "sitemap_urls": 1628,
+    "job_leaves_discovered": 2475,
+    "academic_chapters_discovered": 1114,
+    "jobLeavesCrawled": 2475,
+    "jobLeavesWithQ": 1760,
+    "acadLeavesCrawled": 518,
+    "acadLeavesWithQ": 491,
+    "boardCrawled": 120,
+    "boardWithQ": 120,
+    "mcqs_raw": 153436,
+    "mcqs_unique": 94105,
+    "mcqs_with_answer": 64848,
+    "mcqs_with_options": 53589,
+    "notes": "Extracted purely from public SSR HTML and Schema.org QAPage JSON-LD across Job Question Bank past papers, chapter pages, Academic Practice chapters, and Board Questions."
+  }
+}

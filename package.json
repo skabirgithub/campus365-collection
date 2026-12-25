@@ -21,7 +21,10 @@
     "download:nu-books": "node scripts/download_nu_books_mega.js",
     "download:bou-all": "node scripts/download_bou_all_remaining.js",
     "normalize:mcqs": "node scripts/normalize_campus365_mcqs.js",
-    "download:gdrive-public": "node scripts/download_public_gdrive_pdfs.js"
+    "download:gdrive-public": "node scripts/download_public_gdrive_pdfs.js",
+    "download:sattacademy": "node scripts/download_sattacademy_deep.js",
+    "download:avijatra": "node scripts/download_avijatra_deep.js",
+    "download:talimit": "node scripts/download_talimit_deep.js"
   },
   "keywords": [
     "bangladesh",

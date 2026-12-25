@@ -1,22 +1,27 @@
 {
-  "generatedAt": "2026-12-25T02:41:26.932Z",
-  "totalRaw": 20467,
-  "totalDeduplicated": 19812,
-  "duplicatesRemoved": 655,
-  "jsonSizeMB": 26.93,
-  "csvSizeMB": 11.17,
+  "generatedAt": "2026-12-25T03:50:16.495Z",
+  "totalRaw": 116252,
+  "totalDeduplicated": 107753,
+  "duplicatesRemoved": 8499,
+  "jsonSizeMB": 120.19,
+  "csvSizeMB": 75.05,
   "byCategory": {
-    "BCS": 5244,
+    "BCS": 11343,
     "Bangla GK & Reading MCQ": 5180,
     "English GK & Reading MCQ": 5173,
     "NTRCA": 1,
-    "National University": 1199,
+    "National University": 1242,
     "BCS & Govt Jobs": 35,
-    "Other Govt Jobs & BJS": 2980
+    "Other Govt Jobs & BJS": 28416,
+    "Tax, VAT & C&F": 5254,
+    "Bank Jobs": 5210,
+    "NTRCA & Primary": 16101,
+    "University Admission": 162,
+    "Academic & Board": 29636
   },
   "byLanguage": {
-    "bn": 13508,
-    "en": 6304
+    "bn": 84902,
+    "en": 22851
   },
   "bySource": {
     "bcs-console (10th-50th BCS)": 5244,
@@ -29,6 +34,8 @@
     "courstika_com": 859,
     "porikkhabd_com": 23,
     "bcsjobsolution_com": 12,
-    "mcqstudybd_com": 2980
+    "mcqstudybd_com": 2980,
+    "sattacademy.com (Deep)": 1619,
+    "avijatra.com (Deep)": 86322
   }
 }

@@ -189,6 +189,60 @@ function extractInlineMcqs(text, meta) {
   }
   console.log(`  Total inline portal MCQs extracted: ${portalMcqs}`);
 
+  // 3B. Deep-Downloaded Structured MCQs from SattAcademy.com & Avijatra.com
+  console.log('=== 3B. LOADING DEEP-CRAWLED SATTACADEMY & AVIJATRA MCQs ===');
+  function mapDeepCategory(cat, title) {
+    const h = `${cat || ''} ${title || ''}`.toLowerCase();
+    if (/bcs|বিসিএস/.test(h)) return 'BCS';
+    if (/bank|ব্যাংক/.test(h)) return 'Bank Jobs';
+    if (/ntrca|নিবন্ধন|primary|প্রাথমিক/.test(h)) return 'NTRCA & Primary';
+    if (/bjs|judicial|bar council|আইন/.test(h)) return 'Other Govt Jobs & BJS';
+    if (/tax|vat|customs|nbr|কর|ভ্যাট|কাস্টমস/.test(h)) return 'Tax, VAT & C&F';
+    if (/national university|জাতীয় বিশ্ববিদ্যালয়|honours|degree/.test(h)) return 'National University';
+    if (/admission|ভর্তি|বিশ্ববিদ্যালয়/.test(h)) return 'University Admission';
+    if (/board|hsc|ssc|jsc|class\s*[6-9]|class\s*1[0-2]/.test(h)) return 'Academic & Board';
+    if (/job|railway|defense|police|grade|health|nsi|power|চাকরি|নিয়োগ|মন্ত্রণালয়/.test(h)) return 'Other Govt Jobs & BJS';
+    return 'BCS & Govt Jobs';
+  }
+  const deepSources = [
+    { file: 'downloads/11_Site_Deep_Downloads/sattacademy_com/sattacademy_all_mcqs_combined.json', label: 'sattacademy.com (Deep)' },
+    { file: 'downloads/11_Site_Deep_Downloads/avijatra_com/avijatra_all_mcqs_combined.json', label: 'avijatra.com (Deep)' },
+  ];
+  for (const ds of deepSources) {
+    const fp = path.join(ROOT, ds.file);
+    if (!fs.existsSync(fp)) continue;
+    try {
+      const arr = JSON.parse(fs.readFileSync(fp, 'utf8'));
+      let added = 0;
+      for (const m of arr) {
+        const q = cleanStr(m.question);
+        if (!q || q.length < 4) continue;
+        const opts = Array.isArray(m.options) ? m.options : [];
+        allRaw.push({
+          exam_category: mapDeepCategory(m.category, m.exam_title),
+          exam_name: cleanStr(m.exam_title || m.category || ds.label).slice(0, 120),
+          year: (String(m.exam_title || '').match(/\b(19\d\d|20[0-2]\d)\b/) || [''])[0],
+          subject: cleanStr(m.category || 'General'),
+          passage: '',
+          question: q,
+          option_a: cleanStr(opts[0] || ''),
+          option_b: cleanStr(opts[1] || ''),
+          option_c: cleanStr(opts[2] || ''),
+          option_d: cleanStr(opts[3] || ''),
+          correct_answer: cleanStr(m.correct_answer || ''),
+          explanation: cleanStr(m.explanation || ''),
+          language: /[\u0980-\u09FF]/.test(q) ? 'bn' : 'en',
+          source: ds.label,
+          source_url: m.source_url || '',
+        });
+        added++;
+      }
+      console.log(`  Loaded ${added} structured MCQs from ${ds.label}`);
+    } catch (e) {
+      console.log(`  Warn reading ${ds.file}: ${e.message}`);
+    }
+  }
+
   // 4. Deduplicate & Assign Clean IDs
   console.log('\n=== 4. DEDUPLICATING & EXPORTING UNIFIED DATASET ===');
   const seen = new Set();

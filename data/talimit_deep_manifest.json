@@ -1,0 +1,32 @@
+{
+  "source": "talimit.net",
+  "started_at": "2026-12-25T03:27:28.723Z",
+  "completed_at": "2026-12-25T04:24:41.020Z",
+  "output_dir": "downloads/11_Site_Deep_Downloads/talimit_net",
+  "summary": {
+    "total_sitemap_urls": 1444,
+    "posts_crawled": 1444,
+    "posts_by_category": {
+      "06_University_Admission": 112,
+      "05_National_University": 141,
+      "10_General_Books_and_Notes": 228,
+      "08_SSC_Dakhil_School": 435,
+      "07_HSC_Alim": 439,
+      "04_Other_Govt_Jobs": 7,
+      "03_NTRCA_and_Primary": 6,
+      "01_BCS": 3,
+      "09_Fazil_Kamil_Madrasah": 73
+    },
+    "direct_pdfs_found": 57,
+    "direct_pdfs_downloaded": 24,
+    "drive_folders_expanded": 25,
+    "drive_files_from_folders": 26,
+    "drive_files_unique_total": 7683,
+    "drive_files_downloaded_new": 237,
+    "drive_files_existing": 0,
+    "drive_files_already_in_10_Public_Drive": 0,
+    "drive_files_inaccessible_or_dead": 940,
+    "drive_files_over_50mb": 146,
+    "total_downloaded_mb": 1703.61
+  }
+}
