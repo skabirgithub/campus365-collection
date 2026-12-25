@@ -1,0 +1,498 @@
+{
+  "updatedAt": "2026-12-25T00:20:37.580Z",
+  "books": [
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Dickinson_Poems",
+      "bytes": 429102
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Wordsworth_Lyrical_Ballads",
+      "bytes": 330255
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Keats_Poems",
+      "bytes": 490929
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Tennyson_Poems",
+      "bytes": 1097372
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Blake_Songs_of_Innocence_and_Experience",
+      "bytes": 175322
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Shelley_Complete_Poetical_Works",
+      "bytes": 3521574
+    },
+    {
+      "dept": "Faculty_of_Arts/English/02_2nd_Year",
+      "source": "Project Gutenberg",
+      "title": "Shakespeare_Romeo_and_Juliet",
+      "bytes": 368792
+    },
+    {
+      "dept": "Faculty_of_Arts/English/02_2nd_Year",
+      "source": "Project Gutenberg",
+      "title": "Coleridge_Rime_of_the_Ancient_Mariner",
+      "bytes": 125617
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Bacon_Essays",
+      "bytes": 522358
+    },
+    {
+      "dept": "Faculty_of_Arts/English/02_2nd_Year",
+      "source": "Project Gutenberg",
+      "title": "Shakespeare_As_You_Like_It",
+      "bytes": 350765
+    },
+    {
+      "dept": "Faculty_of_Arts/English/01_1st_Year",
+      "source": "Project Gutenberg",
+      "title": "Sophocles_Oedipus_Trilogy",
+      "bytes": 415612
+    },
+    {
+      "dept": "Faculty_of_Arts/English/02_2nd_Year",
+      "source": "Project Gutenberg",
+      "title": "Byron_Don_Juan",
+      "bytes": 1192115
+    },
+    {
+      "dept": "Faculty_of_Arts/English/02_2nd_Year",
+      "source": "Project Gutenberg",
+      "title": "Shakespeare_Midsummer_Nights_Dream",
+      "bytes": 309097
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Sheridan_The_School_for_Scandal",
+      "bytes": 352634
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Congreve_The_Way_of_the_World",
+      "bytes": 332281
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Pope_The_Rape_of_the_Lock",
+      "bytes": 598534
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Spenser_The_Faerie_Queene",
+      "bytes": 835075
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Fielding_Tom_Jones",
+      "bytes": 3038941
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Dickens_David_Copperfield",
+      "bytes": 3006606
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Hardy_Return_of_the_Native",
+      "bytes": 1302407
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Conrad_Lord_Jim",
+      "bytes": 1132757
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Eliot_Silas_Marner",
+      "bytes": 692260
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Eliot_Middlemarch",
+      "bytes": 2772496
+    },
+    {
+      "dept": "Faculty_of_Arts/English/03_3rd_Year",
+      "source": "Project Gutenberg",
+      "title": "Dickens_Oliver_Twist",
+      "bytes": 1542266
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Poe_Works_Volume_1",
+      "bytes": 940714
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Joyce_Portrait_of_the_Artist",
+      "bytes": 809857
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Joyce_Dubliners",
+      "bytes": 640366
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Whitman_Leaves_of_Grass",
+      "bytes": 1472639
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Melville_Moby_Dick",
+      "bytes": 1999192
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Woolf_Voyage_Out",
+      "bytes": 1234762
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Aristotle_Poetics",
+      "bytes": 212311
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Homer_The_Odyssey",
+      "bytes": 1098115
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Sidney_Defence_of_Poesie",
+      "bytes": 676308
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "James_The_Turn_of_the_Screw",
+      "bytes": 443150
+    },
+    {
+      "dept": "Faculty_of_Arts/English/04_4th_Year",
+      "source": "Project Gutenberg",
+      "title": "Fitzgerald_The_Great_Gatsby",
+      "bytes": 488010
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Homer_The_Iliad",
+      "bytes": 1945420
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Aeschylus_Agamemnon",
+      "bytes": 275560
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Chekhov_The_Cherry_Orchard",
+      "bytes": 246838
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Ibsen_A_Dolls_House",
+      "bytes": 333010
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Euripides_Medea",
+      "bytes": 276285
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Ibsen_Hedda_Gabler",
+      "bytes": 350338
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Virgil_The_Aeneid",
+      "bytes": 1089733
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Goethe_Faust",
+      "bytes": 513976
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Tolstoy_Anna_Karenina",
+      "bytes": 2942007
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Dante_Divine_Comedy",
+      "bytes": 1149254
+    },
+    {
+      "dept": "Faculty_of_Arts/English/05_Masters_Classics",
+      "source": "Project Gutenberg",
+      "title": "Dostoevsky_Crime_and_Punishment",
+      "bytes": 1829862
+    },
+    {
+      "dept": "Faculty_of_Science/Mathematics",
+      "source": "OpenStax",
+      "title": "calculus-volume-2",
+      "bytes": 47350759,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Mathematics/OpenStax_calculus-volume-2.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Physics",
+      "source": "OpenStax",
+      "title": "university-physics-volume-3",
+      "bytes": 53457236,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Physics/OpenStax_university-physics-volume-3.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Physics",
+      "source": "OpenStax",
+      "title": "university-physics-volume-2",
+      "bytes": 63815745,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Physics/OpenStax_university-physics-volume-2.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Mathematics",
+      "source": "OpenStax",
+      "title": "college-algebra-2e",
+      "bytes": 84220165,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Mathematics/OpenStax_college-algebra-2e.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Mathematics",
+      "source": "OpenStax",
+      "title": "calculus-volume-3",
+      "bytes": 79186757,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Mathematics/OpenStax_calculus-volume-3.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Mathematics",
+      "source": "OpenStax",
+      "title": "precalculus-2e",
+      "bytes": 114386806,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Mathematics/OpenStax_precalculus-2e.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Chemistry",
+      "source": "OpenStax",
+      "title": "organic-chemistry",
+      "bytes": 207713388,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Chemistry/OpenStax_organic-chemistry.pdf"
+    },
+    {
+      "dept": "Faculty_of_Life_Earth_Science/Botany_Zoology",
+      "source": "OpenStax",
+      "title": "microbiology",
+      "bytes": 332873038,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Life_Earth_Science/Botany_Zoology/OpenStax_microbiology.pdf"
+    },
+    {
+      "dept": "Faculty_of_Life_Earth_Science/Zoology",
+      "source": "OpenStax",
+      "title": "anatomy-and-physiology-2e",
+      "bytes": 476335014,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Life_Earth_Science/Zoology/OpenStax_anatomy-and-physiology-2e.pdf"
+    },
+    {
+      "dept": "Faculty_of_Social_Science/Economics",
+      "source": "OpenStax",
+      "title": "principles-macroeconomics-3e",
+      "bytes": 33585123,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Social_Science/Economics/OpenStax_principles-macroeconomics-3e.pdf"
+    },
+    {
+      "dept": "Faculty_of_Social_Science/Economics",
+      "source": "OpenStax",
+      "title": "principles-microeconomics-3e",
+      "bytes": 29247593,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Social_Science/Economics/OpenStax_principles-microeconomics-3e.pdf"
+    },
+    {
+      "dept": "Faculty_of_Arts/History",
+      "source": "OpenStax",
+      "title": "world-history-volume-1",
+      "bytes": 201039307,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Arts/History/OpenStax_world-history-volume-1.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/BBA_And_Law",
+      "source": "OpenStax",
+      "title": "business-law-i-essentials",
+      "bytes": 12906008,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/BBA_And_Law/OpenStax_business-law-i-essentials.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Management",
+      "source": "OpenStax",
+      "title": "business-ethics",
+      "bytes": 51368382,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Management/OpenStax_business-ethics.pdf"
+    },
+    {
+      "dept": "Faculty_of_Arts/History",
+      "source": "OpenStax",
+      "title": "world-history-volume-2",
+      "bytes": 132663448,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Arts/History/OpenStax_world-history-volume-2.pdf"
+    },
+    {
+      "dept": "Professionals/LLB_Law",
+      "source": "OpenStax",
+      "title": "introduction-intellectual-property",
+      "bytes": 24582768,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Professionals/LLB_Law/OpenStax_introduction-intellectual-property.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Management",
+      "source": "OpenStax",
+      "title": "organizational-behavior",
+      "bytes": 46231554,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Management/OpenStax_organizational-behavior.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/BBA_And_PGD",
+      "source": "OpenStax",
+      "title": "entrepreneurship",
+      "bytes": 129375799,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/BBA_And_PGD/OpenStax_entrepreneurship.pdf"
+    },
+    {
+      "dept": "Faculty_of_Arts/Arabic_Sanskrit_Pali",
+      "source": "Internet Archive",
+      "title": "Bibliotheca Indica Series",
+      "author": "Asiatic Society of Bengal",
+      "url": "https://archive.org/download/Bibliotheca_Indica_Series/A%20Bilingual%20Index%20of%20Nyaya%20Bindu%20-%20Satish%20Chandra%20Vidyabhushana%201917%20(BIS).pdf",
+      "bytes": 5403763,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Arts/Arabic_Sanskrit_Pali/IA_Asiatic_Society_of_Bengal__Bibliotheca_Indica_Series.pdf"
+    },
+    {
+      "dept": "Faculty_of_Arts/Arabic_Sanskrit_Pali",
+      "source": "Internet Archive",
+      "title": "Laghu Siddhanta Kaumudi - Varadarajacharya, Gita Press",
+      "author": "",
+      "url": "https://archive.org/download/laghu_siddhanta_kaumudi_-_varadarajacharya_gita_press/Laghu%20Siddhanta%20Kaumudi%20-%20Varadarajacharya%2C%20Gita%20Press.pdf",
+      "bytes": 20758388,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Arts/Arabic_Sanskrit_Pali/IA_Laghu_Siddhanta_Kaumudi_-_Varadarajacharya,_Gita_Press.pdf"
+    },
+    {
+      "dept": "Faculty_of_Social_Science/Public_Administration",
+      "source": "Internet Archive",
+      "title": "Project 2025 Mandate For Leadership",
+      "author": "",
+      "url": "https://archive.org/download/2025_MandateForLeadership_FULL/2025_MandateForLeadership_FULL.pdf",
+      "bytes": 7108096,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Social_Science/Public_Administration/IA_Project_2025_Mandate_For_Leadership.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Marketing",
+      "source": "Internet Archive",
+      "title": "The Steve Jobs way : iLeadership for a new generation",
+      "author": "Elliot, Jay",
+      "url": "https://archive.org/download/stevejobsway00jaye/stevejobsway00jaye.pdf",
+      "bytes": 9371657,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Marketing/IA_Elliot,_Jay__The_Steve_Jobs_way_iLeadership_for_a_new_generation.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Marketing",
+      "source": "Internet Archive",
+      "title": "Subversive Elements: Political exiles and Refugees (Internal Enemy)",
+      "author": "",
+      "url": "https://archive.org/download/subversives-exiles-refugees-loyalty/138812NCJRS_repaired.pdf",
+      "bytes": 4097111,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Marketing/IA_Subversive_Elements_Political_exiles_and_Refugees_(Internal_Enemy).pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Finance_and_Banking",
+      "source": "Internet Archive",
+      "title": "National Socialist Collection of Sources",
+      "author": "",
+      "url": "https://archive.org/download/NationalSocialistCollectionOfSources/A%20Classic%20Example%20by%20Joseph%20Goebbels.pdf",
+      "bytes": 228640,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Finance_and_Banking/IA_National_Socialist_Collection_of_Sources.pdf"
+    },
+    {
+      "dept": "Faculty_of_Business_Studies/Finance_and_Banking",
+      "source": "Internet Archive",
+      "title": "Confessions of an Economic Hitman",
+      "author": "John Perkins",
+      "url": "https://archive.org/download/ConfessionsOfAnEconomicHitman_257/JohnPerkins-ConfessionsOfAnEconomicHitman.pdf",
+      "bytes": 13840066,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Business_Studies/Finance_and_Banking/IA_John_Perkins__Confessions_of_an_Economic_Hitman.pdf"
+    },
+    {
+      "dept": "Faculty_of_Science/Mathematics",
+      "source": "Internet Archive",
+      "title": "Brave New World and Brave New World Revisited",
+      "author": "Aldous Huxley",
+      "url": "https://archive.org/download/BraveNewWorld-and-BraveNewWorldRevisited/Brave-New-World-Revisited_-_Aldous-Huxley.pdf",
+      "bytes": 14808010,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Science/Mathematics/IA_Aldous_Huxley__Brave_New_World_and_Brave_New_World_Revisited.pdf"
+    },
+    {
+      "dept": "Faculty_of_Life_Earth_Science/Botany",
+      "source": "Internet Archive",
+      "title": "The Voynich Manuscript",
+      "author": "",
+      "url": "https://archive.org/download/TheVoynichManuscript/Voynich_Manuscript_text.pdf",
+      "bytes": 6228087,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Life_Earth_Science/Botany/IA_The_Voynich_Manuscript.pdf"
+    },
+    {
+      "dept": "Faculty_of_Life_Earth_Science/Soil_Science",
+      "source": "Internet Archive",
+      "title": "Textbook of Soil Science",
+      "author": "R. K. Mehra",
+      "url": "https://archive.org/download/textbookofsoilsc00unse/textbookofsoilsc00unse.pdf",
+      "bytes": 22746405,
+      "localPath": "downloads/08_National_University/05_Books_By_Department/Faculty_of_Life_Earth_Science/Soil_Science/IA_R._K._Mehra__Textbook_of_Soil_Science.pdf"
+    }
+  ],
+  "totalBooks": 74
+}

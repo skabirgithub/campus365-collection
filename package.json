@@ -14,7 +14,11 @@
     "download:openstax": "node scripts/download_openstax_books.js",
     "download:wave3a": "node scripts/download_wave3_wp_blogger.js",
     "download:wave3b": "node scripts/download_wave3_sitemaps_mcqs.js",
-    "compile:indices": "node scripts/compile_master_indices.js"
+    "compile:indices": "node scripts/compile_master_indices.js",
+    "crawl:bou": "node scripts/crawl_bou_deep.js",
+    "extract:nu-booklists": "node scripts/extract_nu_booklists.js",
+    "download:bou-uni": "node scripts/download_bou_university_books.js",
+    "download:nu-books": "node scripts/download_nu_books_mega.js"
   },
   "keywords": [
     "bangladesh",
@@ -29,6 +33,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "exceljs": "^4.4.0"
+    "exceljs": "^4.4.0",
+    "pdf-parse": "^2.4.5"
   }
 }

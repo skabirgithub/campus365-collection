@@ -1,10 +1,11 @@
-# Campus365 Collection — Master Progress Tracker (v3.0 — Waves 1, 2 & 3 Collected!)
+# Campus365 Collection — Master Progress Tracker (v3.1 — 5.77 GB Collected!)
 
 > **Workspace:** `d:\Campus365\Collection`  
-> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**4,559 files | 3,216.49 MB / 3.22 GB collected!**)  
-> **Companion Excel Workbook (10 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
+> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**5,160 files | 5,768.97 MB / 5.77 GB collected!**)  
+> **Companion Excel Workbook (11 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
+> **NU Prescribed Writers & Book Lists (Extracted from 246 Official Syllabi):** `downloads/08_National_University/03_Book_Lists_And_Guides/NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md` (**9,199 prescribed writer/book entries!**)  
 > **Master Public Google Drive Links Index:** `downloads/MASTER_GOOGLE_DRIVE_LINKS_INDEX.md` (**1,669 unique Drive links extracted**)  
-> **Last Updated:** 2026-12-25 (Waves 1 + 2 + 3 Full Automated Collection Complete)
+> **Last Updated:** 2026-12-25 (Wave 4 NU All-Department Books + BOU Deep University Library + Prescribed Writers Catalog Complete)
 
 ---
 
@@ -18,10 +19,10 @@
 | **`04_NTRCA/`** | **35** | **98.98** | `mcqwizard.com` (44 NTRCA posts + **16 downloaded PDFs**), `admissionwar.com` (400 posts + **15 downloaded PDFs** + 884 Drive links) |
 | **`06_Tax_VAT_Customs_CNF/`** | **148** | **139.10** | **89 official NBR PDFs** (Income Tax, VAT & Customs Acts/Rules), **14 CEVTA PDFs**, 9 allied statutory acts from `bdlaws` (VAT Act 2012, Customs Act, FERA 1947, Import-Export Control Act, MLPA 2012, PDR Act, ACC Act, Copyright Act, Companies Act), `vatax.bd` (50 posts + 7 PDFs), `vatconsbd.com` (45 ITP/VAT posts + 11 PDFs), `vattaxbd.net` (23 pages + 3 PDFs) |
 | **`07_Other_Govt_Jobs/`** | **153** | **234.02** | **11 Core BJS/Bar Council Acts** from `bdlaws` (Constitution, Penal Code, CPC, CrPC, Evidence, Contract, SRA, Limitation, TPA, NI Act, Bar Council Order), `bdlawpost.com` (212 BJS/Bar Council posts), `mcqstudybd.com` (80 pages), `engineeringclassroom.com` (68 BUET-pattern pages), `eea.bd` (60 Medical/Agri/BCS pages + **33 PDFs [176.6 MB]**), `LastMinuteNotes` (88 CS Core files) |
-| **`08_National_University/`** | **418** | **557.38** | **278 / 278 (100%) official `nu.ac.bd` files** (Honours 2024–25 & 2013–14, Sample Qs, Degree Pass 2025–26, Masters, Prelim RAR, Professionals, 14 PGDs, 2025 Reg, **10 Official NU Textbooks**), **25 NU English Literature classics** (50 TXT+EPUB from Gutenberg), `zanobd.com` (223 posts + 25 PDFs), `educationsinbd.com` (300 posts + 23 PDFs), `nubd24.com` (100 Book List pages + **25 PDFs [84.4 MB]**), `courstika.com` (300 posts + 49 Drive links), `nustudyhub.com` (53 pages), `mmritbd.com` (53 posts + 36 Drive links), `nuquestionbank.com` + `blogspot` (60 posts) |
-| **`09_Core_Books_And_Libraries/`** | **115** | **1,721.80** | **16 Full OpenStax CC-BY University Textbooks (1.42 GB)** mapped to NU Econ/Accounting/Finance/Mgmt/Mkt/Physics/Chem/Math/Stats/Bio/Soc/Psych/Phil/PolSci/CSE, **90 official BOU university textbook PDFs & guides**, **9 Bangla Wikisource classics** |
-| **`MASTER_GOOGLE_DRIVE_LINKS_INDEX.md`** | **1** | **0.4** | **1,669 unique public Google Drive links** deduplicated across all crawled portals |
-| **GRAND TOTAL** | **4,559** | **3,216.49 MB (3.22 GB)** | **All verified & tracked in `data/download_manifest.json` + 10-sheet Excel workbook** |
+| **`08_National_University/`** | **539** | **2,723.57** | **278 / 278 (100%) official `nu.ac.bd` files** (+ **10 Official NU Textbooks**), **9,199 prescribed writer/book entries** extracted from all 246 syllabi (`NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md`), **71 NU English Honours/Masters classics** (142 TXT+EPUB organized Year 1 → Masters), **18 OpenStax CC-BY textbooks (2.02 GB)** in `05_Books_By_Department/`, **10 DOAB/Archive.org dept textbooks (99.7 MB)**, plus `zanobd`, `educationsinbd`, `nubd24` (25 PDFs), `courstika`, `nustudyhub`, `mmritbd`, `nuquestionbank` |
+| **`09_Core_Books_And_Libraries/`** | **595** | **2,108.08** | **16 OpenStax CC-BY Textbooks (1.42 GB)** + **570 official BOU university Bangla/English textbook PDFs (~692 MB)** across BA/BSS, BBS, BBA, MBA EN/BN, CEMBA/CEMPA, B.Ed, M.Ed, B.M.Ed, DCSA/CSE, SSC & HSC (**2,810 total BOU PDFs cataloged** in `data/bou_deep_catalog.json`), + **9 Bangla Wikisource classics** |
+| **`MASTER_GOOGLE_DRIVE_LINKS_INDEX.md`** | **1** | **0.59** | **1,669 unique public Google Drive links** deduplicated across all crawled portals |
+| **GRAND TOTAL** | **5,160** | **5,768.97 MB (5.77 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook** |
 
 ---
 
@@ -67,7 +68,8 @@
 ### G. National University (NU Bangladesh) — All 54 Program/Department Units
 - [x] **Official Syllabi & Books (`nu.ac.bd`):** **278 / 278 (100% — 388.93 MB)** including 2024–25 Honours, Sample Qs, 2013–14 ZIPs & Faculty PDFs, Degree Pass 2025–26, Masters, Prelim RAR, Professionals, 14 PGDs, 2025 Regulation & **10 Official NU Published Textbooks**!
 - [x] **Previous Year Questions, Book Lists & Notes:** **ZanoBD** (223 posts + 25 PDFs), **EducationsInBD** (300 posts + 23 PDFs), **NUBD24** (100 Book List pages + **25 PDFs [84.4 MB]**), **Courstika** (300 posts + 49 Drive links), **NU StudyHub** (53 pages), **MMRITBD** (53 posts + 36 Drive links), **NU Question Bank** (`nuquestionbank.com` + `blogspot` — 60 posts).
-- [x] **Free Legal NU Textbooks:** **16 OpenStax CC-BY Textbooks (1.42 GB)** + **25 Project Gutenberg NU English Classics (50 files)** + **90 BOU University PDFs** + **9 Bangla Wikisource Classics**.
+- [x] **Prescribed Writers & Book Lists Extracted (`extract_nu_booklists.js`):** Parsed all **246 official NU syllabus PDFs** (0 failures!) → extracted **9,199 exact prescribed writer & book entries** across 133 syllabi into `downloads/08_National_University/03_Book_Lists_And_Guides/NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md` & `data/nu_prescribed_booklists.json`.
+- [x] **Free Legal NU Textbooks:** **34 Full OpenStax CC-BY Textbooks (3.44 GB)** + **71 Project Gutenberg NU English Classics (142 files, Year 1 → Masters)** + **570 BOU Bangla/English University PDFs (~692 MB)** + **10 Official NU Published Textbooks** + **10 DOAB/Archive.org Dept Books** + **9 Bangla Wikisource Classics**.
 - [ ] **Remaining:** **NCTB Class 6–12** (`nctb.gov.bd` — Gov TLS), **IGNOU eGyanKosh** (`egyankosh.ac.in` — Edu TLS), **NPTEL** / **LibreTexts** targeted subject PDFs, and parsing structured course-code book-list CSVs from the 278 downloaded NU syllabi.
 
 ---
