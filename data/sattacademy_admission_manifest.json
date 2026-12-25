@@ -1,0 +1,100 @@
+{
+  "source": "sattacademy.com/ques-bank",
+  "started_at": "2026-12-25T18:40:56.779Z",
+  "completed_at": "2026-12-25T18:46:20.355Z",
+  "output_dir": "downloads/12_Admission_Database_Pipeline/03_sattacademy_admission",
+  "summary": {
+    "universities_crawled": 22,
+    "total_mcqs_collected": 3511,
+    "by_university": {
+      "DU": {
+        "subjectPagesCrawled": 22,
+        "mcqs": 284
+      },
+      "JU": {
+        "subjectPagesCrawled": 32,
+        "mcqs": 336
+      },
+      "RU": {
+        "subjectPagesCrawled": 29,
+        "mcqs": 368
+      },
+      "CU": {
+        "subjectPagesCrawled": 21,
+        "mcqs": 286
+      },
+      "GST": {
+        "subjectPagesCrawled": 16,
+        "mcqs": 159
+      },
+      "JnU": {
+        "subjectPagesCrawled": 14,
+        "mcqs": 195
+      },
+      "KU": {
+        "subjectPagesCrawled": 6,
+        "mcqs": 15
+      },
+      "SUST": {
+        "subjectPagesCrawled": 13,
+        "mcqs": 167
+      },
+      "CoU": {
+        "subjectPagesCrawled": 19,
+        "mcqs": 254
+      },
+      "IU": {
+        "subjectPagesCrawled": 20,
+        "mcqs": 223
+      },
+      "HSTU": {
+        "subjectPagesCrawled": 13,
+        "mcqs": 156
+      },
+      "BRUR": {
+        "subjectPagesCrawled": 22,
+        "mcqs": 246
+      },
+      "BU": {
+        "subjectPagesCrawled": 12,
+        "mcqs": 156
+      },
+      "BUP": {
+        "subjectPagesCrawled": 11,
+        "mcqs": 135
+      },
+      "Medical_MBBS": {
+        "subjectPagesCrawled": 12,
+        "mcqs": 118
+      },
+      "Dental_BDS": {
+        "subjectPagesCrawled": 9,
+        "mcqs": 107
+      },
+      "BUET": {
+        "subjectPagesCrawled": 7,
+        "mcqs": 33
+      },
+      "RUET": {
+        "subjectPagesCrawled": 4,
+        "mcqs": 58
+      },
+      "KUET": {
+        "subjectPagesCrawled": 4,
+        "mcqs": 60
+      },
+      "CUET": {
+        "subjectPagesCrawled": 4,
+        "mcqs": 18
+      },
+      "Agri_BAU": {
+        "subjectPagesCrawled": 18,
+        "mcqs": 16
+      },
+      "Agri_SBAU": {
+        "subjectPagesCrawled": 12,
+        "mcqs": 121
+      }
+    }
+  }
+}

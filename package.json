@@ -25,7 +25,12 @@
     "download:sattacademy": "node scripts/download_sattacademy_deep.js",
     "download:avijatra": "node scripts/download_avijatra_deep.js",
     "download:avijatra-board": "node scripts/download_avijatra_board_questions.js",
-    "download:talimit": "node scripts/download_talimit_deep.js"
+    "download:talimit": "node scripts/download_talimit_deep.js",
+    "sync:drive-gold": "node scripts/sync_drive_publications.js",
+    "download:avijatra-admission": "node scripts/download_avijatra_admission.js",
+    "download:satt-admission": "node scripts/download_sattacademy_admission.js",
+    "build:admission-db": "node scripts/build_admission_database.js",
+    "export:admission-release": "node scripts/export_admission_release.js"
   },
   "keywords": [
     "bangladesh",

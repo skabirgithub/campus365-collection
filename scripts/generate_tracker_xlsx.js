@@ -46,6 +46,14 @@ const AVI_BOARD_PATH = path.join(ROOT_DIR, 'data', 'avijatra_board_manifest.json
 const AVI_BOARD = fs.existsSync(AVI_BOARD_PATH)
   ? JSON.parse(fs.readFileSync(AVI_BOARD_PATH, 'utf8'))
   : null;
+const ADM_DB_PATH = path.join(ROOT_DIR, 'data', 'admission_db_summary.json');
+const ADM_DB = fs.existsSync(ADM_DB_PATH)
+  ? JSON.parse(fs.readFileSync(ADM_DB_PATH, 'utf8'))
+  : null;
+const AVI_ADM_PATH = path.join(ROOT_DIR, 'data', 'avijatra_admission_manifest.json');
+const AVI_ADM = fs.existsSync(AVI_ADM_PATH)
+  ? JSON.parse(fs.readFileSync(AVI_ADM_PATH, 'utf8'))
+  : null;
 const TALI_DEEP_PATH = path.join(ROOT_DIR, 'data', 'talimit_deep_manifest.json');
 const TALI_DEEP = fs.existsSync(TALI_DEEP_PATH)
   ? JSON.parse(fs.readFileSync(TALI_DEEP_PATH, 'utf8'))
@@ -719,6 +727,14 @@ async function buildWorkbook() {
     const ab = AVI_BOARD.summary;
     portalSummaryRows.push(['W6-04', 'Avijatra Board Questions (HSC/SSC/JSC MCQ+CQ)', 'SRC-112', 'https://www.avijatra.com/board-questions', ab.total_papers_saved || 0, 0, 0, 0, 'Completed', 'downloads/11_Site_Deep_Downloads/avijatra_com/03_board_questions']);
   }
+  if (AVI_ADM && AVI_ADM.summary) {
+    const aa = AVI_ADM.summary;
+    portalSummaryRows.push(['W7-01', 'Avijatra University Admission (59 Unis / 3,852 Papers)', 'SRC-112', 'https://www.avijatra.com/admission', aa.mcqs_total_appearances || 0, 0, 0, 0, 'Completed', 'downloads/12_Admission_Database_Pipeline/02_avijatra_admission']);
+  }
+  if (ADM_DB && ADM_DB.totals) {
+    const ad = ADM_DB.totals;
+    portalSummaryRows.push(['W7-02', 'Campus365 Open Admission DB v1 (SQLite+Excel+CSV+HTML)', 'SRC-112', 'Gold Drive + Avijatra + SattAcademy', ad.total_canonical_unique_questions || 0, 29, 0, Math.round((ADM_DB.sqlite_mb || 0) * 1048576), 'Completed', 'downloads/12_Admission_Database_Pipeline/06_open_source_release_v1']);
+  }
   if (TALI_DEEP && TALI_DEEP.summary) {
     const tl = TALI_DEEP.summary;
     const tlPdfs = (tl.direct_pdfs_downloaded || 0) + (tl.drive_files_downloaded_new || 0) + (tl.drive_files_existing || 0);
@@ -829,7 +845,7 @@ async function buildWorkbook() {
 
   wsDash.mergeCells('A1:G1');
   const tCell = wsDash.getCell('A1');
-  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.4)';
+  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.5)';
   tCell.font = { name: 'Calibri', size: 16, bold: true, color: { argb: COLORS.white } };
   tCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.navy } };
   tCell.alignment = { vertical: 'middle', horizontal: 'left', indent: 1 };

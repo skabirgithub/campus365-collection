@@ -1,0 +1,377 @@
+{
+  "source": "avijatra.com/admission",
+  "started_at": "2026-12-25T18:36:58.665Z",
+  "completed_at": "2026-12-25T19:05:05.323Z",
+  "output_dir": "downloads/12_Admission_Database_Pipeline/02_avijatra_admission",
+  "summary": {
+    "admission_hubs_total": 1999,
+    "hubs_with_subjects": 1382,
+    "subject_leaves_total": 5305,
+    "mcq_papers_saved": 3852,
+    "cq_papers_saved": 0,
+    "skipped_existing": 142,
+    "errors": 0,
+    "mcqs_total_appearances": 35280,
+    "mcqs_unique_approx": 29757,
+    "mcqs_with_answer": 34865,
+    "cqs_total_appearances": 0,
+    "diagram_images_linked": 504,
+    "universities_count": 59,
+    "by_university": {
+      "BSc_Nursing": {
+        "mcqPapers": 66,
+        "cqPapers": 0,
+        "mcqs": 810,
+        "cqs": 0
+      },
+      "Diploma_Nursing": {
+        "mcqPapers": 61,
+        "cqPapers": 0,
+        "mcqs": 497,
+        "cqs": 0
+      },
+      "MBSTU": {
+        "mcqPapers": 137,
+        "cqPapers": 0,
+        "mcqs": 1419,
+        "cqs": 0
+      },
+      "পিএসসি": {
+        "mcqPapers": 1,
+        "cqPapers": 0,
+        "mcqs": 1,
+        "cqs": 0
+      },
+      "ACAS": {
+        "mcqPapers": 52,
+        "cqPapers": 0,
+        "mcqs": 657,
+        "cqs": 0
+      },
+      "AFMC": {
+        "mcqPapers": 3,
+        "cqPapers": 0,
+        "mcqs": 27,
+        "cqs": 0
+      },
+      "BSMRAAU": {
+        "mcqPapers": 3,
+        "cqPapers": 0,
+        "mcqs": 3,
+        "cqs": 0
+      },
+      "BSMRAU": {
+        "mcqPapers": 8,
+        "cqPapers": 0,
+        "mcqs": 48,
+        "cqs": 0
+      },
+      "BSMRMU": {
+        "mcqPapers": 2,
+        "cqPapers": 0,
+        "mcqs": 10,
+        "cqs": 0
+      },
+      "BSMRSTU": {
+        "mcqPapers": 167,
+        "cqPapers": 0,
+        "mcqs": 1262,
+        "cqs": 0
+      },
+      "BSMRU": {
+        "mcqPapers": 5,
+        "cqPapers": 0,
+        "mcqs": 38,
+        "cqs": 0
+      },
+      "BSFMSTU": {
+        "mcqPapers": 13,
+        "cqPapers": 0,
+        "mcqs": 46,
+        "cqs": 0
+      },
+      "Agri_Cluster": {
+        "mcqPapers": 128,
+        "cqPapers": 0,
+        "mcqs": 1246,
+        "cqs": 0
+      },
+      "BMA": {
+        "mcqPapers": 11,
+        "cqPapers": 0,
+        "mcqs": 65,
+        "cqs": 0
+      },
+      "BUET": {
+        "mcqPapers": 73,
+        "cqPapers": 0,
+        "mcqs": 676,
+        "cqs": 0
+      },
+      "BUP": {
+        "mcqPapers": 9,
+        "cqPapers": 0,
+        "mcqs": 77,
+        "cqs": 0
+      },
+      "BUTEX": {
+        "mcqPapers": 50,
+        "cqPapers": 0,
+        "mcqs": 535,
+        "cqs": 0
+      },
+      "BB": {
+        "mcqPapers": 2,
+        "cqPapers": 0,
+        "mcqs": 46,
+        "cqs": 0
+      },
+      "BU": {
+        "mcqPapers": 33,
+        "cqPapers": 0,
+        "mcqs": 115,
+        "cqs": 0
+      },
+      "BRUR": {
+        "mcqPapers": 143,
+        "cqPapers": 0,
+        "mcqs": 696,
+        "cqs": 0
+      },
+      "CHB": {
+        "mcqPapers": 3,
+        "cqPapers": 0,
+        "mcqs": 62,
+        "cqs": 0
+      },
+      "CUET": {
+        "mcqPapers": 39,
+        "cqPapers": 0,
+        "mcqs": 345,
+        "cqs": 0
+      },
+      "CoU": {
+        "mcqPapers": 108,
+        "cqPapers": 0,
+        "mcqs": 524,
+        "cqs": 0
+      },
+      "DU_7_Colleges": {
+        "mcqPapers": 6,
+        "cqPapers": 0,
+        "mcqs": 62,
+        "cqs": 0
+      },
+      "DU": {
+        "mcqPapers": 344,
+        "cqPapers": 0,
+        "mcqs": 2870,
+        "cqs": 0
+      },
+      "CB": {
+        "mcqPapers": 1,
+        "cqPapers": 0,
+        "mcqs": 13,
+        "cqs": 0
+      },
+      "DB": {
+        "mcqPapers": 2,
+        "cqPapers": 0,
+        "mcqs": 43,
+        "cqs": 0
+      },
+      "CKRUET": {
+        "mcqPapers": 32,
+        "cqPapers": 0,
+        "mcqs": 303,
+        "cqs": 0
+      },
+      "DIB": {
+        "mcqPapers": 3,
+        "cqPapers": 0,
+        "mcqs": 79,
+        "cqs": 0
+      },
+      "GST": {
+        "mcqPapers": 78,
+        "cqPapers": 0,
+        "mcqs": 975,
+        "cqs": 0
+      },
+      "HSTU": {
+        "mcqPapers": 81,
+        "cqPapers": 0,
+        "mcqs": 1090,
+        "cqs": 0
+      },
+      "HEC": {
+        "mcqPapers": 26,
+        "cqPapers": 0,
+        "mcqs": 284,
+        "cqs": 0
+      },
+      "IU": {
+        "mcqPapers": 153,
+        "cqPapers": 0,
+        "mcqs": 1032,
+        "cqs": 0
+      },
+      "JnU": {
+        "mcqPapers": 112,
+        "cqPapers": 0,
+        "mcqs": 589,
+        "cqs": 0
+      },
+      "JU": {
+        "mcqPapers": 264,
+        "cqPapers": 0,
+        "mcqs": 3799,
+        "cqs": 0
+      },
+      "JKKNIU": {
+        "mcqPapers": 84,
+        "cqPapers": 0,
+        "mcqs": 570,
+        "cqs": 0
+      },
+      "JB": {
+        "mcqPapers": 4,
+        "cqPapers": 0,
+        "mcqs": 83,
+        "cqs": 0
+      },
+      "JGVC": {
+        "mcqPapers": 12,
+        "cqPapers": 0,
+        "mcqs": 83,
+        "cqs": 0
+      },
+      "KAU": {
+        "mcqPapers": 1,
+        "cqPapers": 0,
+        "mcqs": 1,
+        "cqs": 0
+      },
+      "KU": {
+        "mcqPapers": 77,
+        "cqPapers": 0,
+        "mcqs": 424,
+        "cqs": 0
+      },
+      "KUET": {
+        "mcqPapers": 56,
+        "cqPapers": 0,
+        "mcqs": 629,
+        "cqs": 0
+      },
+      "Dental_BDS": {
+        "mcqPapers": 76,
+        "cqPapers": 0,
+        "mcqs": 830,
+        "cqs": 0
+      },
+      "Medical_MBBS": {
+        "mcqPapers": 139,
+        "cqPapers": 0,
+        "mcqs": 1803,
+        "cqs": 0
+      },
+      "MSB": {
+        "mcqPapers": 1,
+        "cqPapers": 0,
+        "mcqs": 16,
+        "cqs": 0
+      },
+      "NITER": {
+        "mcqPapers": 2,
+        "cqPapers": 0,
+        "mcqs": 2,
+        "cqs": 0
+      },
+      "NU": {
+        "mcqPapers": 4,
+        "cqPapers": 0,
+        "mcqs": 5,
+        "cqs": 0
+      },
+      "NSTU": {
+        "mcqPapers": 71,
+        "cqPapers": 0,
+        "mcqs": 437,
+        "cqs": 0
+      },
+      "PUST": {
+        "mcqPapers": 136,
+        "cqPapers": 0,
+        "mcqs": 848,
+        "cqs": 0
+      },
+      "PSTU": {
+        "mcqPapers": 24,
+        "cqPapers": 0,
+        "mcqs": 51,
+        "cqs": 0
+      },
+      "RB": {
+        "mcqPapers": 2,
+        "cqPapers": 0,
+        "mcqs": 53,
+        "cqs": 0
+      },
+      "RU": {
+        "mcqPapers": 349,
+        "cqPapers": 0,
+        "mcqs": 3763,
+        "cqs": 0
+      },
+      "RUET": {
+        "mcqPapers": 31,
+        "cqPapers": 0,
+        "mcqs": 325,
+        "cqs": 0
+      },
+      "RMSTU": {
+        "mcqPapers": 11,
+        "cqPapers": 0,
+        "mcqs": 64,
+        "cqs": 0
+      },
+      "RSTU": {
+        "mcqPapers": 7,
+        "cqPapers": 0,
+        "mcqs": 39,
+        "cqs": 0
+      },
+      "SUST": {
+        "mcqPapers": 200,
+        "cqPapers": 0,
+        "mcqs": 1353,
+        "cqs": 0
+      },
+      "SBAU": {
+        "mcqPapers": 45,
+        "cqPapers": 0,
+        "mcqs": 378,
+        "cqs": 0
+      },
+      "SB": {
+        "mcqPapers": 6,
+        "cqPapers": 0,
+        "mcqs": 115,
+        "cqs": 0
+      },
+      "TEC": {
+        "mcqPapers": 1,
+        "cqPapers": 0,
+        "mcqs": 12,
+        "cqs": 0
+      },
+      "CU": {
+        "mcqPapers": 152,
+        "cqPapers": 0,
+        "mcqs": 1178,
+        "cqs": 0
+      }
+    }
+  }
+}
