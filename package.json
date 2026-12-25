@@ -30,7 +30,9 @@
     "download:avijatra-admission": "node scripts/download_avijatra_admission.js",
     "download:satt-admission": "node scripts/download_sattacademy_admission.js",
     "build:admission-db": "node scripts/build_admission_database.js",
-    "export:admission-release": "node scripts/export_admission_release.js"
+    "export:admission-release": "node scripts/export_admission_release.js",
+    "export:admission-sql": "node scripts/export_admission_sql.js",
+    "sync:drive-resources": "node scripts/sync_resources_books_to_drive.js"
   },
   "keywords": [
     "bangladesh",
