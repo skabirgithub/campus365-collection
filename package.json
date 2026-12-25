@@ -18,7 +18,10 @@
     "crawl:bou": "node scripts/crawl_bou_deep.js",
     "extract:nu-booklists": "node scripts/extract_nu_booklists.js",
     "download:bou-uni": "node scripts/download_bou_university_books.js",
-    "download:nu-books": "node scripts/download_nu_books_mega.js"
+    "download:nu-books": "node scripts/download_nu_books_mega.js",
+    "download:bou-all": "node scripts/download_bou_all_remaining.js",
+    "normalize:mcqs": "node scripts/normalize_campus365_mcqs.js",
+    "download:gdrive-public": "node scripts/download_public_gdrive_pdfs.js"
   },
   "keywords": [
     "bangladesh",

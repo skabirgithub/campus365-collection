@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-25T02:48:03.515Z",
+  "totalAttempted": 2571,
+  "downloadedTotal": 2560,
+  "newlyDownloaded": 2080,
+  "cached": 480,
+  "failed": 11,
+  "bytes": 1537204749,
+  "byProgram": {
+    "SSHL_BABSS": 289,
+    "OS_SSC": 416,
+    "OS_HSC": 575,
+    "SOB_MBA": 125,
+    "SARD_BAged": 222,
+    "SOE_bmed": 2,
+    "SOB_BBA": 1,
+    "SST_DCSA": 85,
+    "SOB_CEMBA-CEMPA": 214,
+    "SST_BSN": 26,
+    "OS_BBS": 140,
+    "OS_OSBBA": 39,
+    "OS_OSMBA": 176,
+    "SOE_BEd": 126,
+    "SOE_MEd": 121,
+    "SOE_C-Ed": 3
+  }
+}

@@ -1,11 +1,12 @@
-# Campus365 Collection — Master Progress Tracker (v3.1 — 5.77 GB Collected!)
+# Campus365 Collection — Master Progress Tracker (v3.2 — 7.42 GB Collected!)
 
 > **Workspace:** `d:\Campus365\Collection`  
-> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**5,160 files | 5,768.97 MB / 5.77 GB collected!**)  
+> **Downloads Root (`.gitignore`d):** `d:\Campus365\Collection\downloads\` (**7,352 files | 7,417.08 MB / 7.42 GB collected!**)  
+> **Unified Campus365 MCQ Dataset:** `downloads/00_UNIFIED_CAMPUS365_DATASET/` (**19,812 deduplicated unique MCQs** in JSON + Excel-ready UTF-8 CSV + per-category JSONs!)  
 > **Companion Excel Workbook (11 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
 > **NU Prescribed Writers & Book Lists (Extracted from 246 Official Syllabi):** `downloads/08_National_University/03_Book_Lists_And_Guides/NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md` (**9,199 prescribed writer/book entries!**)  
-> **Master Public Google Drive Links Index:** `downloads/MASTER_GOOGLE_DRIVE_LINKS_INDEX.md` (**1,669 unique Drive links extracted**)  
-> **Last Updated:** 2026-12-25 (Wave 4 NU All-Department Books + BOU Deep University Library + Prescribed Writers Catalog Complete)
+> **Master Public Google Drive Links Index:** `downloads/MASTER_GOOGLE_DRIVE_LINKS_INDEX.md` (**1,669 unique Drive links extracted; 111 live public PDFs downloaded**)  
+> **Last Updated:** 2026-12-25 (Wave 5 Complete: Unified 19,812 MCQs + Full 2,560-PDF BOU Library + 111 Public Google Drive PDFs)
 
 ---
 
@@ -13,6 +14,7 @@
 
 | Organized Folder (`downloads/...`) | Files on Disk | Size (MB) | Key Collected Assets |
 | :--- | :---: | :---: | :--- |
+| **`00_UNIFIED_CAMPUS365_DATASET/`** | **10** | **64.36** | **19,812 deduplicated unique MCQs**: `campus365_unified_mcqs.json` (26.9 MB), Excel-ready UTF-8 BOM `campus365_unified_mcqs.csv` (11.2 MB), 7 category JSON splits (`BCS`: 5,244, `Bangla GK`: 5,180, `English GK`: 5,173, `Other Govt/BJS`: 2,980, `NU`: 1,199, `BCS/Govt`: 35) |
 | **`01_BCS/`** | **3,618** | **371.54** | 42 structured 10th–50th BCS JSON files (`bcs-console`), `Bangla-MCQ` (NOIRBETTIK), `BCS-Question-Bank`, `porikha.com` (500 posts), `exambd.net` (400 posts + 402 Drive links), `talimit.net` (113 posts + 233 Drive links), `wikijana.com` (243 posts + PDFs), `porikkhabd.com` (80 pages), `bcsjobsolution.com` (80 pages), `avijatra.com` (70 pages), `biddabari.com` (60 pages + 8 PDFs), `sattacademy.com` (60 pages), MoF Economic Review PDF |
 | **`02_Govt_Banks/`** | **32** | **88.86** | 20 official Bangladesh Bank publications, 8 BIBM banking research PDFs, Bank Company Act 1991, `questionarchive.com` (100 Bank exam pages) |
 | **`03_Private_Banks/`** | **39** | **4.24** | `masterclass.com.bd` (44 pages + **35 downloaded Private Bank PDFs**), `shikkhangon.com` (32 Private/Islami Bank pages) |
@@ -20,9 +22,10 @@
 | **`06_Tax_VAT_Customs_CNF/`** | **148** | **139.10** | **89 official NBR PDFs** (Income Tax, VAT & Customs Acts/Rules), **14 CEVTA PDFs**, 9 allied statutory acts from `bdlaws` (VAT Act 2012, Customs Act, FERA 1947, Import-Export Control Act, MLPA 2012, PDR Act, ACC Act, Copyright Act, Companies Act), `vatax.bd` (50 posts + 7 PDFs), `vatconsbd.com` (45 ITP/VAT posts + 11 PDFs), `vattaxbd.net` (23 pages + 3 PDFs) |
 | **`07_Other_Govt_Jobs/`** | **153** | **234.02** | **11 Core BJS/Bar Council Acts** from `bdlaws` (Constitution, Penal Code, CPC, CrPC, Evidence, Contract, SRA, Limitation, TPA, NI Act, Bar Council Order), `bdlawpost.com` (212 BJS/Bar Council posts), `mcqstudybd.com` (80 pages), `engineeringclassroom.com` (68 BUET-pattern pages), `eea.bd` (60 Medical/Agri/BCS pages + **33 PDFs [176.6 MB]**), `LastMinuteNotes` (88 CS Core files) |
 | **`08_National_University/`** | **539** | **2,723.57** | **278 / 278 (100%) official `nu.ac.bd` files** (+ **10 Official NU Textbooks**), **9,199 prescribed writer/book entries** extracted from all 246 syllabi (`NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md`), **71 NU English Honours/Masters classics** (142 TXT+EPUB organized Year 1 → Masters), **18 OpenStax CC-BY textbooks (2.02 GB)** in `05_Books_By_Department/`, **10 DOAB/Archive.org dept textbooks (99.7 MB)**, plus `zanobd`, `educationsinbd`, `nubd24` (25 PDFs), `courstika`, `nustudyhub`, `mmritbd`, `nuquestionbank` |
-| **`09_Core_Books_And_Libraries/`** | **595** | **2,108.08** | **16 OpenStax CC-BY Textbooks (1.42 GB)** + **570 official BOU university Bangla/English textbook PDFs (~692 MB)** across BA/BSS, BBS, BBA, MBA EN/BN, CEMBA/CEMPA, B.Ed, M.Ed, B.M.Ed, DCSA/CSE, SSC & HSC (**2,810 total BOU PDFs cataloged** in `data/bou_deep_catalog.json`), + **9 Bangla Wikisource classics** |
+| **`09_Core_Books_And_Libraries/`** | **2,675** | **3,187.79** | **16 OpenStax CC-BY Textbooks (1.42 GB)** + **2,650 official BOU Bangla/English textbook PDFs (1.77 GB)** across ALL 16 programs (`BA/BSS`, `BBS`, `BBA`, `MBA EN/BN`, `CEMBA/CEMPA`, `B.Ed`, `M.Ed`, `B.M.Ed`, `C.Ed`, `DCSA/CSE`, `B.Ag.Ed`, `BSN`, `SSC`, `HSC`), + **9 Bangla Wikisource classics** |
+| **`10_Public_Drive_Collections/`** | **102** | **504.05** | **111 downloaded live public Google Drive PDFs (504.4 MB)** via `gdrive readonly` across 12 BD portals (`exambd_net` 34, `courstika_com` 30, `eea_bd` 10, `admissionwar_com` 8, `educationsinbd_com` 7, `wikijana_com` 5, `zanobd_com` 4, `masterclass_com_bd` 4, `talimit_net` 3, `nubd24_com` 3, `engineeringclassroom_com` 2, `porikha_com` 1) |
 | **`MASTER_GOOGLE_DRIVE_LINKS_INDEX.md`** | **1** | **0.59** | **1,669 unique public Google Drive links** deduplicated across all crawled portals |
-| **GRAND TOTAL** | **5,160** | **5,768.97 MB (5.77 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook** |
+| **GRAND TOTAL** | **7,352** | **7,417.08 MB (7.42 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook** |
 
 ---
 

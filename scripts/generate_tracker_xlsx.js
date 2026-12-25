@@ -22,6 +22,18 @@ const BOU_UNI_PATH = path.join(ROOT_DIR, 'data', 'bou_university_manifest.json')
 const BOU_UNI = fs.existsSync(BOU_UNI_PATH)
   ? JSON.parse(fs.readFileSync(BOU_UNI_PATH, 'utf8'))
   : { downloaded: 0, bytes: 0, files: [] };
+const BOU_FULL_PATH = path.join(ROOT_DIR, 'data', 'bou_full_download_manifest.json');
+const BOU_FULL = fs.existsSync(BOU_FULL_PATH)
+  ? JSON.parse(fs.readFileSync(BOU_FULL_PATH, 'utf8'))
+  : { downloadedTotal: 0, bytes: 0 };
+const UNIFIED_MCQ_PATH = path.join(ROOT_DIR, 'data', 'unified_mcq_stats.json');
+const UNIFIED_MCQ = fs.existsSync(UNIFIED_MCQ_PATH)
+  ? JSON.parse(fs.readFileSync(UNIFIED_MCQ_PATH, 'utf8'))
+  : { totalDeduplicated: 0 };
+const GDRIVE_PUB_PATH = path.join(ROOT_DIR, 'data', 'gdrive_public_downloads_manifest.json');
+const GDRIVE_PUB = fs.existsSync(GDRIVE_PUB_PATH)
+  ? JSON.parse(fs.readFileSync(GDRIVE_PUB_PATH, 'utf8'))
+  : { downloaded: 0, bytes: 0 };
 
 const COLORS = {
   navy: 'FF1B365D',
@@ -655,9 +667,9 @@ async function buildWorkbook() {
     srcCounts['SRC-100'] = { status: 'Completed', count: w2.gutenberg.files + extraGut * 2 };
     webCounts['WEB-34'] = 'Completed';
   }
-  if ((BOU_UNI.downloaded || 0) > 0) {
+  if ((BOU_FULL.downloadedTotal || BOU_UNI.downloaded || 0) > 0) {
     const prevBou = srcCounts['SRC-094']?.count || 0;
-    srcCounts['SRC-094'] = { status: 'Completed', count: prevBou + BOU_UNI.downloaded };
+    srcCounts['SRC-094'] = { status: 'Completed', count: prevBou + (BOU_FULL.downloadedTotal || BOU_UNI.downloaded) };
     webCounts['WEB-23'] = 'Completed';
   }
   const doabCount = (NU_BOOKS_MEGA.books || []).filter(b => b.source === 'DOAB/OAPEN').length;
@@ -673,6 +685,9 @@ async function buildWorkbook() {
   if (w2.gutenberg) portalSummaryRows.push(['W2-03', 'NU English Classics (TXT+EPUB)', 'SRC-100', 'gutenberg.org', w2.gutenberg.files, 0, 0, w2.gutenberg.bytes, w2.gutenberg.status, w2.gutenberg.dir]);
   if (w2.banglaWikisource) portalSummaryRows.push(['W2-04', 'Bangla Classics (Markdown)', 'SRC-099', 'bn.wikisource.org', w2.banglaWikisource.files, 0, 0, w2.banglaWikisource.bytes, w2.banglaWikisource.status, w2.banglaWikisource.dir]);
   if (w2.openStax) portalSummaryRows.push(['W2-05', 'OpenStax CC-BY NU Textbooks', 'SRC-101', 'openstax.org', w2.openStax.files, w2.openStax.files, 0, w2.openStax.bytes, w2.openStax.status, w2.openStax.dir]);
+  if (UNIFIED_MCQ.totalDeduplicated > 0) portalSummaryRows.push(['W5-01', 'Unified Campus365 MCQ Dataset (JSON+CSV)', 'SRC-016', 'Normalized Multi-Source', UNIFIED_MCQ.totalDeduplicated, 0, 0, Math.round(((UNIFIED_MCQ.jsonSizeMB || 0) + (UNIFIED_MCQ.csvSizeMB || 0)) * 1048576), 'Completed', 'downloads/00_UNIFIED_CAMPUS365_DATASET']);
+  if (BOU_FULL.downloadedTotal > 0) portalSummaryRows.push(['W5-02', 'BOU Complete Official Library (All 16 Programs)', 'SRC-094', 'https://ebookbou.edu.bd/', BOU_FULL.downloadedTotal, BOU_FULL.downloadedTotal, 0, BOU_FULL.bytes || 0, 'Completed', 'downloads/09_Core_Books_And_Libraries/02_BOU_Open_Textbooks/University_Full_Catalog']);
+  if (GDRIVE_PUB.downloaded > 0) portalSummaryRows.push(['W5-03', 'Public Google Drive PDFs (12 BD Portals)', 'SRC-111', 'gdrive readonly (public links)', GDRIVE_PUB.downloaded, GDRIVE_PUB.downloaded, GDRIVE_PUB.queued || 0, GDRIVE_PUB.bytes || 0, 'Completed', 'downloads/10_Public_Drive_Collections']);
 
   let w3Idx = 1;
   for (const [key, p] of Object.entries(w3)) {
@@ -761,7 +776,7 @@ async function buildWorkbook() {
 
   wsDash.mergeCells('A1:G1');
   const tCell = wsDash.getCell('A1');
-  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.1)';
+  tCell.value = 'CAMPUS365 COLLECTION - MASTER RESOURCE & DOWNLOAD TRACKER (v3.2)';
   tCell.font = { name: 'Calibri', size: 16, bold: true, color: { argb: COLORS.white } };
   tCell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: COLORS.navy } };
   tCell.alignment = { vertical: 'middle', horizontal: 'left', indent: 1 };

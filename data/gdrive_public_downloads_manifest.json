@@ -1,0 +1,911 @@
+{
+  "updatedAt": "2026-12-25T02:54:13.748Z",
+  "queued": 215,
+  "downloaded": 111,
+  "skipped": 104,
+  "bytes": 528928216,
+  "byPortal": {
+    "talimit_net": 3,
+    "courstika_com": 30,
+    "eea_bd": 10,
+    "zanobd_com": 4,
+    "masterclass_com_bd": 4,
+    "educationsinbd_com": 7,
+    "engineeringclassroom_com": 2,
+    "wikijana_com": 5,
+    "exambd_net": 34,
+    "admissionwar_com": 8,
+    "nubd24_com": 3,
+    "porikha_com": 1
+  },
+  "files": [
+    {
+      "portal": "talimit_net",
+      "id": "1CGVQFwoMzvomtsCPubk7wrEWgoEqIyEq",
+      "title": "উদ্ভাস ভার্সিটি খ প্রিপারেশন বুক ইংরেজি ১ম পত্র ২০২৬-২৭ পিডিএফ ডাউনলোড | Udvash Varsity Kha Preparation Book English 1st Paper 2026-27 PDF",
+      "fileName": "ভার্সিটি খ প্রিপারেশন বুক ইংরেজি ১ম পত্র ২০২৫-২৬ .pdf",
+      "bytes": 40754002,
+      "localPath": "downloads/10_Public_Drive_Collections/talimit_net/ভার্সিটি_খ_প্রিপারেশন_বুক_ইংরেজি_১ম_পত্র_২০২৫-২৬.pdf"
+    },
+    {
+      "portal": "talimit_net",
+      "id": "1B6Z80Trak-zxo0gh2NMoy5bmqHjs98dD",
+      "title": "উদ্ভাস প্যারালাল টেক্সট উচ্চতর গণিত ২য় পত্র পিডিএফ ডাউনলোড | Udvash Parallel Text Higher Math 2nd Paper PDF",
+      "fileName": "HM-2nd C-3 Parallel Text Book.pdf",
+      "bytes": 31691390,
+      "localPath": "downloads/10_Public_Drive_Collections/talimit_net/HM-2nd_C-3_Parallel_Text_Book.pdf"
+    },
+    {
+      "portal": "talimit_net",
+      "id": "1_BHl793PM-WHwnN4FCzllaAgaLv551p0",
+      "title": "উদ্ভাস চবি (CU) প্রশ্নব্যাংক ও মডেল টেস্ট ২০২৬-২৭ পিডিএফ ডাউনলোড (২টি পিডিএফ) | Udvash CU Question Bank 2026-27 PDF",
+      "fileName": "CU Question Bank (PDF Book).pdf",
+      "bytes": 2164525,
+      "localPath": "downloads/10_Public_Drive_Collections/talimit_net/CU_Question_Bank_(PDF_Book).pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1auy02902GDAxDvD8axn3_n7qOnKxMEuR",
+      "title": "নবম শ্রেণির ইতিহাস বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "History.pdf",
+      "bytes": 399281,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/History.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "15kaDOZCx34TOLf93_CiyTUABdxEav04V",
+      "title": "তৃতীয় শ্রেণির ভর্তি পরীক্ষা নীতিমালা ২০২৭ (PDF)",
+      "fileName": "vorti-nitimala-new.pdf",
+      "bytes": 4509162,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/vorti-nitimala-new.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1Vf3_MkFj9fUbjaF8RWoRHNvBV9hL5VoM",
+      "title": "নবম শ্রেণির কৃষিশিক্ষা বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Agriculture.pdf",
+      "bytes": 560744,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Agriculture.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1hQD8U2-z4ytdCP0Bt-cfv--bcjBdQJ-d",
+      "title": "নবম শ্রেণির পৌরনীতি বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Civics.pdf",
+      "bytes": 426017,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Civics.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1w93yui8jmiWg7Ci0hf57aHrSNxLPhBKm",
+      "title": "নবম শ্রেণির অর্থনীতি বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Economics.pdf",
+      "bytes": 443791,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Economics.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1VK-NC_0XgPscHZ0j6SRvzCtD19GG5u77",
+      "title": "নবম শ্রেণির ভূগোল বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Geography.pdf",
+      "bytes": 421240,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Geography.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1HQLDl8ezOdPUAHqn1v7QHbST64JaiW_o",
+      "title": "নবম শ্রেণির ইসলাম শিক্ষা বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Islam.pdf",
+      "bytes": 346345,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Islam.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1TF8VdmEosK99TCQrMcNeSTS-z4XRA26p",
+      "title": "Class 9 Annual Exam 2026 Question English 1st Paper",
+      "fileName": "English-1.pdf",
+      "bytes": 487822,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/English-1.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1S_S_p_CiBowJLvwvpPSfZcaAJkIrxZ2v",
+      "title": "Class 9 Annual Exam 2026 Question English 2nd Paper",
+      "fileName": "English-2.pdf",
+      "bytes": 415261,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/English-2.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1Ohf_62MvwXoqH_9tlJW_qrmCXUekhZD0",
+      "title": "নবম শ্রেণির বিজ্ঞান বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Biggan.pdf",
+      "bytes": 525298,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Biggan.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1TXCuEIE4MG6LBnqRho2HJoZvMzIMRGQW",
+      "title": "নবম শ্রেণির আইসিটি বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "ICT.pdf",
+      "bytes": 269254,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/ICT.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1EJSYlwQ-fKAVklArUq9BTIYaLiQ__TD0",
+      "title": "নবম শ্রেণির বাংলা ১ম পত্র বার্ষিক পরীক্ষার প্রশ্ন ২০২৬",
+      "fileName": "Bangla-1.pdf",
+      "bytes": 208790,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Bangla-1.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1MJu7Vh5wHcWDaMUiMa-Yuxz84jumQe_Q",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন হিসাববিজ্ঞান",
+      "fileName": "Accounting.pdf",
+      "bytes": 266328,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Accounting.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1tBlhUJqPNEJIYzvr7Gk8pVnwstB_MsYw",
+      "title": "নবম শ্রেণির বার্ষিক পরীক্ষার প্রশ্ন ২০২৬ বাংলা ২য় পত্র",
+      "fileName": "Bangla-2.pdf",
+      "bytes": 395911,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Bangla-2.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1-XMnjlU5_WEPnb3VePcfhUqiYMX-uDdj",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন ইতিহাস",
+      "fileName": "history.pdf",
+      "bytes": 399281,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/history.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "16RoINS8TGDGgV9B4kFoCNqZg8ueGkhLu",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন বিজ্ঞান",
+      "fileName": "Biggan.pdf",
+      "bytes": 525298,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Biggan.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "11pWd5dyo3lsDeeBqMinJX3d2-NWqtR2U",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন বাংলাদেশ ও বিশ্বপরিচয়",
+      "fileName": "BGS.pdf",
+      "bytes": 372951,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/BGS.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1KYX9Zxa77hvynMrRr2LD9bqhaqv5K1uw",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন হিন্দুধর্ম",
+      "fileName": "hindu.pdf",
+      "bytes": 383237,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/hindu.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1RrKtyXkz6QjJ3J-MNzOpGdHRPImDoOYv",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন পৌরনীতি ও নাগরিকতা",
+      "fileName": "Civics.pdf",
+      "bytes": 426017,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Civics.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "10HW0lmVODjoJYafzaVRtqSfeqzBae5ZC",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন ভূগোল ও পরিবেশ",
+      "fileName": "Geography.pdf",
+      "bytes": 421240,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Geography.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1jJdrYGWhr0a9FQJV1SAmuzbMqaMg0l3V",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন কৃষি শিক্ষা",
+      "fileName": "Agriculture.pdf",
+      "bytes": 560744,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Agriculture.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1aDNz1t2SwjfNm5JBGqRzm3Ak5iboBmXT",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন অর্থনীতি",
+      "fileName": "Economics.pdf",
+      "bytes": 443791,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Economics.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1HYXo6RkoUC2GEiWYIWxtrTZICxFJG31a",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন আইসিটি",
+      "fileName": "ICT.pdf",
+      "bytes": 269254,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/ICT.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1LgP4U9Qs1-UPKc4p9Dh98zP4KM_9E3cE",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন ইংরেজি ১ম পত্র",
+      "fileName": "English-1.pdf",
+      "bytes": 487822,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/English-1.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1zgJuFJHLQ0RsT_79oXhds0k-chAAOwWs",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন ইংরেজি ২য় পত্র",
+      "fileName": "English-2.pdf",
+      "bytes": 415261,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/English-2.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1hEihuew7RZZ1rES4SW0oJkvQctId1hHb",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন ইসলাম শিক্ষা",
+      "fileName": "Islam.pdf",
+      "bytes": 346345,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Islam.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1J_vRLQwpebavrjcqkRs65uSx4-3opJM6",
+      "title": "Junior Scholarship Exam 2025 English Question Answer",
+      "fileName": "english-2025.pdf",
+      "bytes": 308716,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/english-2025.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "16NMkUYBALMD05QK1_drRxvSl66qv1DBq",
+      "title": "জুনিয়র বৃত্তি পরীক্ষা ২০২৫ বাংলাদেশ ও বিশ্বপরিচয় প্রশ্ন ও উত্তর",
+      "fileName": "bgs-2025.pdf",
+      "bytes": 281755,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/bgs-2025.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1FSUF_x8LAvjQHCBxLQOkDGKuuTI76Y21",
+      "title": "দশম শ্রেণির টেস্ট পরীক্ষা ২০২৬ প্রশ্ন বাংলা ১ম পত্র",
+      "fileName": "Bangla 1st Paper.pdf",
+      "bytes": 262645,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/Bangla_1st_Paper.pdf"
+    },
+    {
+      "portal": "courstika_com",
+      "id": "1HlWpB2QU4be49qCwUBg-Wx1f9x5IHU_0",
+      "title": "জুনিয়র বৃত্তি পরীক্ষা ২০২৫ বিজ্ঞান প্রশ্ন ও উত্তর",
+      "fileName": "biggan-2025.pdf",
+      "bytes": 440659,
+      "localPath": "downloads/10_Public_Drive_Collections/courstika_com/biggan-2025.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1m540_EccUL1KrJ91eDZX-TfEWNQm9aGb",
+      "title": "eea_bd",
+      "fileName": "Microbiology 1.pdf",
+      "bytes": 2909157,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Microbiology_1.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "19-ParUfnsra2UurrwiGUNVffqNrKxHr9",
+      "title": "eea_bd",
+      "fileName": "Head Neck -EEA.pdf",
+      "bytes": 7800476,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Head_Neck_-EEA.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1zPOb7JPRuc5wAygC6BlEPbDQDYCQ60Kl",
+      "title": "eea_bd",
+      "fileName": "Abdomen 1. FCPS.pdf",
+      "bytes": 13054602,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Abdomen_1._FCPS.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1cpwNG_9ZrZG4Den7XBG1cR8UgFUS1nDh",
+      "title": "eea_bd",
+      "fileName": "বাংলা ব্যাকরণের গুরুত্বপূর্ণ টপিক .pdf",
+      "bytes": 155422,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/বাংলা_ব্যাকরণের_গুরুত্বপূর্ণ_টপিক.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1cX_-72j4vZGeMCk0eQTbdeLXWZIf__Xt",
+      "title": "eea_bd",
+      "fileName": "'বাংলা সাহিত্য (দাগানো)'.pdf",
+      "bytes": 6507423,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/'বাংলা_সাহিত্য_(দাগানো)'.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1kUXuHAL97UtIm7VwKAsEdkIPrHY8IubN",
+      "title": "eea_bd",
+      "fileName": "বাংলা ব্যাকরণ( দাগানো).pdf",
+      "bytes": 18356357,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/বাংলা_ব্যাকরণ(_দাগানো).pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1zj0b5fJNjo4AAHPapmocJghPYQYQudF8",
+      "title": "eea_bd",
+      "fileName": "Biochemistry 1",
+      "bytes": 2151199,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Biochemistry_1.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1u-0EMKf8XHxS_iD_JkpENd95mLclHCUd",
+      "title": "eea_bd",
+      "fileName": "Lower Limb 1.pdf",
+      "bytes": 7205841,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Lower_Limb_1.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1BXJUo6BjVd3t4QnfBM8RChBujrZVPXfZ",
+      "title": "eea_bd",
+      "fileName": "Genetics note",
+      "bytes": 12738378,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/Genetics_note.pdf"
+    },
+    {
+      "portal": "eea_bd",
+      "id": "1UChBmpbboBgS79CIc4CZQHarj0HghlBC",
+      "title": "eea_bd",
+      "fileName": "clinical embryology jul 25.pdf",
+      "bytes": 33081307,
+      "localPath": "downloads/10_Public_Drive_Collections/eea_bd/clinical_embryology_jul_25.pdf"
+    },
+    {
+      "portal": "zanobd_com",
+      "id": "11XoHPcGH2qVsypWZCkVXzHEdqmQW8i8l",
+      "title": "History of Bangladesh: Language, Culture and Identity - NU Honours 1st Year Final Suggestion 2026",
+      "fileName": "বাংলাদেশের ইতিহাস-জানোবিডি লাস্ট মিনিট সাজেশন্স.pdf",
+      "bytes": 320304,
+      "localPath": "downloads/10_Public_Drive_Collections/zanobd_com/বাংলাদেশের_ইতিহাস-জানোবিডি_লাস্ট_মিনিট_সাজেশন্স.pdf"
+    },
+    {
+      "portal": "zanobd_com",
+      "id": "19Hsvy7xQjck7lRWEMw_RNJ7kyL6i33NM",
+      "title": "Honours 4th year Form fill up Notice 2024",
+      "fileName": "notice_4139_pub_date_12022024.pdf",
+      "bytes": 1778998,
+      "localPath": "downloads/10_Public_Drive_Collections/zanobd_com/notice_4139_pub_date_12022024.pdf"
+    },
+    {
+      "portal": "zanobd_com",
+      "id": "1_gCACCDZztzVNB5rzZTW_Hkpg6UUTNl_",
+      "title": "NU Honours 1st Year Final Suggestion | অনার্স ১ম বর্ষ সাজেশন ২০২৫ |",
+      "fileName": "স্বাধীন বাংলাদেশের অভ্যুদয়ের ইতিহাস(24-08-2025).pdf",
+      "bytes": 269273,
+      "localPath": "downloads/10_Public_Drive_Collections/zanobd_com/স্বাধীন_বাংলাদেশের_অভ্যুদয়ের_ইতিহাস(24-08-2025).pdf"
+    },
+    {
+      "portal": "zanobd_com",
+      "id": "1crNyuOCaJrtyAXShAOfjvlufi7JFAhIO",
+      "title": "Degree 1st year pdf Routine 2024",
+      "fileName": "notice_4969_pub_date_07022024_0001.pdf",
+      "bytes": 1033879,
+      "localPath": "downloads/10_Public_Drive_Collections/zanobd_com/notice_4969_pub_date_07022024_0001.pdf"
+    },
+    {
+      "portal": "masterclass_com_bd",
+      "id": "1N3LEjErKNXDxaAatGiaw8ei6FMksj-8x",
+      "title": "masterclass_com_bd",
+      "fileName": "COURSE Outline_Recorded Premium.pdf",
+      "bytes": 248704,
+      "localPath": "downloads/10_Public_Drive_Collections/masterclass_com_bd/COURSE_Outline_Recorded_Premium.pdf"
+    },
+    {
+      "portal": "masterclass_com_bd",
+      "id": "1uEEPnrxNdOHJHrnmw2iVVi71HdR7efFc",
+      "title": "masterclass_com_bd",
+      "fileName": "Topic Based Model Tests_Outline.pdf",
+      "bytes": 440384,
+      "localPath": "downloads/10_Public_Drive_Collections/masterclass_com_bd/Topic_Based_Model_Tests_Outline.pdf"
+    },
+    {
+      "portal": "masterclass_com_bd",
+      "id": "1z5ialWacMHjqAMxM20aAnZt6HNxO_VJE",
+      "title": "masterclass_com_bd",
+      "fileName": "Course Outline_Recorded_BJ_01.02.25.pdf",
+      "bytes": 248514,
+      "localPath": "downloads/10_Public_Drive_Collections/masterclass_com_bd/Course_Outline_Recorded_BJ_01.02.25.pdf"
+    },
+    {
+      "portal": "masterclass_com_bd",
+      "id": "1jqgNey6LoeigLM4gSmNe5KuePTWh4xgb",
+      "title": "masterclass_com_bd",
+      "fileName": "Bank Job Vocabs.pdf.pdf",
+      "bytes": 4140261,
+      "localPath": "downloads/10_Public_Drive_Collections/masterclass_com_bd/Bank_Job_Vocabs.pdf.pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "1cs4ilMJHEVQjXv6yDxHMLPox0jx1YZtI",
+      "title": "SSC Result 2026 BD All Education Board Result এসএসসি পরীক্ষার রেজাল্ট",
+      "fileName": "Dhaka Board.pdf",
+      "bytes": 74192,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/Dhaka_Board.pdf"
+    },
+    {
+      "portal": "engineeringclassroom_com",
+      "id": "1U1hLbvt-UvzP1VJoWgAh_m2I81LKLIK5",
+      "title": "engineeringclassroom_com",
+      "fileName": "টার্গেট - BPSC নন ডিপার্টমেন্ট রিটেন বই - ২০২৬.pdf",
+      "bytes": 839985,
+      "localPath": "downloads/10_Public_Drive_Collections/engineeringclassroom_com/টার্গেট_-_BPSC_নন_ডিপার্টমেন্ট_রিটেন_বই_-_২০২৬.pdf"
+    },
+    {
+      "portal": "engineeringclassroom_com",
+      "id": "11niizpCQeu4ffboVvg4sp_6h8jydhgfy",
+      "title": "engineeringclassroom_com",
+      "fileName": "LGED পরীক্ষার মডেল টেস্ট - ২০২৬.pdf",
+      "bytes": 183448,
+      "localPath": "downloads/10_Public_Drive_Collections/engineeringclassroom_com/LGED_পরীক্ষার_মডেল_টেস্ট_-_২০২৬.pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "1-4qhGH4N1jc10k6GPUiNAagqMUTFpnHO",
+      "title": "Primary Assistant Teacher Exam Result 2026 -DPE www.dpe.gov.bd 1st , 2nd Phase",
+      "fileName": "DPE-viva-result.pdf",
+      "bytes": 488787,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/DPE-viva-result.pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "1EPUdOqsBjB2eTTWndkwWJSMkDNqeVghb",
+      "title": "HSC Short Syllabus 2025 এইচএসসি সিলেবাস PDF Download All subject New Published Bangladesh",
+      "fileName": "hsc-syllabus-2022.pdf",
+      "bytes": 7296277,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/hsc-syllabus-2022.pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "11s4z3sN1kulFH7d_FhSyO-UwVE6XoiWX",
+      "title": "HSC Short Syllabus 2025 এইচএসসি সিলেবাস PDF Download All subject New Published Bangladesh",
+      "fileName": "hsc-syllabus-2023.pdf",
+      "bytes": 14007980,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/hsc-syllabus-2023.pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "17p2y0IAlsxWJy_DihSt1BkBpuIuU2Rmp",
+      "title": "BUET Eligible List 2025: Bangladesh University of Engineering and Technology",
+      "fileName": "List of Eligible Candidates (For Preliminary Test Shift 1).pdf",
+      "bytes": 484659,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/List_of_Eligible_Candidates_(For_Preliminary_Test_Shift_1).pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "1AuUDUgMbkv92ffM2hOBxezlbxWCne0s1",
+      "title": "BUET Eligible List 2025: Bangladesh University of Engineering and Technology",
+      "fileName": "List of Eligible Candidates (For Preliminary Test Shift 2).pdf",
+      "bytes": 478036,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/List_of_Eligible_Candidates_(For_Preliminary_Test_Shift_2).pdf"
+    },
+    {
+      "portal": "educationsinbd_com",
+      "id": "1TOqS0FvboqH4QBTX-GzyBOOqWtwp8JJg",
+      "title": "National University Honours 2nd Year Exam Center List Seat Plan 2024 অনার্স ২য় বর্ষ পরীক্ষার কেন্দ্র তালিকা",
+      "fileName": "notice_10034_pub_date_08122022.pdf",
+      "bytes": 11631830,
+      "localPath": "downloads/10_Public_Drive_Collections/educationsinbd_com/notice_10034_pub_date_08122022.pdf"
+    },
+    {
+      "portal": "wikijana_com",
+      "id": "147H75SQNRghHlTn7Gvk2RiTX0fHOkk0F",
+      "title": "DOWNLOAD : সহজ নূরানী হাফেজী কোরআন শরীফ PDF ফ্রীতে",
+      "fileName": "সহজ_কোরআন_কালার_কোডেড_[boimate.com].pdf",
+      "bytes": 28437361,
+      "localPath": "downloads/10_Public_Drive_Collections/wikijana_com/সহজ_কোরআন_কালার_কোডেড_[boimate.com].pdf"
+    },
+    {
+      "portal": "wikijana_com",
+      "id": "1WXU4scI1BXcNgmfquD_GshtW7OgkfCJi",
+      "title": "উর্দু কায়দা বাংলা PDF ডাউনলোড: সহজ উপায়ে শিখুন ও অর্থসহ",
+      "fileName": "উর্দু কায়দা বাংলা pdf download.pdf",
+      "bytes": 2170283,
+      "localPath": "downloads/10_Public_Drive_Collections/wikijana_com/উর্দু_কায়দা_বাংলা_pdf_download.pdf"
+    },
+    {
+      "portal": "wikijana_com",
+      "id": "1QebkVy2twemlQgZX7C-Ihui-0lji7yMW",
+      "title": "DOWNLOAD : পদ্মজা উপন্যাস PDF - ইলমা বেহরোজের অসাধারণ সাহিত্যকর্ম",
+      "fileName": "আমি পদ্মজা-PDF.pdf",
+      "bytes": 5214696,
+      "localPath": "downloads/10_Public_Drive_Collections/wikijana_com/আমি_পদ্মজা-PDF.pdf"
+    },
+    {
+      "portal": "wikijana_com",
+      "id": "1BTmKsiyrKvvSJv9VgVpvaguqRS17udul",
+      "title": "DOWNLOAD PDF: আর রাহীকুল মাখতুম বাংলা ফ্রীতে",
+      "fileName": "Ar_Raheequl_Makhtoom_Bangla.pdf",
+      "bytes": 27500735,
+      "localPath": "downloads/10_Public_Drive_Collections/wikijana_com/Ar_Raheequl_Makhtoom_Bangla.pdf"
+    },
+    {
+      "portal": "wikijana_com",
+      "id": "1xXN3TIIw_h-_9Uy8-LoX5pbqB80n8T-w",
+      "title": "Download PDF : অভিযাত্রী বাংলা সাহিত্য ও ব্যাকরণ বই (লিখিত + MCQ)",
+      "fileName": "Ovijatri Bangla Bekoron [www.exambd.net].pdf",
+      "bytes": 8583356,
+      "localPath": "downloads/10_Public_Drive_Collections/wikijana_com/Ovijatri_Bangla_Bekoron_[www.exambd.net].pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1zZYhPLXO-DYdTXvQWQ6TgHviufbAKeko",
+      "title": "ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা : ২০২৬-২৭ | চারুকলা ইউনিট প্রশ্ন সমাধান PDF",
+      "fileName": "1797942809234.jpg_22_12_2026_(3).pdf",
+      "bytes": 2081595,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797942809234.jpg_22_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1P94R57OlOd1qtX7EmOpNmGaMXOeWUIRC",
+      "title": "মেডিক্যাল ভর্তি পরীক্ষার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797601028779.jpg_19_12_2026_(11).pdf",
+      "bytes": 7599026,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797601028779.jpg_19_12_2026_(11).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1wE465gsnAQa1fuBeNI5NqTBgwSSefE2t",
+      "title": "বিগত সালে আসা যত Voice Change PDF",
+      "fileName": "Voice Change exambd.net-Copy.pdf",
+      "bytes": 34873402,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/Voice_Change_exambd.net-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1VsLUMfp3tfAGzIBrUh4UTu_wqj10tWEj",
+      "title": "আয়কর গোয়েন্দা ও তদন্ত ইউনিট | অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797582750690.jpg_18_12_2026_(3).pdf",
+      "bytes": 873916,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797582750690.jpg_18_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1WKzxXRStyhp4581fEeWIGYJ03tJNBDli",
+      "title": "NSI Written Suggestion PDF",
+      "fileName": "NSI_suggestion.pdf",
+      "bytes": 1081205,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/NSI_suggestion.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1SCu-pHsywVJM-iN-ieemrh_C45B-sKAV",
+      "title": "ভূমি রেকর্ড ও জরিপ অধিদপ্তর | যাঁচ মোহরার লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797584700713.jpg_18_12_2026_(4).pdf",
+      "bytes": 2449950,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797584700713.jpg_18_12_2026_(4).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1yKPbCp7qYrcFqixQxv_-GagUewrWs42u",
+      "title": "সমন্বিত ৭টি ব্যাংক ও ২টি আর্থিক প্রতিষ্ঠান | অফিসার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "7 banks.pdf",
+      "bytes": 4372480,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/7_banks.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1_KBhZnibN4zP3K-fhLRKljPo9WvOW-tQ",
+      "title": "বাংলাদেশ পল্লী উন্নয়ন বোর্ড | নিরীক্ষা সহকারী লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797142035100.jpg_13_12_2026_(3).pdf",
+      "bytes": 1927481,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797142035100.jpg_13_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1Tuy3cNoUkA0rOgaMRNB8GrOdRRFT3tuE",
+      "title": "নিরীক্ষা, গোয়েন্দা ও তদন্ত অধিদপ্তর, মূল্য সংযোজন কর | উচ্চমান সহকারী লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797153290349.jpg_13_12_2026_(3).pdf",
+      "bytes": 1973902,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797153290349.jpg_13_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "19bxvcF0zZKoSoI-GyEOkIUnWhUlwgv-S",
+      "title": "বাংলাদেশ পুলিশ হাসপাতাল | মেডিকেল অফিসার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1797302159243.jpg_15_12_2026_(5)-Copy.pdf",
+      "bytes": 3517997,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1797302159243.jpg_15_12_2026_(5)-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1Lv6TY9m-qMUbHAVdapTfUJ_qBdvCSzNp",
+      "title": "৫১তম বিসিএস (বিশেষ) প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "51th BCS exambd.net-Copy.pdf",
+      "bytes": 9483120,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/51th_BCS_exambd.net-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1jE0JBm2LPu4fIuhqI41bk-H3h1N39Cch",
+      "title": "বাংলাদেশ আনসার ও গ্রাম প্রতিরক্ষা বাহিনী প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1796553399673.jpg_06_12_2026_(4)-Copy.pdf",
+      "bytes": 1858524,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796553399673.jpg_06_12_2026_(4)-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1HXE7JqVULt_Sw1Bgzcvcy_czY7MkL3Oe",
+      "title": "বাংলাদেশ চা বোর্ড | অফিস সহায়ক লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1796398400940.jpg_05_12_2026_(3).pdf",
+      "bytes": 890663,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796398400940.jpg_05_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1lgdfB2Ck-LVp-khzfCoAiaM1MUTb7Qsb",
+      "title": "কর অঞ্চল-১, চট্টগ্রাম | সাঁটমুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর লিখিত প্রশ্ন সমাধান 2026 PDF",
+      "fileName": "1796977437744.jpg_11_12_2026_(3).pdf",
+      "bytes": 881785,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796977437744.jpg_11_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1lm9GYP2naILj3qJwoBuJsqQaL1CjVNrJ",
+      "title": "নভেম্বর (২০২৬) মাসের লিখিত প্রশ্ন সমাধান PDF",
+      "fileName": "Written Job Solution November 26-Copy-Merged.pdf",
+      "bytes": 9911054,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/Written_Job_Solution_November_26-Copy-Merged.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "12dLPSTVSwBiCldjvPBc0PMubXmnDAbac",
+      "title": "উৎসে কর ব্যবস্থাপনা ইউনিট, ঢাকা | অফিস সহায়ক লিখিত প্রশ্ন সমাধান PDF",
+      "fileName": "1796371164749.jpg_04_12_2026_(3).pdf",
+      "bytes": 765845,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796371164749.jpg_04_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1fIM5izO_Q4zjMkp-8sZQyBKUHClwxmFh",
+      "title": "পুলিশ কনস্টেবল নিয়োগ পরীক্ষার লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1796398554964.jpg_04_12_2026_(3).pdf",
+      "bytes": 2020839,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796398554964.jpg_04_12_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "12cy01_VnOYPGKLbgieZrDJuTU8j8De8o",
+      "title": "বস্ত্র অধিদপ্তর | জুনিয়র ইন্সট্রাক্টর প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1796143086586.jpg_02_12_2026_(6).pdf",
+      "bytes": 4313115,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796143086586.jpg_02_12_2026_(6).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1732Pryy6v9hgDtWwrpq_K7NxZtAeOxzy",
+      "title": "বাংলাদেশ ক্ষুদ্র ও কুটির শিল্প কর্পোরেশন (বিসিক) | অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক লিখিত প্রশ্ন সমাধান 2026 PDF",
+      "fileName": "1796398535073.jpg_04_12_2026_(4).pdf",
+      "bytes": 3365727,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1796398535073.jpg_04_12_2026_(4).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1ZT0c7x3GLzFTFbKTHBe-aFkL0Ia-GaBZ",
+      "title": "পেট্রোবাংলা প্রশ্ন এনালাইসিস PDF",
+      "fileName": "পেট্রো_বাংলা_ফাইনাল_এনালাইসিস_.pdf",
+      "bytes": 335458,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/পেট্রো_বাংলা_ফাইনাল_এনালাইসিস.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "19A8qDwnEdYWKnQqyKi4Dz3v_r_IDqvAb",
+      "title": "সাধারণ বিজ্ঞান নোট ও ১০০০ প্রশ্নোত্তর PDF",
+      "fileName": "১০০০_সাধারণ_বিজ্ঞান_শর্ট_নোট.pdf",
+      "bytes": 1333889,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/১০০০_সাধারণ_বিজ্ঞান_শর্ট_নোট.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1ipa7Txc_Aj9zzOv1zExwnDqqsgHazDCp",
+      "title": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, ময়মনসিংহ | সিপাই লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795852056683.jpg_28_11_2026_(3).pdf",
+      "bytes": 1675265,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795852056683.jpg_28_11_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1UXgw7LG3QuF7PzD4PQAr_ccQoYvBIsjY",
+      "title": "বাংলাদেশ জুডিসিয়াল সার্ভিস কমিশন | অফিস সহায়ক প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795852557482.jpg_28_11_2026_(3).pdf",
+      "bytes": 2453968,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795852557482.jpg_28_11_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1iTp7HzZbofdZWcvt7iuHFpgWye_Iu2zj",
+      "title": "ভূমি রেকর্ড ও জরিপ অধিদপ্তর | অফিস সহায়ক লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795794818976.jpg_28_11_2026_(3).pdf",
+      "bytes": 2015540,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795794818976.jpg_28_11_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1-gHd8hvi-StqOc-aHVwxwRPflvyIy9Bg",
+      "title": "মুদ্রণ ও প্রকাশনা অধিদপ্তর | অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক লিখিত প্রশ্ন সমাধান ২০২৬ pdf",
+      "fileName": "FB_IMG_1795766802730.jpg_27_11_2026_(3).pdf",
+      "bytes": 1271476,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/FB_IMG_1795766802730.jpg_27_11_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1xg7CQr5C1CPhG6BD3s5LzB2ZTJx8E2yf",
+      "title": "কর অঞ্চল-৩, চট্টগ্রাম | সাঁট মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795785459535.jpg_27_11_2026_(4).pdf",
+      "bytes": 2437188,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795785459535.jpg_27_11_2026_(4).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1kMqSplsvnBgqIelBhOJUJGpSpUh_HydE",
+      "title": "বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ | সিনিয়র অফিসার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795784905395.jpg_27_11_2026_(5).pdf",
+      "bytes": 3859998,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795784905395.jpg_27_11_2026_(5).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1d0iy7VhbLyzqwbGI6mvddla9YT5ZQvJk",
+      "title": "কর অঞ্চল- রংপুর | উচ্চমান সহকারী লিখিত প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795157414225.jpg_20_11_2026_(4)-Copy.pdf",
+      "bytes": 3174437,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795157414225.jpg_20_11_2026_(4)-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "17xZgWVMw3xcEE07RxFN_Nfn0TmtGErUj",
+      "title": "300 Vocabulary for Bank and IBA PDF",
+      "fileName": "300-bank-iba-vocabularies_.pdf",
+      "bytes": 771486,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/300-bank-iba-vocabularies.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1rD8ksWq-gyxQIEJ8JxheBLDEoSeWKFna",
+      "title": "পিএসসি | ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর | অ্যাসিস্ট্যান্ট মেইনটেন্যান্স ইঞ্জিনিয়ার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1795481519882.jpg_24_11_2026_(10)-Copy.pdf",
+      "bytes": 6120838,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1795481519882.jpg_24_11_2026_(10)-Copy.pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "14T3c2VlR4dOA0RigvInrxx9sZNxnm8ir",
+      "title": "বাংলাদেশ জুডিশিয়াল সার্ভিস কমিশন | বেঞ্চ সহকারী প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "FB_IMG_1794639795548.jpg_14_11_2026_(3).pdf",
+      "bytes": 1754936,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/FB_IMG_1794639795548.jpg_14_11_2026_(3).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1MdmO0tcbHpw4eSW3M021XhmvyIhGCXFL",
+      "title": "সাম্প্রতিক রিপোর্ট সমীক্ষা নভেম্বর ২০২৬ PDF",
+      "fileName": "1794809044976.jpg_16_11_2026_(4).pdf",
+      "bytes": 3342838,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1794809044976.jpg_16_11_2026_(4).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1oqREDKjRJ64EGx_5w34dCkE7YF5EICk3",
+      "title": "মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তর | পরিদর্শক প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1794656797959.jpg_14_11_2026_(6).pdf",
+      "bytes": 4939452,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1794656797959.jpg_14_11_2026_(6).pdf"
+    },
+    {
+      "portal": "exambd_net",
+      "id": "1Y-TBJRiSfQF247yo-Vu7v5UuCDlgu2lE",
+      "title": "সমন্বিত ৯টি ব্যাংক ২টি আর্থিক প্রতিষ্ঠান | সিনিয়র অফিসার প্রশ্ন সমাধান ২০২৬ PDF",
+      "fileName": "1794574158595.jpg_14_11_2026_(8).pdf",
+      "bytes": 6775591,
+      "localPath": "downloads/10_Public_Drive_Collections/exambd_net/1794574158595.jpg_14_11_2026_(8).pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1qD8jnYzvEF_WNZpIcPiiV6dJcx2ocbj7",
+      "title": "ঢাকা বিশ্ববিদ্যালয় ভর্তি বিজ্ঞপ্তি ২০২৫-২০২৬ ( পিডিএফ সহ)",
+      "fileName": "1 (3).pdf",
+      "bytes": 238539,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/1_(3).pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "16bV2FW_Q2pk_ai_A8PSNwuHGTeQLCf6a",
+      "title": "বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয় (বুয়েট) ভর্তি বিজ্ঞপ্তি ২০২৫-২০২৬",
+      "fileName": "Prospectus(26-02-2023).pdf",
+      "bytes": 649053,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/Prospectus(26-02-2023).pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1fQqmrvAtr3Wqpa1ozl1cZ6WBsk5Jl6fX",
+      "title": "প্রাথমিক সহকারী শিক্ষক নিয়োগ বিজ্ঞপ্তি ২০২৫",
+      "fileName": "primary.pdf",
+      "bytes": 150748,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/primary.pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1wMs2xhWEg_ht5suXE6lGzmB5rx960if0",
+      "title": "প্রাথমিক নিয়োগ পরীক্ষার জন্য যে বইগুলো পড়তেই হবে | Primary Guide PDF",
+      "fileName": "Bangla Bakoron class 9 - com opt.pdf",
+      "bytes": 22130660,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/Bangla_Bakoron_class_9_-_com_opt.pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1jGKIrJfogjf53zgnoamKfRYvZTV8Bdzz",
+      "title": "খুলনা বিশ্ববিদ্যালয় ভর্তি বিজ্ঞপ্তি ২০২৫-২০২৬",
+      "fileName": "A_Unit.pdf",
+      "bytes": 312002,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/A_Unit.pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "16zcKRdY5Vihn8IkR1Zhme1u1VoLM1obL",
+      "title": "খুলনা বিশ্ববিদ্যালয় ভর্তি বিজ্ঞপ্তি ২০২৫-২০২৬",
+      "fileName": "D_Unit.pdf",
+      "bytes": 684266,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/D_Unit.pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1qkI_nL7tZ5hOLZaQ-7Qc2dnjEvEA4UBW",
+      "title": "ঢাকা বিশ্ববিদ্যালয় বিজ্ঞান ইউনিট ভর্তি পরীক্ষার খুটিনটি।",
+      "fileName": "science (1).pdf",
+      "bytes": 806637,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/science_(1).pdf"
+    },
+    {
+      "portal": "admissionwar_com",
+      "id": "1OCiISnoDKo34QOPOc5YadBw_BWFN-J2D",
+      "title": "মেডিকেল ভর্তির প্রয়োজনীয় সকল পিডিএফ বই । Medical Book PDF",
+      "fileName": "Class 12 Chemistry 2nd paper - (admissionwar.com).pdf",
+      "bytes": 29372030,
+      "localPath": "downloads/10_Public_Drive_Collections/admissionwar_com/Class_12_Chemistry_2nd_paper_-_(admissionwar.com).pdf"
+    },
+    {
+      "portal": "nubd24_com",
+      "id": "1CFBlC6O1uheq_6_sQEy_982xW6IlMAtS",
+      "title": "nubd24_com",
+      "fileName": "Degree First Year Exam Center List 2024.pdf",
+      "bytes": 2193491,
+      "localPath": "downloads/10_Public_Drive_Collections/nubd24_com/Degree_First_Year_Exam_Center_List_2024.pdf"
+    },
+    {
+      "portal": "porikha_com",
+      "id": "1uSVuucVN7GGcdj90j6H5QrnXsTNZH-C4",
+      "title": "নির্বাচন কমিশন সচিবালয় | অফিস সহকারী কাম-কম্পিউটার অপারেটর প্রশ্ন সমাধান ২০২৫",
+      "fileName": "1754650892714.jpg_08_08_2025_(4).pdf",
+      "bytes": 1755537,
+      "localPath": "downloads/10_Public_Drive_Collections/porikha_com/1754650892714.jpg_08_08_2025_(4).pdf"
+    },
+    {
+      "portal": "nubd24_com",
+      "id": "1QsWi8kzG5yihFqB4wZRKRFhH7gBTE0Bo",
+      "title": "nubd24_com",
+      "fileName": "notice_10122_pub_date_10112023.pdf",
+      "bytes": 11732630,
+      "localPath": "downloads/10_Public_Drive_Collections/nubd24_com/notice_10122_pub_date_10112023.pdf"
+    },
+    {
+      "portal": "nubd24_com",
+      "id": "13qAPFppRUnGfStHHP6j76L-mQ0It3QLw",
+      "title": "nubd24_com",
+      "fileName": "Honours 1st year exam center list 2023.pdf",
+      "bytes": 11936356,
+      "localPath": "downloads/10_Public_Drive_Collections/nubd24_com/Honours_1st_year_exam_center_list_2023.pdf"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-12-25T02:41:26.932Z",
+  "totalRaw": 20467,
+  "totalDeduplicated": 19812,
+  "duplicatesRemoved": 655,
+  "jsonSizeMB": 26.93,
+  "csvSizeMB": 11.17,
+  "byCategory": {
+    "BCS": 5244,
+    "Bangla GK & Reading MCQ": 5180,
+    "English GK & Reading MCQ": 5173,
+    "NTRCA": 1,
+    "National University": 1199,
+    "BCS & Govt Jobs": 35,
+    "Other Govt Jobs & BJS": 2980
+  },
+  "byLanguage": {
+    "bn": 13508,
+    "en": 6304
+  },
+  "bySource": {
+    "bcs-console (10th-50th BCS)": 5244,
+    "NOIRBITTIK (Noirbittik_Dataset_Bangla_version_3.xlsx)": 5180,
+    "NOIRBITTIK (Noirbittik_Dataset_English_version_3.xlsx)": 5173,
+    "admissionwar_com": 1,
+    "zanobd_com": 2,
+    "nuquestionbank_com": 314,
+    "educationsinbd_com": 24,
+    "courstika_com": 859,
+    "porikkhabd_com": 23,
+    "bcsjobsolution_com": 12,
+    "mcqstudybd_com": 2980
+  }
+}
