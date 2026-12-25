@@ -32,7 +32,10 @@
     "build:admission-db": "node scripts/build_admission_database.js",
     "export:admission-release": "node scripts/export_admission_release.js",
     "export:admission-sql": "node scripts/export_admission_sql.js",
-    "sync:drive-resources": "node scripts/sync_resources_books_to_drive.js"
+    "sync:drive-resources": "node scripts/sync_resources_books_to_drive.js",
+    "sync:drive-engineering": "node scripts/sync_drive_engineering_sources.js",
+    "build:engineering-gold": "node scripts/build_engineering_exact_outputs.js",
+    "validate:sets": "node scripts/validate_sets.js"
   },
   "keywords": [
     "bangladesh",
