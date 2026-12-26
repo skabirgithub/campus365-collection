@@ -204,11 +204,12 @@ function syncToResourcesAndBooks(stats, manifest, mode = '') {
   }
 }
 
-function syncAllRemainingToPublication(stats, manifest) {
-  console.log('\n=== 1B. Syncing ALL 40 Remaining Universities to Drive Publication/<UNI> ===');
+function syncAllRemainingToPublication(stats, manifest, customUnpackList = null) {
+  console.log('\n=== 1B. Syncing Universities to Drive Publication/<UNI> ===');
   const pubRootCache = listFolder(PUB_DRIVE_ID);
-  const uniDirs = fs.readdirSync(ALL_PUB, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name).sort();
-  const fullUnpackUnis = new Set(['IUT', 'MIST', 'BUTEX', 'NU', 'JUST', 'BUP']);
+  const allUniDirs = fs.readdirSync(ALL_PUB, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name).sort();
+  const uniDirs = customUnpackList ? allUniDirs.filter(u => customUnpackList.has(u)) : allUniDirs;
+  const fullUnpackUnis = customUnpackList || new Set(['IUT', 'MIST', 'BUTEX', 'NU', 'JUST', 'BUP']);
   const allZipDir = path.join(ALL_ROOT, '_drive_uni_zips');
   const allJobs = createUniZipArchives(ALL_PUB, allZipDir, uniDirs);
   const zipByUni = new Map(allJobs.map(j => [j.uni, j.zipPath]));
@@ -226,7 +227,7 @@ function syncAllRemainingToPublication(stats, manifest) {
       syncFile(zipByUni.get(uni), uniFolderId, uniCache, stats, `Publication/${uni}/${path.basename(zipByUni.get(uni))}`);
     }
 
-    // For flagship newly added universities (IUT, MIST, BUTEX, NU, JUST, BUP), also unpack every Unit_<Unit>/<session>/!
+    // Unpack every Unit_<Unit>/<session>/ HTML & Set ZIP for flagship universities
     if (fullUnpackUnis.has(uni)) {
       for (const entry of fs.readdirSync(localUni, { withFileTypes: true })) {
         if (!entry.isDirectory() || !entry.name.startsWith('Unit_')) continue;
@@ -249,19 +250,25 @@ function syncAllRemainingToPublication(stats, manifest) {
 
 function main() {
   const mode = (process.argv.find(a => a.startsWith('--only=')) || '').replace('--only=', '');
+  const unpackArg = (process.argv.find(a => a.startsWith('--unpack-unis=')) || '').replace('--unpack-unis=', '');
+  const customUnpackList = unpackArg ? new Set(unpackArg.split(',').map(s => s.trim()).filter(Boolean)) : null;
   const stats = { uploaded: 0, updated: 0, skipped: 0, bytes: 0 };
   const manifest = { syncedAt: new Date().toISOString(), publicationFolders: {}, resourcesFolders: {} };
 
-  if (!mode || mode === 'engineering') {
-    syncEngineeringToPublication(stats, manifest);
-  }
-  if (!mode || mode === 'all-unis-pub') {
-    syncAllRemainingToPublication(stats, manifest);
-  }
-  if (mode !== 'all-unis-pub') {
-    syncToResourcesAndBooks(stats, manifest, mode);
+  if (customUnpackList) {
+    syncAllRemainingToPublication(stats, manifest, customUnpackList);
   } else {
-    syncToResourcesAndBooks(stats, manifest, 'all-unis');
+    if (!mode || mode === 'engineering') {
+      syncEngineeringToPublication(stats, manifest);
+    }
+    if (!mode || mode === 'all-unis-pub') {
+      syncAllRemainingToPublication(stats, manifest);
+    }
+    if (mode !== 'all-unis-pub') {
+      syncToResourcesAndBooks(stats, manifest, mode);
+    } else {
+      syncToResourcesAndBooks(stats, manifest, 'all-unis');
+    }
   }
 
   const outPath = path.join(ENG_ROOT, mode ? `drive_sync_manifest_${mode}.json` : 'drive_publication_sync_manifest.json');
