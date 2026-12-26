@@ -675,6 +675,85 @@ function loadSattAcademyAdmission(examsMap) {
   return rawAppearances;
 }
 
+function loadEngineeringGoldSets(examsMap) {
+  console.log('\n[3B/4] Ingesting Engineering Exact Gold English-Version Sets (BUET/KUET/RUET/CUET/CKRUET + Blind-Solved Proofs)...');
+  const engPubDir = path.join(ROOT, 'downloads', '13_Engineering_Exact_Outputs', 'Publication');
+  const rawAppearances = [];
+  if (!fs.existsSync(engPubDir)) return rawAppearances;
+
+  function walk(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name === 'questions.json' && d.includes('English-Version')) {
+        const qd = JSON.parse(fs.readFileSync(p, 'utf8'));
+        const kd = JSON.parse(fs.readFileSync(path.join(d, 'keys.json'), 'utf8'));
+        const kmap = new Map((kd.questions || []).map(k => [k.question_number, k]));
+        const uni = kd.university || normalizeUniversity(qd.university);
+        const unit = qd.unit || 'Engineering';
+        const session = normalizeSession(qd.session || '');
+        const examId = `${uni}_${unit}_${session}_EN_Gold`.replace(/[^A-Za-z0-9_-]+/g, '_');
+
+        if (!examsMap.has(examId)) {
+          examsMap.set(examId, {
+            exam_id: examId,
+            university: uni,
+            unit,
+            session,
+            shift_or_group: 'Main',
+            version_lang: 'EN',
+            exam_date: (qd.exam && qd.exam.date) || '',
+            duration_min: (qd.exam && qd.exam.time_minutes) || null,
+            total_marks: (qd.exam && qd.exam.total_marks) || null,
+            negative_marking: (qd.exam && qd.exam.negative_marking) ?? 0.25,
+            question_count: (qd.questions || []).length,
+            qa_status: 'gold_en_blind_checked',
+            source_file: `13_Engineering_Exact_Outputs/Publication/${uni}/Unit_${unit}/${session}`,
+          });
+        }
+
+        for (const q of (qd.questions || [])) {
+          const k = kmap.get(q.no) || {};
+          const opts = q.options || {};
+          const ansKey = (k.status !== 'held' && k.key && opts[k.key]) ? k.key : null;
+          const stemPlain = stripHtmlKeepText(q.stem || '');
+          if (!stemPlain || stemPlain.length < 4) continue;
+          rawAppearances.push({
+            exam_id: examId,
+            university: uni,
+            unit,
+            session,
+            shift_or_group: 'Main',
+            version_lang: 'EN',
+            question_no: q.no || 0,
+            subject: normalizeSubject(q.subject || 'General'),
+            stem: stemPlain,
+            stem_rich: q.stem || stemPlain,
+            option_a: stripHtmlKeepText(opts.A || ''),
+            option_b: stripHtmlKeepText(opts.B || ''),
+            option_c: stripHtmlKeepText(opts.C || ''),
+            option_d: stripHtmlKeepText(opts.D || ''),
+            correct_key: ansKey,
+            correct_answer: ansKey ? stripHtmlKeepText(opts[ansKey] || '') : '',
+            accepted_keys: ansKey ? [ansKey] : [],
+            explanation: (k.status !== 'held' && k.proof_or_reason) ? k.proof_or_reason : '',
+            has_diagram: Boolean(q.has_figure_or_formula_image),
+            diagram_url: '',
+            held: k.status === 'held',
+            bonus_reason: '',
+            source_tier: (k.status === 'verified' || k.status === 'solved') ? 1 : 2,
+            source_type: 'engineering_gold_en',
+            source_ref: `${uni}_${unit}_${session}_EN`,
+          });
+        }
+      }
+    }
+  }
+  walk(engPubDir);
+  console.log(`  Ingested ${rawAppearances.length} Engineering Gold English-Version MCQ appearances.`);
+  return rawAppearances;
+}
+
 // =========================================================================
 // 4. DEDUPLICATION, REPETITION ENGINE, VERIFICATION & SQLITE BUILD
 // =========================================================================
@@ -688,8 +767,9 @@ const TIER1_UNIS = new Set(['DU', 'JU', 'RU', 'CU', 'GST', 'Medical_MBBS', 'BUET
   const { appearances: goldApps, exams: examsMap } = loadGoldPublications();
   const aviApps = loadAvijatraAdmission(examsMap);
   const sattApps = loadSattAcademyAdmission(examsMap);
+  const engGoldApps = loadEngineeringGoldSets(examsMap);
 
-  const allAppearances = [...goldApps, ...aviApps, ...sattApps];
+  const allAppearances = [...goldApps, ...engGoldApps, ...aviApps, ...sattApps];
   console.log(`\n[4/4] Deduplicating & scoring ${allAppearances.length.toLocaleString()} total MCQ appearances...`);
 
   // Cluster by canonical stem key
