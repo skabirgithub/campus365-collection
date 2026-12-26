@@ -204,6 +204,49 @@ function syncToResourcesAndBooks(stats, manifest, mode = '') {
   }
 }
 
+function syncAllRemainingToPublication(stats, manifest) {
+  console.log('\n=== 1B. Syncing ALL 40 Remaining Universities to Drive Publication/<UNI> ===');
+  const pubRootCache = listFolder(PUB_DRIVE_ID);
+  const uniDirs = fs.readdirSync(ALL_PUB, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name).sort();
+  const fullUnpackUnis = new Set(['IUT', 'MIST', 'BUTEX', 'NU', 'JUST', 'BUP']);
+  const allZipDir = path.join(ALL_ROOT, '_drive_uni_zips');
+  const allJobs = createUniZipArchives(ALL_PUB, allZipDir, uniDirs);
+  const zipByUni = new Map(allJobs.map(j => [j.uni, j.zipPath]));
+
+  for (const uni of uniDirs) {
+    const localUni = path.join(ALL_PUB, uni);
+    const uniFolderId = ensureFolder(PUB_DRIVE_ID, uni, pubRootCache);
+    manifest.publicationFolders[uni] = `https://drive.google.com/drive/folders/${uniFolderId}`;
+    const uniCache = listFolder(uniFolderId);
+
+    // Every university in Publication/ gets TRACKER.md + index.html + complete All-Sets Gold ZIP!
+    syncFile(path.join(localUni, 'TRACKER.md'), uniFolderId, uniCache, stats, `Publication/${uni}/TRACKER.md`);
+    syncFile(path.join(localUni, 'index.html'), uniFolderId, uniCache, stats, `Publication/${uni}/index.html`);
+    if (zipByUni.has(uni)) {
+      syncFile(zipByUni.get(uni), uniFolderId, uniCache, stats, `Publication/${uni}/${path.basename(zipByUni.get(uni))}`);
+    }
+
+    // For flagship newly added universities (IUT, MIST, BUTEX, NU, JUST, BUP), also unpack every Unit_<Unit>/<session>/!
+    if (fullUnpackUnis.has(uni)) {
+      for (const entry of fs.readdirSync(localUni, { withFileTypes: true })) {
+        if (!entry.isDirectory() || !entry.name.startsWith('Unit_')) continue;
+        const unitId = ensureFolder(uniFolderId, entry.name, uniCache);
+        const unitCache = listFolder(unitId);
+        const localUnitDir = path.join(localUni, entry.name);
+        for (const sess of fs.readdirSync(localUnitDir, { withFileTypes: true }).sort((a, b) => b.name.localeCompare(a.name))) {
+          if (!sess.isDirectory()) continue;
+          const sessId = ensureFolder(unitId, sess.name, unitCache);
+          const sessCache = listFolder(sessId);
+          const localSessDir = path.join(localUnitDir, sess.name);
+          for (const f of fs.readdirSync(localSessDir)) {
+            syncFile(path.join(localSessDir, f), sessId, sessCache, stats, `Publication/${uni}/${entry.name}/${sess.name}/${f}`);
+          }
+        }
+      }
+    }
+  }
+}
+
 function main() {
   const mode = (process.argv.find(a => a.startsWith('--only=')) || '').replace('--only=', '');
   const stats = { uploaded: 0, updated: 0, skipped: 0, bytes: 0 };
@@ -212,7 +255,14 @@ function main() {
   if (!mode || mode === 'engineering') {
     syncEngineeringToPublication(stats, manifest);
   }
-  syncToResourcesAndBooks(stats, manifest, mode);
+  if (!mode || mode === 'all-unis-pub') {
+    syncAllRemainingToPublication(stats, manifest);
+  }
+  if (mode !== 'all-unis-pub') {
+    syncToResourcesAndBooks(stats, manifest, mode);
+  } else {
+    syncToResourcesAndBooks(stats, manifest, 'all-unis');
+  }
 
   const outPath = path.join(ENG_ROOT, mode ? `drive_sync_manifest_${mode}.json` : 'drive_publication_sync_manifest.json');
   fs.writeFileSync(outPath, JSON.stringify({ ...manifest, stats }, null, 2), 'utf8');
