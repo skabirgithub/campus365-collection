@@ -113,7 +113,7 @@ function sanitizePrivate(s) {
   return String(s || '')
     .replace(/https?:\/\/drive\.google\.com[^\s)"]*/gi, '[drive-archive]')
     .replace(/[a-zA-Z0-9._%+-]+@gmail\.com/gi, '[redacted-email]')
-    .replace(/\bpassword\b/gi, 'passcode');
+    .replace(/password(s?)/gi, 'passcode$1');
 }
 
 function normalizeSession(raw) {
@@ -334,30 +334,104 @@ function buildGoldHtml(templateHtml, examObj) {
   return out;
 }
 
+function normOptMath(s) {
+  return String(s || '')
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/\$/g, '')
+    .replace(/\\(?:mathrm|text|operatorname|left|right|times|cdot|quad|;|,|~)\b/g, '')
+    .replace(/×/g, '*')
+    .replace(/−|–/g, '-')
+    .replace(/\s+/g, '')
+    .replace(/[^a-z0-9.+\-/*^()=<>πθωαβγδλμ°]/g, '');
+}
+
+function optSignature(optsObj) {
+  const vals = Object.values(optsObj || {}).map(normOptMath).filter(v => v.length >= 2);
+  if (vals.length < 3) return '';
+  return [...vals].sort().join('|');
+}
+
+function loadBlindSolvedKeys() {
+  const dir = path.join(ENG_DIR, '01_blind_solved_keys');
+  const map = new Map(); // "UNI|Unit|session|Version" -> Map(no -> { key, status, proof_or_reason })
+  if (!fs.existsSync(dir)) return map;
+  for (const f of fs.readdirSync(dir).filter(x => x.endsWith('.json'))) {
+    try {
+      const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+      const k = `${d.university}|${d.unit}|${d.session}|${d.version}`;
+      const byNo = new Map();
+      for (const it of (d.items || [])) {
+        if (it && typeof it.no === 'number') byNo.set(it.no, it);
+      }
+      map.set(k, byNo);
+    } catch (e) {
+      console.warn(`  [warn] could not load blind solved file ${f}: ${e.message}`);
+    }
+  }
+  return map;
+}
+
 // =========================================================================
 // BUILD CROSS-VERIFICATION INDEX FROM ALL KEYED SOURCES
 // =========================================================================
 function buildKeyedLookup() {
   const byStem = new Map(); // normStem -> [{ answerText, key, source, explanation }]
-  const addEntry = (stem, ansText, key, source, explanation = '') => {
+  const byOptSig = new Map(); // optSignature -> [{ ansNorm, source, explanation }]
+  const addEntry = (stem, ansText, key, source, explanation = '', optsObj = null) => {
     const k = normKey(stem);
-    if (!k || k.length < 8) return;
-    if (!ansText && !key) return;
-    if (!byStem.has(k)) byStem.set(k, []);
-    byStem.get(k).push({ answerText: String(ansText || '').trim(), key: String(key || '').trim(), source, explanation: String(explanation || '').trim() });
+    if (k && k.length >= 8 && (ansText || key)) {
+      if (!byStem.has(k)) byStem.set(k, []);
+      byStem.get(k).push({ answerText: String(ansText || '').trim(), key: String(key || '').trim(), source, explanation: String(explanation || '').trim() });
+    }
+    if (optsObj && ansText) {
+      const sig = optSignature(optsObj);
+      const ansNorm = normOptMath(ansText);
+      if (sig && sig.length >= 8 && ansNorm && ansNorm.length >= 1) {
+        if (!byOptSig.has(sig)) byOptSig.set(sig, []);
+        byOptSig.get(sig).push({ ansNorm, source, explanation: String(explanation || '').trim() });
+      }
+    }
   };
 
   // 1. SQLite canonical_questions (47,268 MCQs with explanations & verification!)
   if (fs.existsSync(SQLITE_PATH)) {
     const db = new DatabaseSync(SQLITE_PATH);
-    const rows = db.prepare(`SELECT stem, correct_answer, correct_key, explanation, verification_status FROM canonical_questions WHERE correct_answer IS NOT NULL AND correct_answer != ''`).all();
+    const rows = db.prepare(`SELECT stem, option_a, option_b, option_c, option_d, correct_answer, correct_key, explanation, verification_status FROM canonical_questions WHERE correct_answer IS NOT NULL AND correct_answer != ''`).all();
     for (const r of rows) {
-      addEntry(r.stem, r.correct_answer, r.correct_key, `db:${r.verification_status}`, r.explanation);
+      const opts = { A: r.option_a, B: r.option_b, C: r.option_c, D: r.option_d };
+      addEntry(r.stem, r.correct_answer, r.correct_key, `db:${r.verification_status}`, r.explanation, opts);
     }
     db.close();
   }
 
-  // 2. Drive real_mcq_exams & by_subject JSONs
+  // 2. Avijatra Engineering Bangla sets (5-option A-E signatures too!)
+  for (const uni of ['BUET', 'KUET', 'RUET', 'CUET', 'CKRUET']) {
+    const uDir = path.join(AVI_DIR, uni);
+    if (!fs.existsSync(uDir)) continue;
+    function walkAvi(d) {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        const p = path.join(d, e.name);
+        if (e.isDirectory()) walkAvi(p);
+        else if (e.name.endsWith('.json')) {
+          try {
+            const doc = JSON.parse(fs.readFileSync(p, 'utf8'));
+            for (const q of (doc.questions || [])) {
+              if (!Array.isArray(q.options) || q.options.length < 3) continue;
+              const ansText = q.correct_answer || (typeof q.correct_index === 'number' ? q.options[q.correct_index] : '');
+              if (!ansText) continue;
+              const opts = {};
+              q.options.forEach((v, idx) => { if (idx < 5) opts[LETTERS[idx]] = v; });
+              addEntry(q.question || '', ansText, '', `avijatra:${uni}`, q.explanation || '', opts);
+            }
+          } catch (_) {}
+        }
+      }
+    }
+    walkAvi(uDir);
+  }
+
+  // 3. Drive real_mcq_exams & by_subject JSONs
   function walkJson(dir) {
     let out = [];
     if (!fs.existsSync(dir)) return out;
@@ -378,12 +452,13 @@ function buildKeyedLookup() {
         const stem = q.question || q.stem || '';
         const ans = q.answer_text || q.correct_answer || '';
         const key = q.answer || q.correct_key || '';
-        if (ans || key) addEntry(stem, ans, key, 'drive_satt', q.explanation || '');
+        const opts = (q.options && typeof q.options === 'object' && !Array.isArray(q.options)) ? q.options : null;
+        if (ans || key) addEntry(stem, ans, key, 'drive_satt', q.explanation || '', opts);
       }
     } catch (_) {}
   }
 
-  return byStem;
+  return { byStem, byOptSig };
 }
 
 // =========================================================================
@@ -454,11 +529,13 @@ function emitGoldSet({
   rawQuestions, // [{ subject, stem, optionsArr, sourceKeyLetter, sourceAnswerText, sourceKeyFrom, explanation, imgs, altSources }]
   writtenList,
   keyedLookup,
+  blindSolvedMap,
   templateHtml,
 }) {
   // Filter & normalize questions so every single item satisfies validate.py 100%
   const cleanQs = [];
   const seenStem = new Set();
+  const blindSetMap = (blindSolvedMap && blindSolvedMap.get(`${uni}|${unit}|${session}|${versionLabel}`)) || null;
 
   // Sort by subject order, preserving original relative order within subject
   const indexed = rawQuestions.map((q, i) => ({ ...q, _origIdx: i }));
@@ -495,9 +572,10 @@ function emitGoldSet({
       }
     }
 
-    // Cross-check against keyedLookup
-    const hits = keyedLookup.get(dk) || [];
+    // Cross-check against keyedLookup (byStem + cross-lingual byOptSig)
+    const hits = keyedLookup.byStem.get(dk) || [];
     let matchedAltLetter = null;
+    let matchedViaSig = false;
     let explanation = rq.explanation || '';
     const agreeingSources = new Set();
     const disagreeingLetters = new Set();
@@ -518,6 +596,30 @@ function emitGoldSet({
         } else {
           matchedAltLetter = matchedAltLetter || hLetter;
           agreeingSources.add(h.source);
+        }
+      }
+    }
+
+    // Cross-lingual option-set signature match when stem is in another language (e.g., EN <-> BN math options)
+    if (!srcLetter && !matchedAltLetter) {
+      const sig = optSignature(optMap);
+      if (sig && sig.length >= 8) {
+        const sigHits = keyedLookup.byOptSig.get(sig) || [];
+        const candLetters = new Set();
+        for (const sh of sigHits) {
+          for (const [L, val] of Object.entries(optMap)) {
+            if (normOptMath(val) === sh.ansNorm) {
+              candLetters.add(L);
+              agreeingSources.add(sh.source);
+              if (!explanation && sh.explanation) explanation = sh.explanation;
+              break;
+            }
+          }
+        }
+        // Accept ONLY if all matched cross-lingual hits agree on ONE unique option letter!
+        if (candLetters.size === 1) {
+          matchedAltLetter = [...candLetters][0];
+          matchedViaSig = true;
         }
       }
     }
@@ -543,11 +645,40 @@ function emitGoldSet({
     } else if (matchedAltLetter) {
       finalKey = matchedAltLetter;
       status = 'solved';
-      proof = `Matched exact option text against verified Campus365 cross-check index (${[...agreeingSources].slice(0, 2).join(', ')}).`;
+      proof = matchedViaSig
+        ? `Cross-lingual exact option-set match against verified Bangla archive (${[...agreeingSources].slice(0, 2).join(', ')}).`
+        : `Matched exact option text against verified Campus365 cross-check index (${[...agreeingSources].slice(0, 2).join(', ')}).`;
     } else {
       finalKey = '';
       status = 'held';
       proof = 'Source file contains no printed answer key; held under review pending printed question bank verification.';
+    }
+
+    // Apply blind double-check solver override if available (for held items or confirming cross-lingual matches)
+    const seqNo = cleanQs.length + 1;
+    if (blindSetMap && blindSetMap.has(seqNo)) {
+      const bs = blindSetMap.get(seqNo);
+      const bsKey = bs.key && optMap[bs.key] ? bs.key : '';
+      if (status === 'held' && bs.status === 'solved' && bsKey) {
+        finalKey = bsKey;
+        status = 'solved';
+        proof = String(bs.proof_or_reason || 'Verified by independent two-pass blind solve.').trim();
+        if (!explanation) explanation = proof;
+      } else if (status === 'solved' && bs.status === 'solved' && bsKey) {
+        if (bsKey === finalKey) {
+          status = 'verified';
+          proof = `${bs.proof_or_reason} [Confirmed by cross-lingual archive match]`;
+          if (!explanation) explanation = bs.proof_or_reason;
+        } else {
+          // Cross-lingual match vs blind solve disagree -> keep held for strict accuracy!
+          const prevKey = finalKey;
+          finalKey = '';
+          status = 'held';
+          proof = `Conflict between cross-check match (${prevKey}) and blind solve (${bsKey}): ${bs.proof_or_reason}`;
+        }
+      } else if (status === 'held' && bs.proof_or_reason) {
+        proof = String(bs.proof_or_reason).trim();
+      }
     }
 
     const uncertain = [];
@@ -781,7 +912,7 @@ function emitGoldSet({
 // =========================================================================
 // COLLECT TRACK A (BANGLA-VERSION KEYED SETS: AVIJATRA + SATTACADEMY)
 // =========================================================================
-function buildBanglaSets(writtenIndex, keyedLookup, templateHtml) {
+function buildBanglaSets(writtenIndex, keyedLookup, blindSolvedMap, templateHtml) {
   const results = [];
   const grouped = new Map(); // "UNI|UNIT|SESSION" -> { items: [], urls: Set, sources: Set }
 
@@ -920,6 +1051,7 @@ function buildBanglaSets(writtenIndex, keyedLookup, templateHtml) {
       rawQuestions: grp.items,
       writtenList: wList,
       keyedLookup,
+      blindSolvedMap,
       templateHtml,
     });
     if (res) results.push(res);
@@ -930,7 +1062,7 @@ function buildBanglaSets(writtenIndex, keyedLookup, templateHtml) {
 // =========================================================================
 // COLLECT TRACK B (ENGLISH-VERSION FULL-PAPER SETS FROM DRIVE json_mcq/)
 // =========================================================================
-function buildEnglishDriveSets(writtenIndex, keyedLookup, templateHtml) {
+function buildEnglishDriveSets(writtenIndex, keyedLookup, blindSolvedMap, templateHtml) {
   const results = [];
   const targets = [
     { uni: 'BUET', dir: path.join(RAW_DRIVE_DIR, 'BUET', 'json_mcq') },
@@ -978,6 +1110,7 @@ function buildEnglishDriveSets(writtenIndex, keyedLookup, templateHtml) {
         rawQuestions: items,
         writtenList: wList,
         keyedLookup,
+        blindSolvedMap,
         templateHtml,
       });
       if (res) results.push(res);
@@ -1133,21 +1266,22 @@ function writeTrackersAndPortals(allSets) {
 }
 
 function main() {
-  console.log('1. Loading Gold HTML reference shell & cross-verification index...');
+  console.log('1. Loading Gold HTML reference shell, cross-verification index & blind-solved keys...');
   const templateHtml = loadGoldHtmlTemplate();
   const keyedLookup = buildKeyedLookup();
+  const blindSolvedMap = loadBlindSolvedKeys();
   const writtenIndex = loadWrittenIndex();
-  console.log(`   Keyed lookup stems: ${keyedLookup.size.toLocaleString()} | Written sessions: ${writtenIndex.size}`);
+  console.log(`   Keyed stems: ${keyedLookup.byStem.size.toLocaleString()} | Cross-lingual option sigs: ${keyedLookup.byOptSig.size.toLocaleString()} | Blind-solved sets: ${blindSolvedMap.size} | Written sessions: ${writtenIndex.size}`);
 
   if (fs.existsSync(PUB_DIR)) fs.rmSync(PUB_DIR, { recursive: true, force: true });
   fs.mkdirSync(PUB_DIR, { recursive: true });
 
   console.log('2. Building Bangla-Version Keyed Gold Sets (Avijatra + SattAcademy)...');
-  const bnSets = buildBanglaSets(writtenIndex, keyedLookup, templateHtml);
+  const bnSets = buildBanglaSets(writtenIndex, keyedLookup, blindSolvedMap, templateHtml);
   console.log(`   Built ${bnSets.length} Bangla-Version sets.`);
 
   console.log('3. Building English-Version Full-Paper Gold Sets (Drive Engineering JSONs)...');
-  const enSets = buildEnglishDriveSets(writtenIndex, keyedLookup, templateHtml);
+  const enSets = buildEnglishDriveSets(writtenIndex, keyedLookup, blindSolvedMap, templateHtml);
   console.log(`   Built ${enSets.length} English-Version full-paper sets.`);
 
   const allSets = [...bnSets, ...enSets];

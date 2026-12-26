@@ -35,6 +35,8 @@
     "sync:drive-resources": "node scripts/sync_resources_books_to_drive.js",
     "sync:drive-engineering": "node scripts/sync_drive_engineering_sources.js",
     "build:engineering-gold": "node scripts/build_engineering_exact_outputs.js",
+    "build:all-universities-gold": "node scripts/build_all_universities_exact_outputs.js",
+    "sync:drive-gold-publications": "node scripts/sync_gold_publications_to_drive.js",
     "validate:sets": "node scripts/validate_sets.js"
   },
   "keywords": [
