@@ -49,6 +49,9 @@
     "download:medical-exams": "node scripts/download_and_organize_medical_exams.js",
     "download:mbbs-deep": "node scripts/download_mbbs_books_and_datasets.js",
     "build:mbbs-blueprints": "node scripts/generate_mbbs_complete_blueprints_and_videos.js",
+    "crawl:uk-mrcog": "node scripts/crawl_uk_mrcog_deep.js",
+    "build:mrcog-guide": "node scripts/build_mrcog_complete_journey_and_mcq_bank.js",
+    "download:uk-medical": "node scripts/download_uk_medical_masterpack.js",
     "build:medical-tracker": "node scripts/build_medical_exams_tracker.js"
   },
   "keywords": [

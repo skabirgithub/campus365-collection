@@ -1,8 +1,8 @@
 # Campus365 National & International Medical Exams — Master Catalog & Archive Guide
 
-> **Generated:** 2026-12-27T15:34:58.882Z
+> **Generated:** 2026-12-27T15:51:15.365Z
 > **Total Exams Cataloged:** 41 national & international medical exam systems across 18+ countries/regions
-> **Total Files Downloaded & Organized Locally:** **885 verified files (1736.26 MB)** + **204,606+ Open-Source Medical MCQs** (`MedQA-USMLE` + `MedMCQA` 21 specialties)
+> **Total Files Downloaded & Organized Locally:** **987 verified files (1805.65 MB)** + **204,606+ Open-Source Medical MCQs** (`MedQA-USMLE` + `MedMCQA` 21 specialties)
 > **Folder Organization:** `downloads/16_Medical_Exams_National_International/<Country>/<Exam>/<Part>/<Specialty>/`
 > **Companion Excel Workbook (8 Sheets, Live Formulas):** `Medical_Exams_Master_Tracker.xlsx`
 
@@ -19,20 +19,30 @@
 | Bangladesh MBBS (Dhaka National Medical College) | 35 | 50.87 |
 | MRCS & FRCS (ICBSE / RCS) | 31 | 7.44 |
 | Bangladesh Medical Coaching Open Docs | 25 | 43.14 |
+| MRCOG (NICE Official UK Guideline) | 21 | 6.65 |
 | Bangladesh MBBS (Mymensingh Medical College) | 20 | 10.78 |
 | Bangladesh MBBS (AFMC Dhaka) | 20 | 17.63 |
 | MMLU Medical (Anatomy, Clinical, Genetics, Prof Med, Virology) | 19 | 0.47 |
+| MRCP (UK) & UKMLA — NICE Guidelines | 17 | 5.53 |
 | Bangladesh MBBS (DGME Official) | 16 | 17.19 |
+| MRCOG (RCOG Green-top Guidelines) | 13 | 36.22 |
 | CPSP FCPS Pakistan & IMM | 13 | 7.32 |
 | Bangladesh MBBS (Dhaka Medical College (DMC)) | 11 | 8.67 |
 | MRCPCH (RCPCH Paediatrics) | 10 | 8.91 |
+| MRCOG (RCOG Good Practice Papers) | 9 | 7.38 |
 | Bangladesh MBBS (Popular Medical College) | 8 | 17.57 |
+| MRCOG (BASHH UK STI Guidelines) | 8 | 3.71 |
 | MRCOG & DRCOG (RCOG Green-top Guidelines) | 8 | 6.58 |
 | FRCOphth (RCOphth Ophthalmology) | 8 | 1.22 |
 | USMLE Step 3 | 8 | 2.96 |
+| MRCPCH — NICE Paediatric Guidelines | 6 | 1.60 |
+| MRCPsych — NICE Psychiatry Guidelines | 6 | 1.70 |
 | WHO Official Clinical Handbooks | 6 | 10.31 |
+| MRCS & FRCS — NICE Guidelines | 5 | 1.16 |
+| MRCOG (RCOG Core Curriculum 2024) | 5 | 2.67 |
 | USMLE Content Outline & Bulletin | 5 | 3.75 |
 | ABP Pediatrics Board | 5 | 1.28 |
+| MRCOG (RCOG Consent Advice) | 4 | 1.05 |
 | USMLE Step 1 | 4 | 4.39 |
 | COMLEX-USA (NBOME) | 3 | 11.42 |
 | AMC CAT MCQ & Clinical | 3 | 0.88 |
@@ -41,18 +51,24 @@
 | Spain MIR Medical Exam (HeadQA EN+ES) | 3 | 0.78 |
 | Bangladesh MBBS (Jessore Medical College) | 2 | 5.80 |
 | Bangladesh MBBS (Enam Medical College) | 2 | 2.84 |
+| MRCS & FRCS Ortho — NICE Guidelines | 2 | 0.26 |
+| MRCOG (RCOG Scientific Impact Papers) | 2 | 0.37 |
 | MRCOG & DRCOG (RCOG) | 2 | 0.59 |
 | MRCPsych (RCPsych Psychiatry) | 2 | 0.37 |
 | FRCPath (RCPath Pathology) | 2 | 0.43 |
 | USMLE Open MCQ Dataset (MedQA 4-Options) | 2 | 17.44 |
 | MedXpertQA Expert Clinical Board MCQs | 2 | 3.98 |
 | Bangladesh MBBS (Samad MBBS BD Portal) | 1 | 0.60 |
+| MRCS & FRCEM — NICE Guidelines | 1 | 0.13 |
+| MRCS & MRCP — NICE Guidelines | 1 | 0.24 |
+| MRCS & FRCA — NICE Guidelines | 1 | 0.18 |
+| MRCGP & UKMLA — NICE Guidelines | 1 | 0.54 |
 | USMLE Step 2 CK | 1 | 2.12 |
 | SMLE (Saudi SCFHS) | 1 | 5.24 |
 | USMLE & MBBS Flashcards (33,955 Cards) | 1 | 16.87 |
 | MMLU-Pro Health Hard Board MCQs | 1 | 0.24 |
 | PubMedQA Clinical Evidence QA | 1 | 1.03 |
-| **TOTAL** | **885** | **1736.26** |
+| **TOTAL** | **987** | **1805.65** |
 
 ---
 
