@@ -1,6 +1,7 @@
-# Campus365 Collection — Master Progress Tracker (v3.7 — 51,843 Admission DB + 633 Exact Gold Sets across 45 Unis + 150,968 Unified MCQs!)
+# Campus365 Collection — Master Progress Tracker (v3.8 — App-Ready Master Relational SQL v2.0 + 0 External Image Links + 21,339 Repetition Graph Edges!)
 
 > **Workspace:** `d:\Campus365\Collection`  
+> **App-Ready Master Relational Database (v2.0 — Wave 11):** `downloads/15_App_Master_Release/` (**11 normalized tables** + **26 composite indexes** + **8 interactive app views** — `campus365_app_master.sqlite` [`148.45 MB`], portable SQLite 3 & PostgreSQL 14+/Supabase `.sql` [`115.20 MB` / `.sql.gz` `10.16 MB` / `_sql.zip` `10.44 MB`], **21,339 explicit `question_relations` repetition edges** across universities/units/years, **1,098 `question_media` local mappings** [`0` external URLs, `11.61 MB` local image bundle], **25,720 `question_cross_checks`**, **471/471 conflicts resolved/audited** [`15` wrong keys fixed, `16` defective items honestly held], **18,680 rich explanations + 28,350 bilingual structured study cards**, **100% `:memory:` SQL import parity verified!**)  
 > **Open-Source BD University Admission Database (v1.2):** `downloads/12_Admission_Database_Pipeline/06_open_source_release_v1/` (**51,843 unique canonical MCQs** across **66,826 exam appearances** & **1,689 exams** across **81 university/unit groups** — SQLite + Portable `.sql` (`62.02 MB`)/`.sql.gz`/`.sql.zip` + Master 6-sheet Excel + 28 Per-University `.xlsx` + 4 UTF-8 CSVs + 27 Offline Interactive HTML Practice Sheets!)  
 > **Exact Gold Publication Sets (Waves 8–10 — `614 / 614` MCQ Sets `PASS` + `19` Written-Only Sets = `633` Sets across 45 Universities):**
 >   - `downloads/13_Engineering_Exact_Outputs/Publication/` — **5 Engineering Universities (`BUET`, `KUET`, `RUET`, `CUET`, `CKRUET`)**: **91 sets | 5,748 MCQs (`3,786` keyed incl. 822 two-pass blind-solved flagship MCQs) + 899 Written Qs** (synced to Drive `Publication/<UNI>` & `Resources and Books / 13_Engineering_Exact_Outputs`)
@@ -9,7 +10,7 @@
 > **Companion Excel Workbook (11 Sheets, Live Formulas):** [Collection_Master_Tracker.xlsx](file:///d:/Campus365/Collection/Collection_Master_Tracker.xlsx)  
 > **NU Prescribed Writers & Book Lists (Extracted from 246 Official Syllabi):** `downloads/08_National_University/03_Book_Lists_And_Guides/NU_MASTER_PRESCRIBED_BOOKLIST_ALL_DEPTS.md` (**9,199 prescribed writer/book entries!**)  
 > **Master Public Google Drive Links Index:** `downloads/MASTER_GOOGLE_DRIVE_LINKS_INDEX.md` (1,669 Wave 3 links) + `downloads/11_Site_Deep_Downloads/talimit_net/TALIMIT_ALL_LINKS_INDEX.md` (**7,683** Talimit Drive IDs!)  
-> **Last Updated:** 2026-12-27 (Wave 10 Complete: **51,843 Unique Admission MCQs**, **633 Exact Gold Sets across 45 Universities**, Full Drive `Publication/` & `Resources and Books` Sync Complete)
+> **Last Updated:** 2026-12-27 (Wave 11 Complete: **App-Ready Master Relational SQL v2.0**, **21,339 Repetition Graph Edges**, **1,098 Local Media Mappings / 0 External URLs**, **471/471 Conflicts Audited**, Synced to Drive & GitHub)
 
 ---
 
@@ -31,8 +32,9 @@
 | **`12_Admission_Database_Pipeline/`** | **4,804** | **720.0** | **Wave 7–10 — BD University Admission Open Database v1.2:** Synced `249` Gold Drive Publications + Avijatra Admission + SattAcademy Open + Engineering & Extra Univ Gold Sets (`5,700` MCQs incl. IUT, BUTEX, NU, JUST, SBAU + 18 blind-solved sets) + Lead PDFs → **`campus365_admission_db.sqlite` + `.sql` (`62.02 MB`) + `.sql.gz` + `.sql.zip`** (**51,843 unique MCQs**, **66,826 appearances**, **1,689 exams**, **20,442 verified Gold**, **21,749 explanations**) + Master 6-sheet Excel + 28 Per-University `.xlsx` + 4 CSVs + 27 Offline Interactive HTML Practice Sheets |
 | **`13_Engineering_Exact_Outputs/`** | **649** | **31.8** | **Wave 8–9 — BUET, KUET, RUET, CUET & CKRUET Exact Gold Publications (`91 / 91 PASS`):** **91 sets** (`49` Bangla + `42` English) · **5,748 MCQs** (`3,786` keyed incl. **822 two-pass blind-solved** flagship MCQs across 2020–26 + cross-lingual matching) + **899 Written Qs** — `questions.json`, `keys.json`, `source.md`, Set ZIPs, exact Gold `Offline-Interactive-Exam.html`, `TRACKER.md`, portals & blind-solved key proofs |
 | **`14_All_Universities_Exact_Outputs/`** | **2,900+** | **82.0** | **Wave 9–10 — All 40 Remaining BD Universities Exact Gold Publications (`523 / 523` MCQ `PASS` + `19` Written-Only):** **542 sets** (`19,956` MCQs, `18,355` keyed / `92.0%` incl. **687 blind-solved `IUT`/`BUTEX`** MCQs + **843 Written Qs**) covering `IUT` (14 MCQ), `MIST` (10 Written), `BUTEX` (Bangla + 7 EN MCQ + 13 Written), `Medical_MBBS`, `Dental_BDS`, `BSc/Diploma Nursing`, `AFMC`, `Agri_Cluster`, `ACAS`, `SBAU`, `BSMRAU`, `SUST`, `CU`, `JnU`, `BUP`, `KU`, `CoU`, `IU`, `HSTU`, `BRUR`, `MBSTU`, `BSMRSTU`, `PUST`, `JKKNIU`, `NSTU`, `JUST`, `NU`, `BU`, `HEC`, `DU_7_Colleges`, `PSTU`, `BSFMSTU`, `RMSTU`, `RSTU`, `BSMRU`, `BMA`, `BSMRMU`, `JGVC`, `TEC` |
+| **`15_App_Master_Release/`** | **600+** | **310.0** | **Wave 11 — App-Ready Master Relational SQL v2.0 + Local Media Archive:** `campus365_app_master.sqlite` (`148.45 MB`), portable `.sql` (`115.20 MB`), `.sql.gz` (`10.16 MB`), `_sql.zip` (`10.44 MB`), `_schema.sql` (`14.2 KB`), **`campus365_local_media_images.zip` (`11.61 MB`, `566` unique local images/SVGs mapped across `1,098` `question_media` rows — `0` external URLs)**, `APP_SCHEMA_AND_API_GUIDE.md`, `app_master_summary.json` (**11 tables, 26 indexes, 8 views, 21,339 repetition graph edges, 25,720 cross-check audit rows, 471/471 conflicts resolved/audited**) |
 | **`MASTER_GOOGLE_DRIVE_LINKS_INDEX.md`** | **1** | **0.59** | **1,669 unique public Google Drive links** deduplicated across Wave 3 portals (+ 7,683 Talimit Drive IDs indexed in `11_Site_Deep_Downloads/talimit_net/`) |
-| **GRAND TOTAL** | **25,200+** | **~14,670 MB (14.33 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook (v3.7) + synced to Google Drive** |
+| **GRAND TOTAL** | **25,800+** | **~14,980 MB (14.63 GB)** | **All verified & tracked in `data/` manifests + 11-sheet Excel workbook (v3.8) + synced to Google Drive** |
 
 ---
 
@@ -108,5 +110,10 @@ npm run download:avijatra-admission # Crawls all 1,999 Avijatra university admis
 npm run download:satt-admission # Crawls SattAcademy open university subject MCQ banks (22 universities)
 npm run build:admission-db # Builds indexed SQLite DB + repetition, importance, chapter & 2-source verification
 npm run export:admission-release # Exports Master Excel, 28 Uni .xlsx, 4 CSVs & 27 Offline Interactive HTMLs
-npm run build:tracker      # Rebuilds 11-sheet Collection_Master_Tracker.xlsx (v3.5) from manifests
+npm run download:app-media       # Downloads 535 external images locally + offline SVGs -> 1,098 media mappings (0 external URLs)
+npm run crosscheck:app-qa        # Cross-checks 51,843 MCQs against blind-solver, Board, Academic & 150k unified corpora
+npm run build:app-master-sql     # Builds v2.0 App Master SQLite + portable SQL (11 tables, 26 indexes, 8 views, 21,339 relations)
+npm run verify:app-master-sql    # Verifies 100% :memory: SQL import parity, 0 external image URLs & 100% local media existence
+npm run sync:drive-app-master    # Uploads 15_App_Master_Release/ + updated trackers to Google Drive (env-parameterized)
+npm run build:tracker            # Rebuilds 11-sheet Collection_Master_Tracker.xlsx (v3.8) from manifests
 ```

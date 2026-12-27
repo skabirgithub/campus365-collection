@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-27T08:25:45.681Z",
+  "version": "2.0-app-master",
+  "databaseFiles": {
+    "sqliteMB": 148.45,
+    "sqlMB": 115.2,
+    "sqlGzMB": 10.16,
+    "schemaKB": 14.2
+  },
+  "tableCounts": {
+    "universities": 81,
+    "units": 327,
+    "subjects": 27,
+    "chapters": 481,
+    "exams": 1689,
+    "canonical_questions": 51843,
+    "question_appearances": 66826,
+    "question_relations": 21339,
+    "question_media": 1098,
+    "question_cross_checks": 25720,
+    "chapter_weightage": 2863
+  },
+  "relationBreakdown": {
+    "same_university_cross_unit": 2002,
+    "cross_university": 8533,
+    "same_university_cross_year": 2176,
+    "same_exam_multi_shift": 8628
+  },
+  "verificationBreakdown": {
+    "verified_gold": 20442,
+    "held": 3753,
+    "verified_blind_checked": 346,
+    "verified_qa_checked": 355,
+    "verified_2src": 1792,
+    "verified_majority": 57,
+    "corrected_multi_src": 2,
+    "verified_multi_src": 940,
+    "needs_key": 396,
+    "verified_qa_corrected": 15,
+    "verified_1src": 23745
+  },
+  "explanationQualityBreakdown": {
+    "rich_author": 18122,
+    "qa_hold": 4813,
+    "structured_guide": 28350,
+    "rich_curated": 247,
+    "rich_blind_proof": 311
+  },
+  "mediaStats": {
+    "uniqueExternalUrlsFound": 559,
+    "originalImagesDownloaded": 535,
+    "fallbackSvgsGenerated": 24,
+    "placeholderQuestionsMapped": 279,
+    "localGoldFiguresCopied": 85,
+    "totalQuestionMediaRows": 1098
+  }
+}

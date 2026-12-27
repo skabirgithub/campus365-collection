@@ -38,7 +38,12 @@
     "build:engineering-gold": "node scripts/build_engineering_exact_outputs.js",
     "build:all-universities-gold": "node scripts/build_all_universities_exact_outputs.js",
     "sync:drive-gold-publications": "node scripts/sync_gold_publications_to_drive.js",
-    "validate:sets": "node scripts/validate_sets.js"
+    "validate:sets": "node scripts/validate_sets.js",
+    "download:app-media": "node scripts/download_and_map_app_media.js",
+    "crosscheck:app-qa": "node scripts/crosscheck_and_enrich_qa.js",
+    "build:app-master-sql": "node scripts/build_app_master_sql.js",
+    "verify:app-master-sql": "node scripts/verify_app_master_sql.js",
+    "sync:drive-app-master": "node scripts/sync_app_master_to_drive.js"
   },
   "keywords": [
     "bangladesh",
