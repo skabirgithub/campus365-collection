@@ -45,7 +45,10 @@
     "verify:app-master-sql": "node scripts/verify_app_master_sql.js",
     "sync:drive-app-master": "node scripts/sync_app_master_to_drive.js",
     "crawl:medical-exams": "node scripts/crawl_medical_exams_portals.js && node scripts/crawl_medical_wave2.js",
+    "crawl:mbbs-deep": "node scripts/crawl_mbbs_and_global_medical_deep.js",
     "download:medical-exams": "node scripts/download_and_organize_medical_exams.js",
+    "download:mbbs-deep": "node scripts/download_mbbs_books_and_datasets.js",
+    "build:mbbs-blueprints": "node scripts/generate_mbbs_complete_blueprints_and_videos.js",
     "build:medical-tracker": "node scripts/build_medical_exams_tracker.js"
   },
   "keywords": [

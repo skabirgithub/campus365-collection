@@ -1,8 +1,8 @@
 # Campus365 National & International Medical Exams — Master Catalog & Archive Guide
 
-> **Generated:** 2026-12-27T08:48:19.459Z
-> **Total Exams Cataloged:** 40 national & international medical exam systems across 18+ countries/regions
-> **Total Files Downloaded & Organized Locally:** **727 verified files (1563.64 MB)** + **204,606+ Open-Source Medical MCQs** (`MedQA-USMLE` + `MedMCQA` 21 specialties)
+> **Generated:** 2026-12-27T15:34:58.882Z
+> **Total Exams Cataloged:** 41 national & international medical exam systems across 18+ countries/regions
+> **Total Files Downloaded & Organized Locally:** **885 verified files (1736.26 MB)** + **204,606+ Open-Source Medical MCQs** (`MedQA-USMLE` + `MedMCQA` 21 specialties)
 > **Folder Organization:** `downloads/16_Medical_Exams_National_International/<Country>/<Exam>/<Part>/<Specialty>/`
 > **Companion Excel Workbook (8 Sheets, Live Formulas):** `Medical_Exams_Master_Tracker.xlsx`
 
@@ -16,12 +16,21 @@
 | BSMMU / BMU MD-MS Residency & Diploma | 201 | 351.60 |
 | FRCEM (RCEM Emergency Medicine) | 87 | 32.13 |
 | FRCR (RCR Radiology & Oncology) | 56 | 23.57 |
+| Bangladesh MBBS (Dhaka National Medical College) | 35 | 50.87 |
 | MRCS & FRCS (ICBSE / RCS) | 31 | 7.44 |
 | Bangladesh Medical Coaching Open Docs | 25 | 43.14 |
+| Bangladesh MBBS (Mymensingh Medical College) | 20 | 10.78 |
+| Bangladesh MBBS (AFMC Dhaka) | 20 | 17.63 |
+| MMLU Medical (Anatomy, Clinical, Genetics, Prof Med, Virology) | 19 | 0.47 |
+| Bangladesh MBBS (DGME Official) | 16 | 17.19 |
 | CPSP FCPS Pakistan & IMM | 13 | 7.32 |
+| Bangladesh MBBS (Dhaka Medical College (DMC)) | 11 | 8.67 |
 | MRCPCH (RCPCH Paediatrics) | 10 | 8.91 |
+| Bangladesh MBBS (Popular Medical College) | 8 | 17.57 |
+| MRCOG & DRCOG (RCOG Green-top Guidelines) | 8 | 6.58 |
 | FRCOphth (RCOphth Ophthalmology) | 8 | 1.22 |
 | USMLE Step 3 | 8 | 2.96 |
+| WHO Official Clinical Handbooks | 6 | 10.31 |
 | USMLE Content Outline & Bulletin | 5 | 3.75 |
 | ABP Pediatrics Board | 5 | 1.28 |
 | USMLE Step 1 | 4 | 4.39 |
@@ -29,12 +38,21 @@
 | AMC CAT MCQ & Clinical | 3 | 0.88 |
 | MRCPI & PRES (RCPI) | 3 | 11.61 |
 | AIIMS & NEET-PG Open MCQ Dataset (MedMCQA 21 Specialties) | 3 | 84.22 |
+| Spain MIR Medical Exam (HeadQA EN+ES) | 3 | 0.78 |
+| Bangladesh MBBS (Jessore Medical College) | 2 | 5.80 |
+| Bangladesh MBBS (Enam Medical College) | 2 | 2.84 |
 | MRCOG & DRCOG (RCOG) | 2 | 0.59 |
 | MRCPsych (RCPsych Psychiatry) | 2 | 0.37 |
+| FRCPath (RCPath Pathology) | 2 | 0.43 |
 | USMLE Open MCQ Dataset (MedQA 4-Options) | 2 | 17.44 |
+| MedXpertQA Expert Clinical Board MCQs | 2 | 3.98 |
+| Bangladesh MBBS (Samad MBBS BD Portal) | 1 | 0.60 |
 | USMLE Step 2 CK | 1 | 2.12 |
 | SMLE (Saudi SCFHS) | 1 | 5.24 |
-| **TOTAL** | **727** | **1563.64** |
+| USMLE & MBBS Flashcards (33,955 Cards) | 1 | 16.87 |
+| MMLU-Pro Health Hard Board MCQs | 1 | 0.24 |
+| PubMedQA Clinical Evidence QA | 1 | 1.03 |
+| **TOTAL** | **885** | **1736.26** |
 
 ---
 
@@ -42,6 +60,7 @@
 
 | Country / Region | Exam | Governing Body | Parts / Stages | Specialties | Official Portal |
 |---|---|---|---|---|---|
+| Bangladesh | **Bangladesh MBBS (BMDC Curriculum 2021 — Phase I, II, III, IV)** | BMDC / DGME / DU / RU / CU(CMU) / SUST(SMU) | 1st Prof (Anatomy, Physiology, Biochemistry) → 2nd Prof (Pharmacology, Forensic Med) → 3rd Prof (Community Med, Pathology, Microbiology) → Final Prof (Medicine, Surgery, OB/GYN) + Items, Cards, OSPE/OSCE & Internship | All 12 Core Undergraduate Medical Subjects + Clinical Wards | https://dgme.gov.bd/ |
 | Bangladesh | **BCPS FCPS (Part I, Preliminary, Mid-Term, Part II Final)** | BCPS | Part I (MCQ+SBA), Preliminary/Mid-Term (Written+OSCE), Part II Final (Written+Clinical+Viva+Dissertation) | All 16+ Major & 40+ Sub-Specialties | https://www.bcps.edu.bd/ |
 | Bangladesh | **BCPS MCPS** | BCPS | Written (MCQ/SBA/SAQ) + Clinical/OSCE + Viva | Medicine, Surgery, OB/GYN, Paediatrics, Eye, ENT, Anaesthesia, Radiology, Psychiatry, Dermatology, Lab Med, Dentistry | https://www.bcps.edu.bd/ |
 | Bangladesh | **BSMMU / BMU MD & MS Residency (Phase A & Phase B)** | Bangladesh Medical University (BSMMU) | Admission Test (200 MCQ/SBA) → Phase A (2y) → Phase B (3y) + Thesis + Final Clinical | Medicine, Surgery, Paediatrics, Basic Science & Paraclinical, Dentistry (40+ disciplines) | https://www.bmu.ac.bd/ |

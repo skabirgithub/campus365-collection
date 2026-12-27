@@ -32,6 +32,7 @@ fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
 // ---------------------------------------------------------------------------
 const GLOBAL_EXAMS = [
   // Bangladesh
+  ['Bangladesh', 'Undergraduate Medical Degree (5y + 1y Internship)', 'Bangladesh MBBS (BMDC Curriculum 2021 — Phase I, II, III, IV)', 'BMDC / DGME / DU / RU / CU(CMU) / SUST(SMU)', '1st Prof (Anatomy, Physiology, Biochemistry) → 2nd Prof (Pharmacology, Forensic Med) → 3rd Prof (Community Med, Pathology, Microbiology) → Final Prof (Medicine, Surgery, OB/GYN) + Items, Cards, OSPE/OSCE & Internship', 'All 12 Core Undergraduate Medical Subjects + Clinical Wards', 'https://dgme.gov.bd/', '00_Bangladesh_MBBS_Program_Phase_1_to_4'],
   ['Bangladesh', 'National Postgraduate Fellowship', 'BCPS FCPS (Part I, Preliminary, Mid-Term, Part II Final)', 'BCPS', 'Part I (MCQ+SBA), Preliminary/Mid-Term (Written+OSCE), Part II Final (Written+Clinical+Viva+Dissertation)', 'All 16+ Major & 40+ Sub-Specialties', 'https://www.bcps.edu.bd/', '01_Bangladesh_National/01_BCPS_FCPS_MCPS'],
   ['Bangladesh', 'National Postgraduate Membership', 'BCPS MCPS', 'BCPS', 'Written (MCQ/SBA/SAQ) + Clinical/OSCE + Viva', 'Medicine, Surgery, OB/GYN, Paediatrics, Eye, ENT, Anaesthesia, Radiology, Psychiatry, Dermatology, Lab Med, Dentistry', 'https://www.bcps.edu.bd/', '01_Bangladesh_National/01_BCPS_FCPS_MCPS'],
   ['Bangladesh', 'National Residency Degree', 'BSMMU / BMU MD & MS Residency (Phase A & Phase B)', 'Bangladesh Medical University (BSMMU)', 'Admission Test (200 MCQ/SBA) → Phase A (2y) → Phase B (3y) + Thesis + Final Clinical', 'Medicine, Surgery, Paediatrics, Basic Science & Paraclinical, Dentistry (40+ disciplines)', 'https://www.bmu.ac.bd/', '01_Bangladesh_National/02_BSMMU_BMU_MD_MS_Residency_Diploma'],
@@ -219,9 +220,10 @@ async function build() {
     ['Total Medical Specialties Cross-Walked', { formula: "COUNTA('04_Specialty_Wise_Mapping'!A2:A100)" }, 'All 20 major clinical, surgical, diagnostic, dental & basic science specialties'],
     ['Total Coaching Centers & Open Study Portals Listed', { formula: "COUNTA('05_Coaching_Centers_And_Portals'!B2:B100)" }, 'Bangladesh (Genesis, Synapse, MediVerse, Neuron, etc.) + UK/US/GCC/India/Global open & reference portals'],
     ['Total Official PDFs, Handbooks & Open Datasets Downloaded', { formula: "COUNTA('07_Downloaded_Files_Inventory'!E2:E2000)" }, 'Strictly validated PDFs + WHO Clinical Handbooks + MedQA-USMLE + MedMCQA 21-specialty datasets'],
-    ['Total Downloaded Archive Size (MB)', summary.totalSizeMB || 0, 'Organized cleanly by Country → Exam → Part → Specialty under downloads/16_Medical_Exams_National_International/'],
-    ['Open-Source Medical MCQs Downloaded Locally', 204606, 'MedQA-USMLE (11,451 real USMLE Step 1/2/3 MCQs) + MedMCQA (193,155 AIIMS & NEET-PG MCQs across 21 medical specialties)'],
-    ['Last Updated (UTC)', new Date().toISOString(), 'Campus365 Medical Exams Collection v1.0']
+    ['Total Downloaded Archive Size (MB)', summary.totalSizeMB || 0, 'Organized cleanly by Country → Exam → Part → Specialty (incl. Bangladesh MBBS Phase 1-4) under downloads/16_Medical_Exams_National_International/'],
+    ['Open-Source Medical MCQs & Flashcards Downloaded Locally', 250000, 'MedQA-USMLE (11,451) + MedMCQA 21-Subjects (193,155) + Medical Meadow Flashcards (33,955) + HeadQA Spain MIR + PubMedQA + MedXpertQA + MMLU-PRO-Health + MMLU-Medical'],
+    ['Bangladesh MBBS Phases & Core Subjects Mapped', 11, 'BMDC Curriculum 2021: Phase I (1st Prof) to Phase IV (Final Prof) + Cards, Items, Practicals/OSPE/OSCE, OpenStax Books & Video Lectures'],
+    ['Last Updated (UTC)', new Date().toISOString(), 'Campus365 Medical Exams & MBBS Collection v2.0']
   ];
   for (const r of kpis) s1.addRow(r);
   styleSheet(s1, [46, 22, 72]);
@@ -318,6 +320,52 @@ async function build() {
   }
   s8.addRow(['TOTAL', { formula: `SUM(B2:B${s8.rowCount})` }, { formula: `SUM(C2:C${s8.rowCount})` }]);
   styleSheet(s8, [46, 18, 18]);
+
+  // Sheet 9: Bangladesh MBBS (BMDC Curriculum 2021 — Phase 1 to 4)
+  const mbbsJsonPath = path.join(META_DIR, 'medical_mbbs_curriculum_and_videos.json');
+  if (fs.existsSync(mbbsJsonPath)) {
+    const mbbsData = JSON.parse(fs.readFileSync(mbbsJsonPath, 'utf8'));
+    const s9 = wb.addWorksheet('09_Bangladesh_MBBS_Phase_1_to_4');
+    s9.addRow(['Phase', 'Subject', 'Total Marks', 'Written (MCQ+SAQ)', 'Oral/Viva', 'Practical/OSPE/OSCE', 'Cards & Core Topics', 'Practical / OSCE Checklist', 'Prescribed & Free Open Textbooks', 'Local Folder']);
+    for (const ph of (mbbsData.mbbsPhases || [])) {
+      for (const s of (ph.subjects || [])) {
+        s9.addRow([
+          ph.phase,
+          s.name,
+          s.marks.total,
+          s.marks.written_mcq_saq,
+          s.marks.oral_viva,
+          s.marks.practical_ospe,
+          s.cards.map(c => c.card).join(' | '),
+          s.practicals_ospe.join(' | '),
+          s.recommendedBooks.join(' | '),
+          `00_Bangladesh_MBBS_Program_Phase_1_to_4/${ph.folder}/${s.code}`
+        ]);
+      }
+    }
+    styleSheet(s9, [26, 30, 12, 16, 12, 18, 48, 48, 44, 44]);
+
+    // Sheet 10: Video Lectures & Academy Channels
+    const s10 = wb.addWorksheet('10_Video_Lectures_And_Lessons');
+    s10.addRow(['Track / Exam / MBBS Subject', 'Channel / Academy Name', 'Verified Direct URL']);
+    for (const ph of (mbbsData.mbbsPhases || [])) {
+      for (const s of (ph.subjects || [])) {
+        for (const v of (s.videoChannels || [])) {
+          const row = s10.addRow([`Bangladesh MBBS — ${ph.phase.split(' ')[0]} ${ph.phase.split(' ')[1]} — ${s.name}`, v.name, v.url]);
+          row.getCell(3).value = { text: v.url, hyperlink: v.url };
+          row.getCell(3).font = { color: { argb: 'FF2563EB' }, underline: true };
+        }
+      }
+    }
+    for (const g of (mbbsData.internationalVideoPlaylists || [])) {
+      for (const c of (g.channels || [])) {
+        const row = s10.addRow([g.exam, c.name, c.url]);
+        row.getCell(3).value = { text: c.url, hyperlink: c.url };
+        row.getCell(3).font = { color: { argb: 'FF2563EB' }, underline: true };
+      }
+    }
+    styleSheet(s10, [44, 40, 48]);
+  }
 
   const xlsxOut1 = path.join(META_DIR, 'Medical_Exams_Master_Tracker.xlsx');
   const xlsxOutRoot = path.join(ROOT, 'Medical_Exams_Master_Tracker.xlsx');
