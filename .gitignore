@@ -30,6 +30,9 @@ temp/
 # Downloaded Collections Folder (all bulk PDFs, ZIPs, RARs, datasets live here locally)
 downloads/
 
+# Local partner input packages (heavy PDFs / incoming briefs)
+Admission Aid/
+
 # Large Downloaded Binary Collections (keep structured indices/manifests in Git; store raw bulk archives locally or in cloud storage)
 01_BCS/**/*.pdf
 01_BCS/**/*.zip
