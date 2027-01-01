@@ -170,5 +170,87 @@
       "SUST",
       "TEC"
     ]
+  },
+  "mcqassets_v2_2": {
+    "upgradedAt": "2027-01-01T10:43:34.598Z",
+    "total_physical_files_in_mcqassets": 714,
+    "newly_extracted_inline_svgs": 12,
+    "folder_groups": {
+      "_shared_diagrams": 16,
+      "Agri_Cluster": 10,
+      "BSFMSTU": 1,
+      "BSMRSTU": 7,
+      "BUET": 166,
+      "BUP": 1,
+      "BUTEX": 1,
+      "CKRUET": 3,
+      "CU": 2,
+      "CUET": 61,
+      "Dental_BDS": 2,
+      "DU": 76,
+      "GST": 11,
+      "HSTU": 36,
+      "IU": 11,
+      "IUT": 20,
+      "JU": 23,
+      "KU": 9,
+      "KUET": 73,
+      "MBSTU": 62,
+      "PSTU": 1,
+      "PUST": 1,
+      "RU": 43,
+      "RUET": 41,
+      "SUST": 37
+    },
+    "flagship_2015_2026": {
+      "namePrefix": "campus365_bd_university_admission_2015_2026_master",
+      "editionLabel": "v2.2 — 2015-2026 Flagship Edition + mcqassets Routes",
+      "importSec": 5.96,
+      "insertedInline": 12,
+      "mediaRows": 500,
+      "uniquePhysicalFilesUsed": 256,
+      "canonicalQuestionsWithMedia": 368,
+      "appearancesWithMedia": 411,
+      "sectionRoutesTagged": {
+        "stem": 355,
+        "opt_a": 22,
+        "opt_b": 25,
+        "opt_c": 25,
+        "opt_d": 25,
+        "exp": 0
+      },
+      "viewsVerified": 11,
+      "files": {
+        "sqlMB": 87.7,
+        "sqlGzMB": 7.83,
+        "sqliteMB": 111.12,
+        "schemaKB": 16.8
+      }
+    },
+    "full_1988_2026": {
+      "namePrefix": "campus365_bd_university_admission_all_years_1988_2026_master",
+      "editionLabel": "v2.2 — Complete 1988-2026 Archive + mcqassets Routes",
+      "importSec": 3.08,
+      "insertedInline": 12,
+      "mediaRows": 977,
+      "uniquePhysicalFilesUsed": 714,
+      "canonicalQuestionsWithMedia": 508,
+      "appearancesWithMedia": 582,
+      "sectionRoutesTagged": {
+        "stem": 469,
+        "opt_a": 88,
+        "opt_b": 92,
+        "opt_c": 89,
+        "opt_d": 74,
+        "exp": 0
+      },
+      "viewsVerified": 11,
+      "files": {
+        "sqlMB": 120.2,
+        "sqlGzMB": 10.29,
+        "sqliteMB": 153.21,
+        "schemaKB": 16.8
+      }
+    }
   }
 }

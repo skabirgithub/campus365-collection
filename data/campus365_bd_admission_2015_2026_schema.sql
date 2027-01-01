@@ -1,23 +1,12 @@
 -- ============================================================================
--- Campus365 Bangladesh University Admission Master SQL Database (v2.1 — 2015-2026 Flagship Edition)
--- Scope: ALL Bangladesh Universities | ALL Units | 2015-2026
--- Portable SQL (Compatible with SQLite 3 & PostgreSQL 14+ / Supabase)
--- Generated: 2026-12-31T07:35:17.427Z
--- ============================================================================
--- Includes:
---   * 12 Normalized Tables + 28 Performance Indexes + 10 Ready-to-Use Views
---   * All Bangladesh Universities, Units, Exams, MCQs, Written Questions, Verified Answers
---   * Multi-Tier Easy-to-Understand Explanations (explanation_short & explanation_detailed)
---   * Explicit Per-Question Repetition Relationships by Exam, Unit, University & Year (question_relations)
---   * 100% Local Media Paths (question_media — ZERO external image URLs)
---   * Multi-Source Answer Cross-Check Audit Trail (question_cross_checks)
--- ============================================================================
--- Quick Import:
---   SQLite 3   : sqlite3 campus365_admission.db < this_file.sql
---   PostgreSQL : psql -d campus365_admission -f this_file.sql
+-- Campus365 Bangladesh University Admission Master SQL (v2.2 — 2015-2026 Flagship Edition + mcqassets Routes)
+-- Organized `mcqassets/` folder routes tagged in `question_media`, `canonical_questions`,
+-- `question_appearances`, and SQL views (`v_app_question_feed`, `v_media_mapped_questions`, `v_mcqassets_manifest`).
+-- Generated: 2027-01-01T10:42:40.722Z
+-- Compatible with SQLite 3.35+ and PostgreSQL 14+ / Supabase
 -- ============================================================================
 
-CREATE TABLE IF NOT EXISTS universities (
+CREATE TABLE universities (
   university_id INTEGER PRIMARY KEY,
   code TEXT NOT NULL UNIQUE,
   name_en TEXT NOT NULL,
@@ -32,7 +21,7 @@ CREATE TABLE IF NOT EXISTS universities (
   latest_year INTEGER
 );
 
-CREATE TABLE IF NOT EXISTS units (
+CREATE TABLE units (
   unit_id INTEGER PRIMARY KEY,
   university_id INTEGER NOT NULL,
   university_code TEXT NOT NULL,
@@ -45,7 +34,7 @@ CREATE TABLE IF NOT EXISTS units (
   FOREIGN KEY (university_id) REFERENCES universities(university_id)
 );
 
-CREATE TABLE IF NOT EXISTS subjects (
+CREATE TABLE subjects (
   subject_id INTEGER PRIMARY KEY,
   code TEXT NOT NULL UNIQUE,
   name_en TEXT NOT NULL,
@@ -55,7 +44,7 @@ CREATE TABLE IF NOT EXISTS subjects (
   chapter_count INTEGER DEFAULT 0
 );
 
-CREATE TABLE IF NOT EXISTS chapters (
+CREATE TABLE chapters (
   chapter_id INTEGER PRIMARY KEY,
   subject_id INTEGER NOT NULL,
   chapter_name TEXT NOT NULL,
@@ -66,7 +55,7 @@ CREATE TABLE IF NOT EXISTS chapters (
   FOREIGN KEY (subject_id) REFERENCES subjects(subject_id)
 );
 
-CREATE TABLE IF NOT EXISTS exams (
+CREATE TABLE exams (
   exam_id TEXT PRIMARY KEY,
   university_id INTEGER NOT NULL,
   unit_id INTEGER NOT NULL,
@@ -88,7 +77,7 @@ CREATE TABLE IF NOT EXISTS exams (
   FOREIGN KEY (unit_id) REFERENCES units(unit_id)
 );
 
-CREATE TABLE IF NOT EXISTS canonical_questions (
+CREATE TABLE canonical_questions (
   canonical_id TEXT PRIMARY KEY,
   subject_id INTEGER NOT NULL,
   chapter_id INTEGER NOT NULL,
@@ -130,12 +119,12 @@ CREATE TABLE IF NOT EXISTS canonical_questions (
   last_year INTEGER,
   importance_score INTEGER DEFAULT 0,
   importance_tier TEXT,
-  repeated_in_summary TEXT,
+  repeated_in_summary TEXT, primary_asset_route TEXT, stem_asset_route TEXT, option_a_asset_route TEXT, option_b_asset_route TEXT, option_c_asset_route TEXT, option_d_asset_route TEXT, explanation_asset_route TEXT, mcqassets_routes_json TEXT,
   FOREIGN KEY (subject_id) REFERENCES subjects(subject_id),
   FOREIGN KEY (chapter_id) REFERENCES chapters(chapter_id)
 );
 
-CREATE TABLE IF NOT EXISTS question_appearances (
+CREATE TABLE question_appearances (
   appearance_id INTEGER PRIMARY KEY,
   canonical_id TEXT NOT NULL,
   exam_id TEXT NOT NULL,
@@ -150,7 +139,7 @@ CREATE TABLE IF NOT EXISTS question_appearances (
   version_lang TEXT,
   question_no INTEGER,
   source_type TEXT,
-  source_ref TEXT,
+  source_ref TEXT, has_media INTEGER NOT NULL DEFAULT 0, mcqassets_route TEXT, mcqassets_routes_json TEXT,
   FOREIGN KEY (canonical_id) REFERENCES canonical_questions(canonical_id),
   FOREIGN KEY (exam_id) REFERENCES exams(exam_id),
   FOREIGN KEY (university_id) REFERENCES universities(university_id),
@@ -158,7 +147,7 @@ CREATE TABLE IF NOT EXISTS question_appearances (
   FOREIGN KEY (subject_id) REFERENCES subjects(subject_id)
 );
 
-CREATE TABLE IF NOT EXISTS question_relations (
+CREATE TABLE question_relations (
   relation_id INTEGER PRIMARY KEY,
   canonical_id TEXT NOT NULL,
   source_appearance_id INTEGER NOT NULL,
@@ -187,7 +176,7 @@ CREATE TABLE IF NOT EXISTS question_relations (
   FOREIGN KEY (target_university_id) REFERENCES universities(university_id)
 );
 
-CREATE TABLE IF NOT EXISTS written_questions (
+CREATE TABLE written_questions (
   written_id INTEGER PRIMARY KEY,
   exam_id TEXT NOT NULL,
   university_id INTEGER NOT NULL,
@@ -207,7 +196,7 @@ CREATE TABLE IF NOT EXISTS written_questions (
   FOREIGN KEY (unit_id) REFERENCES units(unit_id)
 );
 
-CREATE TABLE IF NOT EXISTS question_media (
+CREATE TABLE question_media (
   media_id INTEGER PRIMARY KEY,
   canonical_id TEXT NOT NULL,
   section TEXT NOT NULL,
@@ -217,11 +206,11 @@ CREATE TABLE IF NOT EXISTS question_media (
   file_size_bytes INTEGER DEFAULT 0,
   sha256 TEXT,
   origin_type TEXT NOT NULL,
-  alt_text TEXT,
+  alt_text TEXT, asset_route TEXT, asset_folder TEXT, asset_filename TEXT, university_code TEXT, unit_code TEXT, session_code TEXT, subject_code TEXT,
   FOREIGN KEY (canonical_id) REFERENCES canonical_questions(canonical_id)
 );
 
-CREATE TABLE IF NOT EXISTS question_cross_checks (
+CREATE TABLE question_cross_checks (
   check_id INTEGER PRIMARY KEY,
   canonical_id TEXT NOT NULL,
   source_name TEXT NOT NULL,
@@ -233,7 +222,7 @@ CREATE TABLE IF NOT EXISTS question_cross_checks (
   FOREIGN KEY (canonical_id) REFERENCES canonical_questions(canonical_id)
 );
 
-CREATE TABLE IF NOT EXISTS chapter_weightage (
+CREATE TABLE chapter_weightage (
   university_id INTEGER NOT NULL,
   university TEXT NOT NULL,
   subject_id INTEGER NOT NULL,
@@ -247,46 +236,54 @@ CREATE TABLE IF NOT EXISTS chapter_weightage (
   FOREIGN KEY (chapter_id) REFERENCES chapters(chapter_id)
 );
 
--- ============================================================================
--- Performance & App Query Indexes (28 Indexes)
--- ============================================================================
-CREATE INDEX IF NOT EXISTS idx_uni_cluster ON universities(cluster_type);
-CREATE INDEX IF NOT EXISTS idx_unit_uni ON units(university_id, unit_code);
-CREATE INDEX IF NOT EXISTS idx_chap_subj ON chapters(subject_id, high_yield_count DESC);
-CREATE INDEX IF NOT EXISTS idx_exam_uni_unit_yr ON exams(university_id, unit_id, exam_year DESC);
-CREATE INDEX IF NOT EXISTS idx_exam_uni_sess ON exams(university, session);
-CREATE INDEX IF NOT EXISTS idx_exam_type ON exams(exam_type, exam_year DESC);
+-- Indexes
+CREATE INDEX idx_cq_has_media ON canonical_questions(has_media);
+CREATE INDEX idx_cq_primary_asset_route ON canonical_questions(primary_asset_route);
+CREATE INDEX idx_q_distinct_unis ON canonical_questions(distinct_universities DESC, repetition_count DESC);
+CREATE INDEX idx_q_lang_subj ON canonical_questions(language, subject_id);
+CREATE INDEX idx_q_lastyr_imp ON canonical_questions(last_year DESC, importance_score DESC);
+CREATE INDEX idx_q_media ON canonical_questions(has_media, subject_id);
+CREATE INDEX idx_q_subj_chap_imp ON canonical_questions(subject_id, chapter_id, importance_score DESC);
+CREATE INDEX idx_q_tier_rep ON canonical_questions(importance_tier, distinct_universities DESC, repetition_count DESC);
+CREATE INDEX idx_q_ver_exp ON canonical_questions(verification_status, explanation_quality);
+CREATE INDEX idx_chap_subj ON chapters(subject_id, high_yield_count DESC);
+CREATE INDEX idx_exam_type ON exams(exam_type, exam_year DESC);
+CREATE INDEX idx_exam_uni_sess ON exams(university, session);
+CREATE INDEX idx_exam_uni_unit_yr ON exams(university_id, unit_id, exam_year DESC);
+CREATE INDEX idx_app_canon ON question_appearances(canonical_id, exam_year);
+CREATE INDEX idx_app_exam_qno ON question_appearances(exam_id, question_no);
+CREATE INDEX idx_app_subj ON question_appearances(subject_id, university_id);
+CREATE INDEX idx_app_uni_unit_sess ON question_appearances(university, unit, session);
+CREATE INDEX idx_app_uni_unit_yr ON question_appearances(university_id, unit_id, exam_year DESC);
+CREATE INDEX idx_qa_has_media ON question_appearances(has_media);
+CREATE INDEX idx_cc_canon ON question_cross_checks(canonical_id, agreed_with_final);
+CREATE INDEX idx_cc_source ON question_cross_checks(source_name);
+CREATE INDEX idx_media_canon_sec ON question_media(canonical_id, section, position_index);
+CREATE INDEX idx_qm_asset_folder ON question_media(asset_folder);
+CREATE INDEX idx_qm_asset_route ON question_media(asset_route);
+CREATE INDEX idx_qm_uni_unit_sess ON question_media(university_code, unit_code, session_code);
+CREATE INDEX idx_rel_canon_type ON question_relations(canonical_id, relation_type);
+CREATE INDEX idx_rel_exams ON question_relations(source_exam_id, target_exam_id);
+CREATE INDEX idx_rel_src_tgt_uni ON question_relations(source_university, target_university);
+CREATE INDEX idx_rel_tgt_src_uni ON question_relations(target_university, source_university);
+CREATE INDEX idx_rel_type_gap ON question_relations(relation_type, year_gap);
+CREATE INDEX idx_rel_uni_unit_pair ON question_relations(source_university, source_unit, target_university, target_unit);
+CREATE INDEX idx_unit_uni ON units(university_id, unit_code);
+CREATE INDEX idx_uni_cluster ON universities(cluster_type);
+CREATE INDEX idx_written_uni_yr ON written_questions(university, exam_year DESC);
 
-CREATE INDEX IF NOT EXISTS idx_q_subj_chap_imp ON canonical_questions(subject_id, chapter_id, importance_score DESC);
-CREATE INDEX IF NOT EXISTS idx_q_tier_rep ON canonical_questions(importance_tier, distinct_universities DESC, repetition_count DESC);
-CREATE INDEX IF NOT EXISTS idx_q_ver_exp ON canonical_questions(verification_status, explanation_quality);
-CREATE INDEX IF NOT EXISTS idx_q_media ON canonical_questions(has_media, subject_id);
-CREATE INDEX IF NOT EXISTS idx_q_lang_subj ON canonical_questions(language, subject_id);
-CREATE INDEX IF NOT EXISTS idx_q_lastyr_imp ON canonical_questions(last_year DESC, importance_score DESC);
-CREATE INDEX IF NOT EXISTS idx_q_distinct_unis ON canonical_questions(distinct_universities DESC, repetition_count DESC);
-
-CREATE INDEX IF NOT EXISTS idx_app_canon ON question_appearances(canonical_id, exam_year);
-CREATE INDEX IF NOT EXISTS idx_app_exam_qno ON question_appearances(exam_id, question_no);
-CREATE INDEX IF NOT EXISTS idx_app_uni_unit_yr ON question_appearances(university_id, unit_id, exam_year DESC);
-CREATE INDEX IF NOT EXISTS idx_app_uni_unit_sess ON question_appearances(university, unit, session);
-CREATE INDEX IF NOT EXISTS idx_app_subj ON question_appearances(subject_id, university_id);
-
-CREATE INDEX IF NOT EXISTS idx_rel_canon_type ON question_relations(canonical_id, relation_type);
-CREATE INDEX IF NOT EXISTS idx_rel_exams ON question_relations(source_exam_id, target_exam_id);
-CREATE INDEX IF NOT EXISTS idx_rel_type_gap ON question_relations(relation_type, year_gap);
-CREATE INDEX IF NOT EXISTS idx_rel_src_tgt_uni ON question_relations(source_university, target_university);
-CREATE INDEX IF NOT EXISTS idx_rel_tgt_src_uni ON question_relations(target_university, source_university);
-CREATE INDEX IF NOT EXISTS idx_rel_uni_unit_pair ON question_relations(source_university, source_unit, target_university, target_unit);
-
-CREATE INDEX IF NOT EXISTS idx_written_uni_yr ON written_questions(university, exam_year DESC);
-CREATE INDEX IF NOT EXISTS idx_media_canon_sec ON question_media(canonical_id, section, position_index);
-CREATE INDEX IF NOT EXISTS idx_cc_canon ON question_cross_checks(canonical_id, agreed_with_final);
-CREATE INDEX IF NOT EXISTS idx_cc_source ON question_cross_checks(source_name);
-
-
--- ============================================================================
--- Ready-to-Use App & Repetition Analytics Views (10 Views)
--- ============================================================================
+-- Views
+DROP VIEW IF EXISTS v_answer_audit_summary;
+CREATE VIEW v_answer_audit_summary AS
+SELECT
+  verification_status,
+  explanation_quality,
+  COUNT(*) AS question_count,
+  SUM(CASE WHEN correct_key IN ('A','B','C','D') THEN 1 ELSE 0 END) AS keyed_count,
+  SUM(CASE WHEN distinct_universities >= 2 THEN 1 ELSE 0 END) AS cross_uni_repeats
+FROM canonical_questions
+GROUP BY verification_status, explanation_quality
+ORDER BY question_count DESC;
 
 DROP VIEW IF EXISTS v_app_question_feed;
 CREATE VIEW v_app_question_feed AS
@@ -308,13 +305,21 @@ SELECT
   q.correct_answer,
   q.verification_status,
   q.cross_check_count,
-  q.explanation,
+  q.cross_check_agreements,
   q.explanation_short,
   q.explanation_detailed,
   q.explanation_quality,
   q.has_media,
   q.media_count,
   q.primary_media_path,
+  q.primary_asset_route,
+  q.stem_asset_route,
+  q.option_a_asset_route,
+  q.option_b_asset_route,
+  q.option_c_asset_route,
+  q.option_d_asset_route,
+  q.explanation_asset_route,
+  q.mcqassets_routes_json,
   q.repetition_count,
   q.distinct_exams,
   q.distinct_universities,
@@ -332,33 +337,20 @@ FROM canonical_questions q
 JOIN subjects s ON s.subject_id = q.subject_id
 JOIN chapters c ON c.chapter_id = q.chapter_id;
 
-DROP VIEW IF EXISTS v_question_repetition_by_exam_unit_uni_year;
-CREATE VIEW v_question_repetition_by_exam_unit_uni_year AS
+DROP VIEW IF EXISTS v_chapter_hotspots;
+CREATE VIEW v_chapter_hotspots AS
 SELECT
-  r.relation_id,
-  r.canonical_id,
-  q.subject_group,
-  q.chapter,
-  q.stem,
-  q.correct_key,
-  q.correct_answer,
-  q.explanation_short,
-  r.relation_type,
-  r.source_exam_id,
-  r.source_university,
-  r.source_unit,
-  r.source_session,
-  r.source_year,
-  r.target_exam_id,
-  r.target_university,
-  r.target_unit,
-  r.target_session,
-  r.target_year,
-  r.year_gap,
-  r.relation_label
-FROM question_relations r
-JOIN canonical_questions q ON q.canonical_id = r.canonical_id
-ORDER BY q.distinct_universities DESC, q.repetition_count DESC, r.source_year ASC, r.target_year ASC;
+  s.code AS subject_code,
+  s.name_en AS subject_en,
+  s.name_bn AS subject_bn,
+  c.chapter_id,
+  c.chapter_name,
+  c.question_count,
+  c.total_appearances,
+  c.high_yield_count
+FROM chapters c
+JOIN subjects s ON s.subject_id = c.subject_id
+ORDER BY c.high_yield_count DESC, c.total_appearances DESC;
 
 DROP VIEW IF EXISTS v_cross_university_repeats;
 CREATE VIEW v_cross_university_repeats AS
@@ -389,6 +381,85 @@ FROM canonical_questions
 WHERE distinct_universities >= 2
 ORDER BY distinct_universities DESC, repetition_count DESC, importance_score DESC;
 
+DROP VIEW IF EXISTS v_mcqassets_manifest;
+CREATE VIEW v_mcqassets_manifest AS
+SELECT
+  m.asset_route,
+  m.local_path,
+  m.asset_folder,
+  m.asset_filename,
+  m.university_code,
+  m.unit_code,
+  m.session_code,
+  m.subject_code,
+  m.section,
+  m.origin_type,
+  m.mime_type,
+  m.file_size_bytes,
+  m.sha256,
+  COUNT(DISTINCT m.canonical_id) AS linked_questions_count,
+  MIN(m.canonical_id) AS sample_canonical_id
+FROM question_media m
+GROUP BY m.asset_route, m.local_path, m.asset_folder, m.asset_filename,
+         m.university_code, m.unit_code, m.session_code, m.subject_code,
+         m.section, m.origin_type, m.mime_type, m.file_size_bytes, m.sha256
+ORDER BY m.asset_route;
+
+DROP VIEW IF EXISTS v_media_mapped_questions;
+CREATE VIEW v_media_mapped_questions AS
+SELECT
+  m.media_id,
+  m.canonical_id,
+  q.subject_group,
+  q.chapter,
+  m.university_code,
+  m.unit_code,
+  m.session_code,
+  m.subject_code,
+  m.section,
+  m.position_index,
+  m.asset_route,
+  m.local_path,
+  m.asset_folder,
+  m.asset_filename,
+  m.mime_type,
+  m.file_size_bytes,
+  m.sha256,
+  m.origin_type,
+  m.alt_text,
+  q.stem
+FROM question_media m
+JOIN canonical_questions q ON q.canonical_id = m.canonical_id
+ORDER BY m.university_code, m.unit_code, m.session_code, m.canonical_id, m.section, m.position_index;
+
+DROP VIEW IF EXISTS v_question_repetition_by_exam_unit_uni_year;
+CREATE VIEW v_question_repetition_by_exam_unit_uni_year AS
+SELECT
+  r.relation_id,
+  r.canonical_id,
+  q.subject_group,
+  q.chapter,
+  q.stem,
+  q.correct_key,
+  q.correct_answer,
+  q.explanation_short,
+  r.relation_type,
+  r.source_exam_id,
+  r.source_university,
+  r.source_unit,
+  r.source_session,
+  r.source_year,
+  r.target_exam_id,
+  r.target_university,
+  r.target_unit,
+  r.target_session,
+  r.target_year,
+  r.year_gap,
+  r.relation_label
+FROM question_relations r
+JOIN canonical_questions q ON q.canonical_id = r.canonical_id
+ORDER BY q.distinct_universities DESC, q.repetition_count DESC, r.source_year ASC, r.target_year ASC;
+
 DROP VIEW IF EXISTS v_repetition_network_edges;
 CREATE VIEW v_repetition_network_edges AS
 SELECT
@@ -403,6 +474,23 @@ SELECT
 FROM question_relations
 GROUP BY source_university, target_university, relation_type
 ORDER BY shared_unique_questions DESC;
+
+DROP VIEW IF EXISTS v_university_overview;
+CREATE VIEW v_university_overview AS
+SELECT
+  code AS university,
+  name_en,
+  name_bn,
+  cluster_type,
+  unit_count,
+  exam_count,
+  total_appearances AS mcq_appearances,
+  unique_questions AS unique_mcqs,
+  written_question_count AS written_questions,
+  earliest_year,
+  latest_year
+FROM universities
+ORDER BY total_appearances DESC, written_question_count DESC;
 
 DROP VIEW IF EXISTS v_university_unit_year_matrix;
 CREATE VIEW v_university_unit_year_matrix AS
@@ -419,21 +507,6 @@ FROM question_appearances a
 JOIN universities u ON u.university_id = a.university_id
 GROUP BY u.code, u.name_en, u.cluster_type, a.unit, a.exam_year
 ORDER BY u.code, a.unit, a.exam_year DESC;
-
-DROP VIEW IF EXISTS v_chapter_hotspots;
-CREATE VIEW v_chapter_hotspots AS
-SELECT
-  s.code AS subject_code,
-  s.name_en AS subject_en,
-  s.name_bn AS subject_bn,
-  c.chapter_id,
-  c.chapter_name,
-  c.question_count,
-  c.total_appearances,
-  c.high_yield_count
-FROM chapters c
-JOIN subjects s ON s.subject_id = c.subject_id
-ORDER BY c.high_yield_count DESC, c.total_appearances DESC;
 
 DROP VIEW IF EXISTS v_written_questions_feed;
 CREATE VIEW v_written_questions_feed AS
@@ -453,52 +526,3 @@ SELECT
 FROM written_questions w
 JOIN universities u ON u.university_id = w.university_id
 ORDER BY w.university, w.exam_year DESC, w.question_no ASC;
-
-DROP VIEW IF EXISTS v_media_mapped_questions;
-CREATE VIEW v_media_mapped_questions AS
-SELECT
-  m.media_id,
-  m.canonical_id,
-  q.subject_group,
-  q.chapter,
-  m.section,
-  m.position_index,
-  m.local_path,
-  m.mime_type,
-  m.file_size_bytes,
-  m.origin_type,
-  m.alt_text,
-  q.stem
-FROM question_media m
-JOIN canonical_questions q ON q.canonical_id = m.canonical_id
-ORDER BY m.canonical_id, m.section, m.position_index;
-
-DROP VIEW IF EXISTS v_answer_audit_summary;
-CREATE VIEW v_answer_audit_summary AS
-SELECT
-  verification_status,
-  explanation_quality,
-  COUNT(*) AS question_count,
-  SUM(CASE WHEN correct_key IN ('A','B','C','D') THEN 1 ELSE 0 END) AS keyed_count,
-  SUM(CASE WHEN distinct_universities >= 2 THEN 1 ELSE 0 END) AS cross_uni_repeats
-FROM canonical_questions
-GROUP BY verification_status, explanation_quality
-ORDER BY question_count DESC;
-
-DROP VIEW IF EXISTS v_university_overview;
-CREATE VIEW v_university_overview AS
-SELECT
-  code AS university,
-  name_en,
-  name_bn,
-  cluster_type,
-  unit_count,
-  exam_count,
-  total_appearances AS mcq_appearances,
-  unique_questions AS unique_mcqs,
-  written_question_count AS written_questions,
-  earliest_year,
-  latest_year
-FROM universities
-ORDER BY total_appearances DESC, written_question_count DESC;
-

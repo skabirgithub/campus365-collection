@@ -24,6 +24,9 @@
      - **Companion Batch 03:** `18/18` additional recent Engineering, Medical, Dental, Agri, CU, SUST, and BUP papers (`1,722` MCQs, `49` local images).
 6. **Cloud Upload & Email Handoff:**
    - Uploaded all 5 shareable artifacts (`3` ZIPs + standalone `questions.xlsx` + `DELIVERY_NOTES_AND_QA_REPORT.md`) to Google Drive (`18_Admission_Aid_Shareables`), enabled reader sharing for the requested team recipients, and sent the formatted HTML handoff email with direct links and import instructions.
+7. **`mcqassets/` Organized Image Folder & SQL v2.2 Route Tagging:**
+   - Built `scripts/organize_mcqassets_and_tag_sql.js` to create `downloads/17_BD_University_Admission_SQL_2015_2026/mcqassets/` (`714` unique physical files organized under `universities/<UNIVERSITY>/<UNIT>/<SESSION>/<stem|options|explanation>/` and `shared_diagrams/<subject>/`, including `12` newly extracted inline `<svg>` diagrams, plus `manifest.json`, `manifest.csv`, `README.md`, and `mcqassets.zip`).
+   - Upgraded BOTH Master SQL databases (`2015–2026` Flagship: `500` media rows / `368` questions / `411` appearances; `1988–2026` Full: `977` media rows / `508` questions / `582` appearances) with `mcqassets`-based route columns across `question_media`, `canonical_questions` (`primary_asset_route`, `stem_asset_route`, `option_a..d_asset_route`, `explanation_asset_route`, `mcqassets_routes_json`), `question_appearances` (`has_media`, `mcqassets_route`, `mcqassets_routes_json`), 6 new indexes, and `v_mcqassets_manifest` view; 100% `:memory:` SQL import parity & physical file existence verified, synced to Google Drive & GitHub.
 
 ## Files Created / Modified
 - `scripts/build_admission_aid_deliverables.js` — reusable, sanitized builder & formula validator for Admission Aid deliverables.
