@@ -252,5 +252,68 @@
         "schemaKB": 16.8
       }
     }
+  },
+  "v2_3_complete_public_private": {
+    "upgradedAt": "2027-01-01T11:00:38.236Z",
+    "total_universities_profiled": 96,
+    "public_and_specialized": 64,
+    "private_universities": 32,
+    "schedules_2026_27": 74,
+    "total_physical_assets_in_mcqassets": 906,
+    "mcq_figure_files": 714,
+    "university_logo_banner_files": 192,
+    "flagship_2015_2026": {
+      "importSec": 7.32,
+      "viewsCount": 13,
+      "tableCounts": {
+        "universities": 96,
+        "university_profiles": 96,
+        "university_admission_schedules": 74,
+        "units": 181,
+        "subjects": 27,
+        "chapters": 387,
+        "exams": 1000,
+        "canonical_questions": 38553,
+        "question_appearances": 50528,
+        "question_relations": 15874,
+        "written_questions": 1221,
+        "question_media": 500,
+        "question_cross_checks": 23475,
+        "chapter_weightage": 2305
+      },
+      "files": {
+        "sqlMB": 88.06,
+        "sqlGzMB": 7.9,
+        "sqliteMB": 111.58,
+        "schemaKB": 22.1
+      }
+    },
+    "full_1988_2026": {
+      "importSec": 3.74,
+      "viewsCount": 13,
+      "tableCounts": {
+        "universities": 96,
+        "university_profiles": 96,
+        "university_admission_schedules": 74,
+        "units": 193,
+        "subjects": 27,
+        "chapters": 479,
+        "exams": 1741,
+        "canonical_questions": 51351,
+        "question_appearances": 66252,
+        "question_relations": 21153,
+        "written_questions": 1742,
+        "question_media": 977,
+        "question_cross_checks": 24922,
+        "chapter_weightage": 2679
+      },
+      "files": {
+        "sqlMB": 120.55,
+        "sqlGzMB": 10.36,
+        "sqliteMB": 153.67,
+        "schemaKB": 22.1
+      }
+    },
+    "excelDirectoryKB": 108.2
   }
 }

@@ -1,8 +1,9 @@
 -- ============================================================================
--- Campus365 Bangladesh University Admission Master SQL (v2.2 — 2015-2026 Flagship Edition + mcqassets Routes)
--- Organized `mcqassets/` folder routes tagged in `question_media`, `canonical_questions`,
--- `question_appearances`, and SQL views (`v_app_question_feed`, `v_media_mapped_questions`, `v_mcqassets_manifest`).
--- Generated: 2027-01-01T10:42:40.722Z
+-- Campus365 Bangladesh University Admission Master SQL (v2.3 — 2015-2026 Flagship + All 85+ Public & Private Universities)
+-- Covers ALL 96 Bangladesh Universities (Public + Private), full 10-point
+-- campus profiles (maps, halls, facilities, travel routes, helplines, circulars),
+-- 2026-27 admission schedules, 2015-2026 QBank, repetition graph & `/mcqassets/` routes.
+-- Generated: 2027-01-01T10:59:46.947Z
 -- Compatible with SQLite 3.35+ and PostgreSQL 14+ / Supabase
 -- ============================================================================
 
@@ -19,6 +20,84 @@ CREATE TABLE universities (
   written_question_count INTEGER DEFAULT 0,
   earliest_year INTEGER,
   latest_year INTEGER
+, sector TEXT DEFAULT 'Public', logo_asset_route TEXT, banner_asset_route TEXT);
+
+CREATE TABLE university_profiles (
+  university_id               INTEGER PRIMARY KEY,
+  university_code             TEXT NOT NULL UNIQUE,
+  name_en                     TEXT NOT NULL,
+  name_bn                     TEXT NOT NULL,
+  sector                      TEXT NOT NULL,
+  cluster_type                TEXT NOT NULL,
+  founded_year                INTEGER,
+  faculties_count             INTEGER,
+  departments_count           INTEGER,
+  total_seats_approx          INTEGER,
+  ranking_note                TEXT,
+  brief_bn                    TEXT NOT NULL,
+  brief_en                    TEXT NOT NULL,
+  logo_asset_route            TEXT NOT NULL,
+  banner_asset_route          TEXT NOT NULL,
+  media_folder                TEXT NOT NULL,
+  campus_address              TEXT NOT NULL,
+  district                    TEXT NOT NULL,
+  division                    TEXT NOT NULL,
+  latitude                    REAL,
+  longitude                   REAL,
+  google_maps_url             TEXT NOT NULL,
+  admission_system            TEXT NOT NULL,
+  units_summary_bn            TEXT NOT NULL,
+  units_summary_en            TEXT NOT NULL,
+  exam_format_summary         TEXT,
+  latest_session              TEXT,
+  application_opens           TEXT,
+  application_closes          TEXT,
+  recent_exam_dates           TEXT,
+  application_fee_bdt         TEXT,
+  eligibility_bn              TEXT,
+  eligibility_en              TEXT,
+  website_url                 TEXT NOT NULL,
+  admission_portal_url        TEXT NOT NULL,
+  official_circular_url       TEXT,
+  official_sample_question_url TEXT,
+  wikipedia_url               TEXT,
+  residential_halls_count     INTEGER DEFAULT 0,
+  staying_facilities_bn       TEXT NOT NULL,
+  staying_facilities_en       TEXT NOT NULL,
+  facilities_bn               TEXT NOT NULL,
+  facilities_en               TEXT NOT NULL,
+  routes_to_campus_bn         TEXT NOT NULL,
+  routes_to_campus_en         TEXT NOT NULL,
+  helpline_phones             TEXT,
+  admission_email             TEXT,
+  registrar_email             TEXT,
+  mcq_count_in_db             INTEGER DEFAULT 0,
+  appearances_in_db           INTEGER DEFAULT 0,
+  written_count_in_db         INTEGER DEFAULT 0,
+  exams_count_in_db           INTEGER DEFAULT 0,
+  units_in_qbank              TEXT,
+  years_covered               TEXT,
+  question_bank_status        TEXT NOT NULL,
+  checked_on                  TEXT NOT NULL,
+  FOREIGN KEY (university_id) REFERENCES universities(university_id)
+);
+
+CREATE TABLE university_admission_schedules (
+  schedule_id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  university_id       INTEGER NOT NULL,
+  university_code     TEXT NOT NULL,
+  unit_name           TEXT NOT NULL,
+  session             TEXT NOT NULL,
+  application_opens   TEXT,
+  application_closes  TEXT,
+  exam_date           TEXT,
+  seats_approx        INTEGER,
+  application_fee_bdt INTEGER,
+  eligibility_bn      TEXT,
+  eligibility_en      TEXT,
+  circular_url        TEXT NOT NULL,
+  checked_on          TEXT NOT NULL,
+  FOREIGN KEY (university_id) REFERENCES universities(university_id)
 );
 
 CREATE TABLE units (
@@ -270,6 +349,11 @@ CREATE INDEX idx_rel_type_gap ON question_relations(relation_type, year_gap);
 CREATE INDEX idx_rel_uni_unit_pair ON question_relations(source_university, source_unit, target_university, target_unit);
 CREATE INDEX idx_unit_uni ON units(university_id, unit_code);
 CREATE INDEX idx_uni_cluster ON universities(cluster_type);
+CREATE INDEX idx_uas_exam_date ON university_admission_schedules(exam_date);
+CREATE INDEX idx_uas_uni ON university_admission_schedules(university_code);
+CREATE INDEX idx_up_cluster ON university_profiles(cluster_type);
+CREATE INDEX idx_up_division ON university_profiles(division);
+CREATE INDEX idx_up_sector ON university_profiles(sector);
 CREATE INDEX idx_written_uni_yr ON written_questions(university, exam_year DESC);
 
 -- Views
@@ -474,6 +558,88 @@ SELECT
 FROM question_relations
 GROUP BY source_university, target_university, relation_type
 ORDER BY shared_unique_questions DESC;
+
+DROP VIEW IF EXISTS v_university_admission_calendar;
+CREATE VIEW v_university_admission_calendar AS
+SELECT
+  s.schedule_id,
+  s.university_code,
+  p.name_en,
+  p.name_bn,
+  p.sector,
+  s.unit_name,
+  s.session,
+  s.application_opens,
+  s.application_closes,
+  s.exam_date,
+  s.seats_approx,
+  s.application_fee_bdt,
+  s.eligibility_bn,
+  s.eligibility_en,
+  s.circular_url,
+  p.google_maps_url,
+  p.helpline_phones,
+  s.checked_on
+FROM university_admission_schedules s
+JOIN university_profiles p ON p.university_id = s.university_id
+ORDER BY COALESCE(s.exam_date, '9999-99-99'), s.university_code, s.unit_name;
+
+DROP VIEW IF EXISTS v_university_full_directory;
+CREATE VIEW v_university_full_directory AS
+SELECT
+  p.university_id,
+  p.university_code,
+  p.name_en,
+  p.name_bn,
+  p.sector,
+  p.cluster_type,
+  p.founded_year,
+  p.faculties_count,
+  p.departments_count,
+  p.total_seats_approx,
+  p.ranking_note,
+  p.brief_bn,
+  p.brief_en,
+  p.logo_asset_route,
+  p.banner_asset_route,
+  p.campus_address,
+  p.district,
+  p.division,
+  p.latitude,
+  p.longitude,
+  p.google_maps_url,
+  p.admission_system,
+  p.units_summary_bn,
+  p.units_summary_en,
+  p.exam_format_summary,
+  p.latest_session,
+  p.recent_exam_dates,
+  p.application_fee_bdt,
+  p.website_url,
+  p.admission_portal_url,
+  p.official_circular_url,
+  p.official_sample_question_url,
+  p.wikipedia_url,
+  p.residential_halls_count,
+  p.staying_facilities_bn,
+  p.staying_facilities_en,
+  p.facilities_bn,
+  p.facilities_en,
+  p.routes_to_campus_bn,
+  p.routes_to_campus_en,
+  p.helpline_phones,
+  p.admission_email,
+  p.registrar_email,
+  p.mcq_count_in_db,
+  p.appearances_in_db,
+  p.written_count_in_db,
+  p.exams_count_in_db,
+  p.units_in_qbank,
+  p.years_covered,
+  p.question_bank_status,
+  p.checked_on
+FROM university_profiles p
+ORDER BY p.sector DESC, p.appearances_in_db DESC, p.university_code;
 
 DROP VIEW IF EXISTS v_university_overview;
 CREATE VIEW v_university_overview AS
